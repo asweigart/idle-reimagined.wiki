@@ -1,9 +1,0 @@
-The prime directives are the guiding principles behind the design of IR. They form the general mission statement of the project.
-
-=Prime Directives=
-
-# IR is designed not for experienced developers or those new to Python, but specifically for those new to programming.
-# IR is meant to be a drop-in replacement of IDLE, and be installed with the default Python installer.
-# IR's code will use the tkinter GUI toolkit (unless a better GUI toolkit is bundled with Python).
-# IR is fully-featured offline, but also has features for finding help or sharing code online.
-# "Simple is better than complex."
