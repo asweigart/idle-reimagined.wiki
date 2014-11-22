@@ -1,0 +1,51 @@
+Python messages are opaque to beginners. There is a lot of confusing an frustrating text in a standard traceback. "Plain-spoken" error messages wouldn't replace these (since that would require changing Python itself), but rather offer ''additional explanation as to what an error means and what are common causes''.
+
+For example, this common beginner's error:
+ >>> print('Hello world!)
+ 
+   File "<stdin>", line 1
+ 
+     print('Hello world!)
+ 
+                        ^
+ 
+ 
+ SyntaxError: EOL while scanning string literal
+...could have an underlined "Explain" link that presents more information:
+ >>> print('Hello world!)
+ 
+   File "<stdin>", line 1
+ 
+     print('Hello world!)
+ 
+                        ^
+ 
+ 
+ SyntaxError: EOL while scanning string literal
+ 
+ (Click to explain this error.)
+ 
+ An "end of line" error happens when you forget to put a closing quote at the
+ end of a string. You must close the string with the same type of quote that
+ started it. A single quote cannot close a double quote string, and vice versa.
+As a side benefit, the plain-spoken error messages would support internationalization:
+ >>> print('Hallo Welt!)
+ 
+   File "<stdin>", line 1
+ 
+     print('Hallo Welt!)
+ 
+                        ^
+ 
+ 
+ SyntaxError: EOL while scanning string literal
+ 
+ Klicken Sie, um diesen Fehler zu erklären.
+ 
+ Ein "Ende der Zeile" Fehler passiert, wenn Sie vergessen haben, ein
+ Schlusssatz am Ende eines Strings gesetzt. Sie müssen die Zeichenfolge mit
+ der gleichen Art von Zitat, es begann zu schließen. Ein Apostroph nicht
+ schließen können ein Anführungszeichen Zeichenfolge, und umgekehrt.
+(Pardon the poor Google Translate translation above.) For non-English speakers, even though the keywords and standard library are still in a foreign language, the errors would help them debug their code.
+
+Additionally, having a one-click button that would launch the browser (using the webbrowser module) to Google (or other search engine) for the error message would introduce the idea of Googling error messages to the user.
