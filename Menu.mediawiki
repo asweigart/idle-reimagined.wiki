@@ -1,0 +1,133 @@
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+|+Top-Level Menu Items
+|-
+! scope="col"|Menu Item
+! scope="col"|Description
+|-
+|FILE
+|
+|-
+|EDIT
+|
+|-
+|FIND
+|
+|-
+|SHELL
+|
+|-
+|PREFERENCES
+|
+|-
+|HELP
+|
+|}
+
+
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+|+FILE Menu
+|-
+! scope="col"|Menu Item
+! scope="col"|Description
+|-
+|New File
+|
+|-
+|Open File
+|
+|-
+|Open Recent
+|
+|-
+|Reopen Closed File
+|
+|-
+|Save File
+|
+|-
+|Save File As
+|
+|-
+|Print
+|
+|-
+|Close File
+|
+|-
+|Close All Files
+|
+|-
+|Exit
+|
+|}
+
+
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+|+EDIT Menu
+|-
+! scope="col"|Menu Item
+! scope="col"|Description
+|-
+|Find
+|
+|-
+|Fine in Files
+|
+|-
+|Quick Find
+|
+|-
+|Replace
+|
+|-
+|Go to Line
+|
+|-
+|Line >
+|
+|-
+|Show Surrounding Parens
+|
+|}
+
+
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+|+SHELL Menu
+|-
+! scope="col"|Menu Item
+! scope="col"|Description
+|-
+|Restart
+|
+|}
+
+
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+|+PREFERENCES Menu
+|-
+! scope="col"|Menu Item
+! scope="col"|Description
+|-
+|Font
+|
+|-
+|Options
+|
+|}
+
+
+{| border="0" cellpadding="1" cellspacing="1" class="article-table article-table-selected" style="width: 500px;"
+|+HELP Menu
+|-
+! scope="col"|Menu Item
+! scope="col"|Description
+|-
+|IDLE Help
+|
+|-
+|Python Docs
+|
+|-
+|About IDLE
+|
+|}
