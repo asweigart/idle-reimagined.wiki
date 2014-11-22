@@ -1,0 +1,60 @@
+To prevent reinventing the wheel, this page describes features of other IDEs that IR can make use of.
+
+=Influences=
+
+This section describes features of other IDEs that IR can make use of.
+
+==<nowiki/>==
+
+== IDLE ==
+(TODO)
+
+==IDLEX==
+
+[http://idlex.sourceforge.net/ IDLEX] is a project similar to IR, however it is not bundled with Python. These [http://idlex.sourceforge.net/features.html listed features] in particular are well-suited for IR:
+
+* Persistent history of Shell commands across sessions.
+* Paste and run multiple lines in the shell.
+* Non-blocking interactive GUI development for Tkinter, GTK, Qt, Qt4, PySide, wxPython (and Pygame)
+* Clear Shell Window without restarting.
+* Right-click context menu with Cut, Copy, and Paste.
+* Tabbed editor windows with drag'n'drop reordering.
+* Improved code navigation with Code Browser.
+* Line numbers for the editor.
+* Find and Replace as a toolbar with incremental searching.
+* Intelligent Paste from Shell. (remove >>> prompts)
+* Highlight tabs (\t) in editor to help fix tab/space issues.
+* Integrated reindent.py support.
+* Horizontal scroll bar for the editor.
+* Stop a running script with Ctrl+C from the Editor.
+* Documentation Viewer to view help() and doc strings in a separate window.
+* Increase/Decrease font size easily.
+
+==PyCharm Community Edition==
+
+(TODO)
+
+== [http://processing.org Processing] ==
+* Bundled examples included, accessible from File menu
+* Easy directory inclusion and mapping ("Sketch folder")
+
+==<nowiki/>==
+
+=Anti-Patterns=
+
+This section describes features of IDE software that IR should *not* emulate because they are not aligned with the [[Prime Directives]].
+
+==IDLE==
+
+IDLE has several problems, listed in this blog post: [http://inventwithpython.com/blog/2011/11/29/the-things-i-hate-about-idle-that-i-wish-someone-would-fix/ The Things I Hate About IDLE That I Wish Someone Would Fix]
+
+==IDLEX==
+
+IR should not be extensible or have plugins. This makes it complex.
+
+==Eclipse (PyDev)==
+
+Eclipse is a fully-featured IDE for professional developers, but this complexity makes it ill-suited for IR's purpose. These include:
+
+# Numerous panes in the window.
+# Project files that make use of several other files. IR should follow IDLE in that it opens individual .py files.
