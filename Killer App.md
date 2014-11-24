@@ -8,6 +8,7 @@ These are the features that will distinguish IR and make it a good candidate to 
 1. Tutorial plugin system for Codecademy-like tutorials.
 1. Integrated pip installer.
 1. [[Pastebin Feature]] . (Easily share code with those who can help you.)
+1. [[Better Tracebacks]] with more informations
 1. [[Plain-Spoken Error Messages Feature]] translations. Instant Google-search for error messages.
 1. Detects and warns if you are trying to run Python 2 code on Python 3.
 1. Lightweight real-time lint tool that will point out missing variables and syntax errors. (Checks for errors, but does not check for style or PEP8.)
