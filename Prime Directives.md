@@ -6,4 +6,5 @@ The prime directives are the guiding principles behind the design of IR. They fo
 1. IR is meant to be a drop-in replacement of IDLE, and be installed with the default Python installer.
 1. IR's code will use the tkinter GUI toolkit (unless a better GUI toolkit is bundled with Python).
 1. IR is fully-featured offline, but also has features for finding help or sharing code online.
+1. IPython Notebook already exists. Eclipse PyDev already exists. The goal of IR is not to make yet another new IDE, but improve the default IDE that comes with Python for a non-technical, new-to-programming audience.
 1. "Simple is better than complex."
