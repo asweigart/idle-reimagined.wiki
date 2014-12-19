@@ -2,132 +2,250 @@
 |+Top-Level Menu Items
 |-
 ! scope="col"|Menu Item
+! scope="col"|Shortcut
 ! scope="col"|Description
 |-
 |FILE
 |
+|
+|-
+|New File
+|Ctrl+N
+|Opens a new, untitled tab.
+|-
+|New Window
+|Ctrl+Shift+N
+|Launches a new, separate IDLE window.
+|-
+|Open File...
+|Ctrl+O
+|Open file dialog. Can select multiple files.
+|-
+|Recent Files >
+|
+|A list of recent files, and a Reopen Closed File (Ctrl+Shift+T) item.
+|-
+|Save File
+|Ctrl+S
+|Saves the current tab.
+|-
+|Save File As...
+|Ctrl+Shift+S
+|Saves the current tab with a new file name.
+|-
+|Save All
+|
+|Saves all the tabs.
+|-
+|Print...
+|Ctrl+P
+|Prints current tab to the default printer.
+|-
+|Close File
+|Ctrl+W
+|Close the current tab.
+|-
+|Close All Files
+|
+|Close all tabs.
+|-
+|Exit
+|
+|Exits IDLE. (Just this window.)
+|-
+|&nbsp;
+|
+|
 |-
 |EDIT
 |
-|-
-|FIND
 |
 |-
-|SHELL
+|Undo
+|Ctrl+Z
+|Undo last change in current tab.
+|-
+|Redo
+|Ctrl+Y
+|Redo last change in current tab.
+|-
+|Copy
+|Ctrl+C
+|Copy selection to clipboard.
+|-
+|Cut
+|Ctrl+X
+|Cut selection to clipboard.
+|-
+|Paste
+|Ctrl+V
+|Paste clipboard to cursor.
+|-
+|Select All
+|Ctrl+A
+|Select entire current tab.
+|-
+|Find...
+|Ctrl+F
+|Open the Find bar.
+|-
+|Find Next
+|F3
+|Repeat the last Find.
+|-
+|Grep in Files...
+|
+|Opens the Grep pane.
+|-
+|Replace...
+|Ctrl+H
+|Opens the Replace bar.
+|-
+|Replace Next
+|Ctrl+Shift+H
+|Repeat the last Replace.
+|-
+|Go to Line...
+|Ctrl+G
+|Opens the Goto bar to enter a line number to navigate to.
+|-
+|Jump to Matching Bracket
+|Ctrl+M
+|Navigate to the other bracket/parenthesis.
+|-
+|&nbsp;
+|
 |
 |-
-|PREFERENCES
+|FORMAT
+|
+|
+|-
+|Indent Selection
+|Ctrl+]
+|Indent all selected lines.
+|-
+|Unindent Selection
+|Ctrl+&#91;
+|Unindent all selected lines.
+|-
+|Indentation >
+|
+|Submenu of "Tab Width: 1", "Tab Width: 2", up to 8. 4 is checked by default.
+|-
+|Comment Selection
+|Alt+3
+|Add ## to all selected lines.
+|-
+|Uncomment Selection
+|Alt+4
+|Remove ## from all selected lines.
+|-
+|Strip Trailing Whitespace on Save
+|
+|When checked, strips trailing whitespace from a file when it is saved.
+|-
+|&nbsp;
+|
+|
+|-
+|RUN
+|
+|
+|-
+|Run Module
+|F5
+|Runs the current tab.
+|-
+|Save All on Run
+|
+|When checked, all files save when a tab is Run'd.
+|-
+|Restart Shell
+|Ctrl+F6
+|Restarts the interactive shell.
+|-
+|Debugger
+|
+|Shows the Debugger pane.
+|-
+|Path Browser
+|
+|Shows the Path Browser pane.
+|-
+|&nbsp;
+|
+|
+|-
+|OPTIONS
+|
+|
+|-
+|Larger Font
+|Ctrl+Plus
+|Increase font size.
+|-
+|Smaller Font
+|Ctrl+Minus
+|Decrease font size.
+|-
+|Reset Font
+|
+|Set font size back to 100%.
+|-
+|Configure IDLE...
+|
+|Show Configure window/pane.
+|-
+|Color Scheme >
+|
+|Submenu of built-in color schemes. (Copy this from Sublime Text)
+|-
+|&nbsp;
+|
+|
+|-
+|WINDOW
+|
+|
+|-
+|Next Tab
+|Ctrl+Tab
+|Focus on next tab.
+|-
+|Prev Tab
+|Ctrl+Shift+Tab
+|Focus on previous tab.
+|-
+|(filename)
+|Ctrl+1, Ctrl+2, etc.
+|Lists all tabs with hotkeys to switch focus to.
+|-
+|&nbsp;
+|
 |
 |-
 |HELP
 |
-|}
-
-
-{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
-|+FILE Menu
-|-
-! scope="col"|Menu Item
-! scope="col"|Description
-|-
-|New File
 |
 |-
-|Open File
+|Interactive Help
 |
+|Opens the Interactive Help pane. (Let's user mouseover functions/error messages and see help.)
 |-
-|Open Recent
+|Paste File to Pastebin
 |
-|-
-|Reopen Closed File
-|
-|-
-|Save File
-|
-|-
-|Save File As
-|
-|-
-|Print
-|
-|-
-|Close File
-|
-|-
-|Close All Files
-|
-|-
-|Exit
-|
-|}
-
-
-{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
-|+EDIT Menu
-|-
-! scope="col"|Menu Item
-! scope="col"|Description
-|-
-|Find
-|
-|-
-|Fine in Files
-|
-|-
-|Quick Find
-|
-|-
-|Replace
-|
-|-
-|Go to Line
-|
-|-
-|Line >
-|
-|-
-|Show Surrounding Parens
-|
-|}
-
-
-{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
-|+SHELL Menu
-|-
-! scope="col"|Menu Item
-! scope="col"|Description
-|-
-|Restart
-|
-|}
-
-
-{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
-|+PREFERENCES Menu
-|-
-! scope="col"|Menu Item
-! scope="col"|Description
-|-
-|Font
-|
-|-
-|Options
-|
-|}
-
-
-{| border="0" cellpadding="1" cellspacing="1" class="article-table article-table-selected" style="width: 500px;"
-|+HELP Menu
-|-
-! scope="col"|Menu Item
-! scope="col"|Description
+|Pastes the current tab (or just the selection) to Pastebin.
 |-
 |IDLE Help
-|
+|F1
+|Open the HTML/CHM IDLE Help file.
 |-
 |Python Docs
 |
+|Open the Python documentation.
 |-
 |About IDLE
 |
+|Open the About pane.
 |}
