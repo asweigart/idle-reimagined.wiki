@@ -169,6 +169,10 @@
 |Ctrl+F6
 |Restarts the interactive shell.
 |-
+|Clear Shell
+|
+|Clears the interactive shell (but does not restart).
+|-
 |Debugger
 |
 |Shows the Debugger pane.
