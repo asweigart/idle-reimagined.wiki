@@ -173,6 +173,10 @@
 |
 |Shows the Path Browser pane.
 |-
+|Package Manager
+|
+|Opens the PIP pane.
+|-
 |&nbsp;
 |
 |
