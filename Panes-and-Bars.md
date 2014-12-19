@@ -4,19 +4,19 @@ A pane or bar is an area of UI that is visible only sometimes. Panes occupy the 
 
 Panes are used for the following:
 
-* Debugger
-* Grep
-* Class Browser
-* Path Browser
-* Pastebin History
-* Configure
-* About
-* Interactive Help
-* Tutorials
-* Pip
+* [[Debugger Pane]]
+* [[Grep Pane]]
+* [[Class Browser Pane]]
+* [[Path Browser Pane]]
+* [[Pastebin Pane]]
+* [[Configure Pane]]
+* [[About Pane]]
+* [[Interactive Help Pane]]
+* [[Tutorials Pane]]
+* [[Pip Pane]]
 
 Bars are used for the following:
 
-* Find
-* Replace
-* Go to Line
+* [[Find Bar]]
+* [[Replace Bar]]
+* [[Go to Line Bar]]
