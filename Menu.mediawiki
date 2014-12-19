@@ -237,6 +237,10 @@
 |
 |Pastes the current tab (or just the selection) to Pastebin.
 |-
+|Show Recent Pastes
+|
+|Opens a pastebin tab with links to recent pastes, including delete links.
+|-
 |IDLE Help
 |F1
 |Open the HTML/CHM IDLE Help file.
