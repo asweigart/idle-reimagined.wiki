@@ -8,7 +8,7 @@ Sublime Text solves this by having a small bar at the bottom of the file editor 
 
 Implemented as a horizontal bar that appears when needed (see [[Panes and Bars]]), the new Find bar will not suffer from the problems currently in IDLE.
 
-Clicking on Find 
+Clicking on Find finds the next occurrence. Clicking on Find Prev finds in the up direction. Finds automatically wrap around the end of the file (displaying a message in the status bar). Doing any find will automatically find all occurrences of the text and highlight them, however the file editor will *navigate* to the next/previous occurrence in particular.
 
 ## Design
 
