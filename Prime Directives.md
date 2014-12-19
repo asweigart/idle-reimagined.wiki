@@ -7,7 +7,7 @@ The prime directives are the guiding principles behind the design of IR. They fo
 1. IR is fully-featured offline, but also has features for finding help or sharing code online.
 1. "Simple is better than complex."
 
-I've simplified the Prime Directives with the decision of using the existing IDLE codebase. A few corollaries to keep in mind follow from them: 
+I've simplified the Prime Directives with the decision of using the existing IDLE codebase. (See [[Why Use the Existing IDLE Codebase?]]) A few corollaries to keep in mind follow from them: 
 
 1. IR is meant to be a drop-in replacement of IDLE, and be installed with the default Python installer. Making it possible for IR to be adopted by Python leads a lot of the technical decisions behind it.
 1. IR's code will use the tkinter GUI toolkit, because it's the one bundled with Python.
