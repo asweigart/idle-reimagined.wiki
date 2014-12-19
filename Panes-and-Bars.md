@@ -24,6 +24,8 @@ Bars are used for the following:
 
 ## Pane Design
 
+Currently when IDLE has to display some extra bit of UI (say, for the Configure IDLE UI) it will display a pop up window. In IR, these pop up windows will be replaced by the concept of a Pane.
+
 Panes are hidden until summoned. The name/title is in the upper left corner of the pane. They have an ? help and X close buttons in the upper right corner:
 
     +----------------------------------+
@@ -37,7 +39,7 @@ Panes are hidden until summoned. The name/title is in the upper left corner of t
     |                                  |
     +----------------------------------+
 
-Pressing Esc will close a pane. Fields in the pane will be pre-populated with the values that were last in them. In general, panes will be the same height as the file editor part of the window, and take up less than 50% of the total width of the IDLE window. The width can be adjusted by the user.
+Pressing Esc will close a pane. Fields in the pane will be pre-populated with the values that were last in them. In general, panes will be the same height as the file editor part of the window, and take up less than 50% of the total width of the IDLE window. The width can be adjusted by the user. For simplicity, only at most one pane will be visible at a time.
 
 ## Bar Design
 
