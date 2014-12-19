@@ -13,7 +13,7 @@ The pastebin pane is accessible through Help > Paste to Pastebin
     | |                                                 | |
     | |                                                 | |
     | +-------------------------------------------------+ |
-    | Paste name: [My pasted code__----________]  [Paste] |
+    | Paste name: [My pasted code______________]  [Paste] |
     |                                                     |
     | [Name   ][Link   ][Timestamp][Size  ][    ][      ] |
     | |...     ...       ...        ...     Open  Delete| |
