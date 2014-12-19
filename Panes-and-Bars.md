@@ -17,6 +17,6 @@ Panes are used for the following:
 
 Bars are used for the following:
 
-* [[Find Bar]]
-* [[Replace Bar]]
+* [[Find Bar|Find / Replace Bar]]
+* [[Replace Bar|Find / Replace Bar]]
 * [[Go to Line Bar]]
