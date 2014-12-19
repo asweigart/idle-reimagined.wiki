@@ -2,7 +2,7 @@ Sending buggy code to instructors and mentors is a difficult problem, especially
 
 Pastebin sites (such as [pastebin.com](http://pastebin.com) , [hastebin.com](http://hastebin.com), [chopapp.com](http://chopapp.com) , and many others) solve this by giving the user a way to post plaintext and get a shortened URL. Users don't need accounts in order to post on these sites.
 
-A "Paste to Pastebin" will share the current tab (i.e. a .py file or the interactive shell) or, if text is highlighted, just a selection of text to a python.org pastebin. 
+A "Paste to Pastebin" menu item will share the current tab (i.e. a .py file or the interactive shell) or, if text is highlighted, just a selection of text to a python.org pastebin. 
 
 A small UI could show a history of shared items, along with timestamp, and a delete link in case text with sensitive information was accidentally shared. These pastes can be automatically deleted after 14 days. Size can be limited, such as 1 MB. This can also be a total pasted limit as well (say, 10 MB). Paste frequency can also be limited on the client-end (and enforced on the back-end).
 
