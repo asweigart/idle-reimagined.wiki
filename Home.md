@@ -1,10 +1,10 @@
 # Welcome to the Idle Reimagined Wiki
 
-IDLE Reimagined is the code name for a redesign for Python's default IDLE editor with focus as an educational tool. IDLE's chief utility is that it comes installed with Python, making it simple for newbies to start programming. But professional software developers don't use IDLE as their IDE. Instead of turning IDLE into a sophisticated IDE for professional software developers, it can be tooled with features specifically to make it friendly to those learning to program.
+IDLE Reimagined is the code name for a redesign for Python's default IDLE editor with focus as an educational tool. IDLE's chief utility is that it is **simple** and **comes installed with Python**. It works well for newbies to start programming, while professional software developers ignore it and use more sophisticated IDEs.
 
-If you would like to help, please join the [mailing list](https://groups.google.com/forum/#!forum/idle-reimagined/)
+These two facts make it a prime candidate to be drastically redesigned with features friendly specifically to those learning to program, without upsetting a user base that would want a sophisticated design for experts.
 
-The git repo for IR is at https://github.com/asweigart/idle-reimagined , but IR is still in the planning phases and there is no code yet.
+If you would like to help, please join the [mailing list](https://groups.google.com/forum/#!forum/idle-reimagined/). IR is still in the planning phases and there is no code yet.
 
 ![](http://inventwithpython.com/blogstatic/idlereimagined.png)
 
@@ -19,6 +19,8 @@ The git repo for IR is at https://github.com/asweigart/idle-reimagined , but IR
 All of these pages should be considered work-in-progress.
 
 [[Menu]] - Menu items.
+
+[[Panes and Bars]] - UI design pages for the panes and bars.
 
 [[Pastebin Feature]]
 
