@@ -1,0 +1,1 @@
+The About pane is accessible from Help > About IDLE. It's simply a big text field that shows all the information already in the About IDLE dialog, except not split into several sub-windows.
