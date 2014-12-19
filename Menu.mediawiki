@@ -21,6 +21,10 @@
 |Ctrl+O
 |Open file dialog. Can select multiple files.
 |-
+|Open Module...
+|Alt+M
+|Open module bar, which has autocomplete.
+|-
 |Recent Files >
 |
 |A list of recent files, and a Reopen Closed File (Ctrl+Shift+T) item.
@@ -168,6 +172,10 @@
 |Debugger
 |
 |Shows the Debugger pane.
+|-
+|Class Browser
+|Alt+C
+|Shows the Class Browser pane.
 |-
 |Path Browser
 |
