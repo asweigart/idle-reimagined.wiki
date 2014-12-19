@@ -1,0 +1,1 @@
+The Path Browser pane is the same design as the current File > Path Browser one: a tree-structure that lets the user view (and open) all the files on the system path. It will be accessible through the Run > Path Browser menu item. (This probably isn't the best place for it.)
