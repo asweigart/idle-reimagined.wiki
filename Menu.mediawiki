@@ -253,3 +253,5 @@
 |
 |Open the About pane.
 |}
+
+For RC and test releases, a phone home feature that returns the number of times each menu item is used can help determine which are the popular menu items and which can possibly be culled. Only the menu item usage is counted, not it's keyboard shortcut usage.
