@@ -4,22 +4,22 @@ The pastebin pane is accessible through Help > Paste to Pastebin
 
 ## Design
 
-    +-----------------------------------------------------+
-    | Pastebin                                        [X] |
-    | Text to paste to online pastebin:                   |
-    | +-------------------------------------------------+ |
-    | | Prepopulated from tab or selection              | |
-    | |                                                 | |
-    | |                                                 | |
-    | |                                                 | |
-    | +-------------------------------------------------+ |
-    | Paste name: [My pasted code______________]  [Paste] |
-    |                                                     |
-    | [Name   ][Link   ][Timestamp][Size  ][    ][      ] |
-    | |...     ...       ...        ...     Open  Delete| |
-    | |...     ...       ...        ...     Open  Delete| |
-    | |...     ...       ...        ...     Open  Delete| |
-    | |...     ...       ...        ...     Open  Delete| |
-    | |...     ...       ...        ...     Open  Delete| |
-    | +-------------------------------------------------+ |
-    +-----------------------------------------------------+
+    +-----------------------------------------------------------+
+    | Pastebin                                              [X] |
+    | Text to paste to online pastebin:                         |
+    | +-------------------------------------------------------+ |
+    | | Prepopulated from tab or selection                    | |
+    | |                                                       | |
+    | |                                                       | |
+    | |                                                       | |
+    | +-------------------------------------------------------+ |
+    | Paste name: [My pasted code____________________]  [Paste] |
+    |                                                           |
+    | [Name   ][Link   ][Timestamp][Size  ][    ][    ][      ] |
+    | |...     ...       ...        ...     Copy  Open  Delete| |
+    | |...     ...       ...        ...     Copy  Open  Delete| |
+    | |...     ...       ...        ...     Copy  Open  Delete| |
+    | |...     ...       ...        ...     Copy  Open  Delete| |
+    | |...     ...       ...        ...     Copy  Open  Delete| |
+    | +-------------------------------------------------------+ |
+    +-----------------------------------------------------------+
