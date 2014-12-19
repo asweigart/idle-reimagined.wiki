@@ -6,7 +6,7 @@ A "Paste to Pastebin" menu item will share the current tab (i.e. a .py file or t
 
 A small UI could show a history of shared items, along with timestamp, and a delete link in case text with sensitive information was accidentally shared. These pastes can be automatically deleted after 14 days. Size can be limited, such as 1 MB. This can also be a total pasted limit as well (say, 10 MB). Paste frequency can also be limited on the client-end (and enforced on the back-end).
 
-Each IDLE install can have a GUID for ID'ing pasters to track the limit. However, ultimately the back end will have to not trust this.
+Each IDLE install can have a GUID for ID'ing pasters to track the limit. However, ultimately the back end will have to not trust this. This GUID could change whenever there are no more pastes under the previous GUID (this simple trick helps prevent spying on other people's pastes by knowing there GUID.)
 
 A warning should be displayed in the UI not to rely on these pastes as a backup.
 
