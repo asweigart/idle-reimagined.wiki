@@ -2,19 +2,29 @@ Sending buggy code to instructors and mentors is a difficult problem, especially
 
 Pastebin sites (such as [pastebin.com](http://pastebin.com) , [hastebin.com](http://hastebin.com), [chopapp.com](http://chopapp.com) , and many others) solve this by giving the user a way to post plaintext and get a shortened URL. Users don't need accounts in order to post on these sites.
 
-The pastebin feature could be as simple as a "Share on Pastebin" menu item, which would automatically handle sharing the current file and returning a shortened url. This url could be emailed or tweeted as needed.
+A "Paste to Pastebin" will share the current tab (i.e. a .py file or the interactive shell) or, if text is highlighted, just a selection of text to a python.org pastebin. 
 
-A small UI could show a history of shared items, along with a delete link in case text with sensitive information was accidentally shared.
+A small UI could show a history of shared items, along with timestamp, and a delete link in case text with sensitive information was accidentally shared. These pastes can be automatically deleted after 14 days. Size can be limited, such as 1 MB. This can also be a total pasted limit as well (say, 10 MB). Paste frequency can also be limited on the client-end (and enforced on the back-end).
+
+Each IDLE install can have a GUID for ID'ing pasters to track the limit. However, ultimately the back end will have to not trust this.
+
+A warning should be displayed in the UI not to rely on these pastes as a backup.
 
 Features such as logging in to pastebin to post under a certain account would be complicated and not supported.
 
+Pastes are not publicly browse-able. You must have the link in order to view a paste.
+
+Links to other free pastebin service websites can be given as well.
+
 ## Backend Implementation
 
-In order to reduce dependency on any single service, the pastebin feature should be set up with multiple web pastebins. Ideally, the PSF could administer it's own pastebin service on python.org. By having the service lack rich features and a web interface (only pasteable through IDLE), this service wouldn't require large amounts of bandwidth or administration. The website for this service would in effect be read-only.
+Despite the expense of maintaining this online service, it would be best for Python.org to administer the IDLE pastebin. This can be more manageable by lacking rich features and a web interface (i.e. only pasteable through IDLE).
 
-Additionally a captcha feature could be added in cases where an IP address is spamming too many pastes. This would be a low-priority feature however.
+Pastes would not be editable (except for deleting by accessing a link) and would automatically delete after a set period (e.g. 14 days).
 
-Alternatively, the APIs for several pastebin websites could be supported in IDLE.
+Security is focused on spam control. Individual pastes can be limited in size (e.g. 1 MB) and the total amount of pastes from a GUID can be limited (e.g. 10 MB). Paste frequency from an IP can be limited as well. To mitigate, links to other pastebin sites can be given to the user if the pastebin service is down or blocking them.
+
+A Report feature can allow others to report a paste as spam or inappropriate. Reported pastes can be auto deleted after a number of reports.
 
 <span style="font-size:20px;">Sending Code Through Email is Error-Prone</span>
 
