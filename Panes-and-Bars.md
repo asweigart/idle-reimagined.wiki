@@ -13,6 +13,7 @@ Panes are used for the following:
 * About
 * Interactive Help
 * Tutorials
+* Pip
 
 Bars are used for the following:
 
