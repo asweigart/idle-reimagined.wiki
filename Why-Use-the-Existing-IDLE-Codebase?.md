@@ -8,4 +8,4 @@ As an example for this case, IDLEX (the only other IDE written in Python with tk
 
 Ideally, I'd like to have a release candidate of IR done sometime in 2015. There is a large emphasis on minimizing risk by reducing the amount of effort needed to bring IR to completion. Basically, **if IR takes longer than several months to complete, most likely it will NEVER be completed**.
 
-IR is not a moonshot. Small steps will be a big win for IDLE and the Python community.
+Time is of the essence. As mobile platforms begin replacing desktop/laptops, the audience for IDLE will also be shrinking. IR is not a moonshot. Small steps will be a big win for IDLE and the Python community.
