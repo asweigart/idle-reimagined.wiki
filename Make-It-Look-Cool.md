@@ -11,6 +11,10 @@ The font can be changed, but the default font can be something more modern. What
 1. Be monospace.
 1. Be installed by default on the operating system.
 
+[This page tells what the defaults for Sublime Text are.](https://stackoverflow.com/questions/25857899/what-is-the-default-font-of-sublime-text). On Wndows it's Consolas, on Mac OS X it's Menlo Regular, on Linux it's Monospace.
+
+The font can be configured from the Configure IDLE pane. The font and size can be set here. Unlike the current Configure IDLE screen, there will not be an option to use Bold text.
+
 ## Color Schemes
 
 IDLE already supports color schemes, selectable from the Options > Configure IDLE... window. However, there is only "IDLE Classic" and "IDLE New". We can add several color schemes used by modern systems such as Sublime Text and [Pygments](http://pygments.org/demo/):
