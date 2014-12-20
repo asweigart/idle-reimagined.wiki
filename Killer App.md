@@ -4,7 +4,7 @@ These are the features that will distinguish IR and make it a good candidate to 
 
 1. Single window design, with file editor on the upper pane and interactive shell on the lower pane. (No more confusing separate windows for shell & file editor.)
 1. Tabbed file editor.
-1. Foreign language support. (Though Python's keywords and standard library will still be in English, IDLE itself can be multi-lingual.)
+1. [[Foreign language support|Foreign Language Feature]]. (Though Python's keywords and standard library will still be in English, IDLE itself can be multi-lingual.)
 1. Tutorial plugin system for Codecademy-like tutorials.
 1. Integrated pip GUI to install packages.
 1. [[Pastebin Feature]] . (Easily share code with those who can help you.)
