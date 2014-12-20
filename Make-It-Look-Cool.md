@@ -20,3 +20,16 @@ IDLE already supports color schemes, selectable from the Options > Configure IDL
 ## Sliding/Transition Animations
 
 When the [[Panes and Bars]] appear or disappear, a sliding transition effect would look cooler than a simple appear-and-rerender-the-ui effect. This could also be used for the tabs at the top of the file editor area (think of the behavior in Chrome/Firefox/Sublime Text when tabs are added/closed).
+
+## Flat Design
+
+IR will adopt a flat design for it's general look. Mostly this is to shift IDLE away from it's "classic-looking" GUI style and make it appear more modern and simple. In practice this means discouraging the use of gradients, drop shadows, and beveled buttons. (Tkinter already does this.)
+
+Buttons in particular should use a FLAT or GROOVE relief style, [which tkinter provides](http://www.tutorialspoint.com/python/tk_relief.htm):
+
+![](http://inventwithpython.com/blogstatic/idlereimagined/tkrelief.jpg)
+
+Related reading:
+
+- [The history of flat design: How efficiency and minimalism turned the digital world flat](http://thenextweb.com/dd/2014/03/19/history-flat-design-efficiency-minimalism-made-digital-world-flat/)
+- [Why is Flat Design So Popular?](http://www.commonplaces.com/blog/why-flat-design-so-popular)
