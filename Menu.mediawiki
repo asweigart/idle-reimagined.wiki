@@ -161,6 +161,10 @@
 |F5
 |Runs the current tab.
 |-
+|Run Module with Arguments
+|
+|Opens the Run pane, with CLI argument and cwd options.
+|-
 |Save All on Run
 |
 |When checked, all files save when a tab is Run'd.
