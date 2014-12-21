@@ -14,6 +14,7 @@ Panes are used for the following:
 * [[Interactive Help Pane]]
 * [[Tutorials Pane]]
 * [[Pip Pane]]
+* [[Run Pane]]
 
 Bars are used for the following:
 
