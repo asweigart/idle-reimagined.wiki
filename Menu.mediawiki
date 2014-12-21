@@ -113,6 +113,10 @@
 |Ctrl+G
 |Opens the Goto bar to enter a line number to navigate to.
 |-
+|Show Call Tips
+|Ctrl+\
+|Navigate to the other bracket/parenthesis.
+|-
 |Jump to Matching Bracket
 |Ctrl+M
 |Navigate to the other bracket/parenthesis.
