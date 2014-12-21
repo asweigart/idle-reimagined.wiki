@@ -8,6 +8,8 @@ If you would like to help, please join the [mailing list](https://groups.google.
 
 ![](http://inventwithpython.com/blogstatic/idlereimagined.png)
 
+Most of the content on this wiki is written by Al Sweigart, and I tend to use first-person in the writing. Don't think that any of the design decisions are final even if they are written in an affirmative tone.
+
 [[Killer App]] - What makes IR (IDLE Reimagined) an awesome replacement for IDLE.
 
 [[Prime Directives]] - The guiding design principles for the IR project.
