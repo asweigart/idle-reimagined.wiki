@@ -9,9 +9,13 @@ Thought should be given as to what the first impression is when IDLE first start
 For example, the interactive shell pane could run the following instructions at start up to help indicate that code can be typed at the &gt;&gt;&gt; prompt:
 
 `>>> 2 + 2`
+
 `4`
+
 `>>> myName = 'Python'`
+
 `>>> print('Hello world, from ' + myName + '!')`
+
 `Hello world, from Python!`
 
 This would:
