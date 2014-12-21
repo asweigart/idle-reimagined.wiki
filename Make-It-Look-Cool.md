@@ -1,5 +1,25 @@
 Tkinter is not the most modern looking GUI toolkit. And while "looking cool" won't override UI design decisions for IR, there are visual design improvements that can be made. This page lists various ideas for visual design improvements to IR.
 
+## First Impression
+
+IDLE should be approachable, whether the user is young, is not a native-English speaker, or unfamiliar with computers and sees IDLE as a weird version of Microsoft Word.
+
+Thought should be given as to what the first impression is when IDLE first starts up for new users. It should overcome the "blank editor" intimidation.
+
+For example, the interactive shell pane could run the following instructions at start up to help indicate that code can be typed at the &gt;&gt;&gt; prompt:
+
+`>>> 2 + 2`
+`4`
+`>>> myName = 'Python'`
+`>>> print('Hello world, from ' + myName + '!')`
+`Hello world, from Python!`
+
+This would:
+
+1. Point out that you can type commands into the &gt;&gt;&gt; prompt.
+1. Python can do math.
+1. Python has variables that you can then print to the screen.
+
 ## Font
 
 IDLE currently uses the Courier font, which has a typewriter and old look to it:
