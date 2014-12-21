@@ -2,7 +2,7 @@
 
 These are the features that will distinguish IR and make it a good candidate to replace IDLE:
 
-1. Single window design, with file editor on the upper pane and interactive shell on the lower pane. (No more confusing separate windows for shell & file editor.)
+1. Single window design, with file editor on the upper pane and interactive shell on the lower pane. (No more confusing separate windows for shell & file editor, while encouraging experimenting with the interactive shell even as the user is writing a program.)
 1. Tabbed file editor.
 1. [[Foreign language support|Foreign Language Feature]]. (Though Python's keywords and standard library will still be in English, IDLE itself can be multi-lingual.)
 1. Tutorial plugin system for Codecademy-like tutorials.
@@ -11,7 +11,7 @@ These are the features that will distinguish IR and make it a good candidate to 
 1. [[Better Tracebacks]] with more information.
 1. [[Plain-Spoken Error Messages Feature]] translations. Instant Google-search for error messages.
 1. Detects and warns if you are trying to run Python 2 code on Python 3.
-1. Lightweight real-time lint tool that will point out missing variables and syntax errors. (Checks for errors, but does not check for style or PEP8.)
+1. Lightweight [[real-time lint]] tool that will point out missing variables and syntax errors. (Checks for errors, but does not check for style or PEP8.)
 
 ## Notes
 
