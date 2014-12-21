@@ -2,7 +2,7 @@ This feature is based off of the Scratch editor's foreign language support. A si
 
 The language will be selectable from the top-level "A / あ" menu item. This will make it easy to identify should the user accidentally change the language, and also easy for non-English speakers to find the language selection feature.
 
-The [gettext module](https://docs.python.org/3/library/gettext.html) is in the Python standard library and can be used for this "I18N" internationalization work.
+The [gettext module](https://docs.python.org/3/library/gettext.html) is in the Python standard library and can be used for this "I18N" internationalization work. I've written a [blog post tutorial on gettext](http://inventwithpython.com/blog/2014/12/20/translate-your-python-3-program-with-the-gettext-module/) (though I'm not an expert).
 
 ![](http://inventwithpython.com/blogstatic/scratch_languages1.png)
 
