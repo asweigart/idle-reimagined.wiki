@@ -1,5 +1,7 @@
 Tkinter is not the most modern looking GUI toolkit. And while "looking cool" won't override UI design decisions for IR, there are visual design improvements that can be made. This page lists various ideas for visual design improvements to IR.
 
+IR targets resolutions of 1366x768 and larger.
+
 ## First Impression
 
 IDLE should be approachable, whether the user is young, is not a native-English speaker, or unfamiliar with computers and sees IDLE as a weird version of Microsoft Word.
