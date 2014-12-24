@@ -12,7 +12,7 @@ The [gettext module](https://docs.python.org/3/library/gettext.html) is in the P
 
 ##What Should Be Translated?
 
-This is a list of things that will not be translated:
+This is a list of things that will **not** be translated:
 
 - Python keywords
 - Python standard library names (modules, functions, etc.)
