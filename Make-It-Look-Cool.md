@@ -41,6 +41,10 @@ The font can be changed, but the default font can be something more modern. What
 
 The font can be configured from the Configure IDLE pane. The font and size can be set here. Unlike the current Configure IDLE screen, there will not be an option to use Bold text.
 
+Ideally this monospace font would support a wide set of characters. IDLE currently shows non-ASCII characters at different widths from ASCII characters:
+
+![](http://inventwithpython.com/blogstatic/idlereimagined/unicode_monospace.jpg)
+
 ## Color Schemes
 
 IDLE already supports color schemes, selectable from the Options > Configure IDLE... window. However, there is only "IDLE Classic" and "IDLE New". We can add several color schemes used by modern systems such as Sublime Text and [Pygments](http://pygments.org/demo/):
