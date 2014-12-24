@@ -16,6 +16,7 @@ This is a list of things that will **not** be translated:
 
 - Python keywords
 - Python standard library names (modules, functions, etc.)
+- The IDLE source code (comments, documentation)
 - Any part of the Python language. (Basically, leave Python itself untouched)
 
 Here is what should be translated:
