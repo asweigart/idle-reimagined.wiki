@@ -17,7 +17,7 @@ These are the features that will distinguish IR and make it a good candidate to 
 
 These probably should be added as general IDLE enhancements, but are things I'd like to see in IR.
 
-1. Line numbers in the file editor. (See http://bugs.python.org/issue17535 )
+1. Line numbers in the file editor. (Maybe. It might be better to have them off by default though. See http://bugs.python.org/issue17535 )
 1. Auto-save to protect against losing data if IDLE crashes. (See http://bugs.python.org/issue19042 )
 
 ## Notes
