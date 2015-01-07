@@ -10,6 +10,10 @@ The [gettext module](https://docs.python.org/3/library/gettext.html) is in the P
 
 ![](http://inventwithpython.com/blogstatic/scratch_languages2.png)
 
+This has been discussed on the mailing list: https://mail.python.org/pipermail/idle-dev/2013-April/003254.html
+
+There is an open issue for this on the Python tracker: http://bugs.python.org/issue17776
+
 ##What Should Be Translated?
 
 This is a list of things that will **not** be translated:
