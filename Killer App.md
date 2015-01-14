@@ -19,6 +19,7 @@ These probably should be added as general IDLE enhancements, but are things I'd 
 
 1. Line numbers in the file editor. (Maybe. It might be better to have them off by default though. See http://bugs.python.org/issue17535 )
 1. Auto-save to protect against losing data if IDLE crashes. (See http://bugs.python.org/issue19042 )
+1. Detect if changes have been made on disk and automatically update the editor (if changes haven't been made). (This is what Sublime Text does.)
 
 ## Notes
 
