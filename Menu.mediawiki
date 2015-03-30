@@ -201,6 +201,10 @@
 |
 |Opens the PIP pane.
 |-
+|Show Expression Evaluation
+|
+|Prompts the user for an expression to evaluate.
+|-
 |&nbsp;
 |
 |
