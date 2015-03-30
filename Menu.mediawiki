@@ -165,11 +165,11 @@
 |
 |(top level menu)
 |-
-|Run Module
+|Save & Run Module
 |F5
 |Runs the current tab.
 |-
-|Run Module with Arguments
+|Save & Run Module with Arguments
 |
 |Opens the Run pane, with CLI argument and cwd options.
 |-
