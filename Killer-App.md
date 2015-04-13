@@ -20,6 +20,7 @@ These probably should be added as general IDLE enhancements, but are things I'd 
 
 1. Line numbers in the file editor. (Maybe. It might be better to have them off by default though. See http://bugs.python.org/issue17535 )
 1. Detect if changes have been made on disk and automatically update the editor (if changes haven't been made). (This is what Sublime Text does.)
+1. Start window as maximized. (Nobody seems to maximize the window when it first starts.)
 
 ## Notes
 
