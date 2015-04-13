@@ -50,7 +50,7 @@ IDLE has several problems, listed in this blog post: [http://inventwithpython.co
 
 ==IDLEX==
 
-IR should not be extensible or have plugins. This makes it complex.
+TODO
 
 ==Eclipse (PyDev)==
 
