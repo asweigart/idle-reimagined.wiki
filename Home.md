@@ -6,7 +6,7 @@ These two facts make it a prime candidate to be drastically redesigned with feat
 
 If you would like to help, please join the [mailing list](https://groups.google.com/forum/#!forum/idle-reimagined/). IR is still in the planning phases and there is no code yet.
 
-I presented the core ideas of IDLE Reimagined in Montreal at [PyCon 2015's Education Summit](https://www.youtube.com/watch?v=u58DiW_t2lM).
+[I presented the core ideas of IDLE Reimagined in Montreal at PyCon 2015's Education Summit](https://www.youtube.com/watch?v=u58DiW_t2lM).
 
 ![](http://inventwithpython.com/blogstatic/idlereimagined.png)
 
