@@ -40,3 +40,35 @@ Or, if the code is not in the body of the email, email anti-virus features remov
 Sending emails directly from IR would introduce several complicated setup issues for SMTP configuration, firewall issues, and having access to an email account. IR would only have a send feature, making replies a separate step.
 
 Also, this would be a case of [Zawinsky's Law](https://en.wikipedia.org/wiki/Jamie_Zawinski#Zawinski.27s_law_of_software_envelopment).
+
+## Comments
+
+beni.cherniavsky@gmail.com:
+> While using a PSF-hosted service has obvious trust benefits, I think existing external services should be considired — at least as inspiration.
+> 
+>  1. Saving effort - tho backend & anti-abuse discussed above sounds quite non-trivial.
+>     (Most of the effort could also be saved by hosting an existing open source server instead of custom development.)
+>
+>  2. There are existing services that offer *so much more* than just a pastebin!
+>
+>   - https://gist.github.com offers comments (though not per-line as elsewhere on github)
+>     and versioning (underneath it's actual git; that's not important to beginners asking for help but
+>     what *is* useful is that the receiver of the link can click "Fork" -> "Edit" -> modify the code,
+>     and send back a link to the prettily highlighted changes ([example](https://gist.github.com/cben/bee6c0b7425739a21166/revisions)).
+>
+>   - http://chopapp.com/ supports per-line comments ([example](http://chopapp.com/#ypuo7962)).
+>
+>   - There are platforms for collaborating on code in real time — shared editing, chat and the like.
+>     https://floobits.com is a good example of what's possible.
+>
+> The point is that if the use case is sending code to a mentor, you can do better than emails with code replaced by pastebin links — the whole **conversation** could happen on the code page.
+>
+>   - https://ideone.com, http://codepad.org/, http://code.runnable.com can **run** your code (as well as a forked/modified variant of the code).
+>     The first 2 do batch->stdout execution, Runnable lets you interact via a live shell console or even expose a running web server ([example](http://code.runnable.com/Unq2c2CaTc52AAAm/basic-turbogears-example-for-python)).
+>
+>       - Some such as https://trinket.io/python run a subset of python directly in the browser.
+>         (Trinket is based on Skulpt; Brython and PyPy.js based options might also exist.)
+>         That's very neat but less appropriate for users coming from IDLE (it'd be confusing when code that worked in IDLE doesn't work there).
+>
+> https://PythonAnywhere.com has the tech to do all of the above.  Running a file (">>>" button) creates a "python -i" live console — after it's done you can inspect variables and call functions.  This console can be shared by url, and all interaction is mirrored in real-time ([example](https://www.pythonanywhere.com/shared_console/3a1f6b9d-ce6a-40fa-9bd5-bd4568018959)), though the only way to get the url is have PythonAnywhere email it.
+> The missing piece is actually being a pastebin: (1) being able to share a file by URL, not a console (2) being  able to create & share a file without registration.  But I suspect they'd be happy to add those.
