@@ -72,3 +72,7 @@ beni.cherniavsky@gmail.com:
 >
 > https://PythonAnywhere.com has the tech to do all of the above.  Running a file (">>>" button) creates a "python -i" live console — after it's done you can inspect variables and call functions.  This console can be shared by url, and all interaction is mirrored in real-time ([example](https://www.pythonanywhere.com/shared_console/3a1f6b9d-ce6a-40fa-9bd5-bd4568018959)), though the only way to get the url is have PythonAnywhere email it.
 > The missing piece is actually being a pastebin: (1) being able to share a file by URL, not a console (2) being  able to create & share a file without registration.  But I suspect they'd be happy to add those.
+>
+> ----
+>
+> BTW, "Paste to Pastebin" would be a bad name for the menu item, as beginner programmers might have no idea what's a pastebin and why they'd want it.  Something like "Share online..." would be better.
