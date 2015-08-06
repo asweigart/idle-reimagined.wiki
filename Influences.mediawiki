@@ -58,3 +58,5 @@ Eclipse is a fully-featured IDE for professional developers, but this complexity
 
 # Numerous panes in the window.
 # Project files that make use of several other files. IR should follow IDLE in that it opens individual .py files.
+# Refactoring tools.
+# Integrated version control.
