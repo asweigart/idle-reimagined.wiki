@@ -1,0 +1,131 @@
+This isn't directly related the IR. I've opened an issue on the Python bug tracker to add native names for the things in the turtle module. This is so that students in non-English countries can code in their native language.
+
+The issue is here: https://bugs.python.org/issue24990
+
+This wiki page is so that others can provide translations for the various names in the turtle module, as detailed in the below table. **NOTE:** When adding translations, separate words with a space and without the parentheses. The names will later be formatted to fit the code style of the turtle module. That is, put "set x" not "setx" or "set_x()".
+
+If you have reviewed all of the terms for a language VERY CAREFULLY, please put your name at the top of the column.
+
+Thank you!
+
+| ENGLISH (asweigart)       |
+|---------------------------|
+| TurtleScreen              |
+| RawTurtle                 |
+| RawPen                    |
+| Turtle                    |
+| Pen                       |
+| forward()                 |
+| backward()                |
+| right()                   |
+| left()                    |
+| goto()                    |
+| setpos()                  |
+| setposition()             |
+| setx()                    |
+| sety()                    |
+| setheading()              |
+| home()                    |
+| circle()                  |
+| dot()                     |
+| stamp()                   |
+| clearstamp()              |
+| clearstamps()             |
+| undo()                    |
+| speed()                   |
+| position()                |
+| towards()                 |
+| xcor()                    |
+| ycor()                    |
+| heading()                 |
+| distance()                |
+| degrees()                 |
+| radians()                 |
+| pendown()                 |
+| penup()                   |
+| pensize()                 |
+| pen()                     |
+| isdown()                  |
+| color()                   |
+| pencolor()                |
+| fillcolor()               |
+| reset()                   |
+| clear()                   |
+| write()                   |
+| showturtle()              |
+| hideturtle()              |
+| shape()                   |
+| resizemode()              |
+| shapesize()               |
+| turtlesize()              |
+| shearfactor()             |
+| settiltangle()            |
+| tiltangle()               |
+| tilt()                    |
+| shapetransform()          |
+| get_shapepoly()           |
+| onclick()                 |
+| onrelease()               |
+| ondrag()                  |
+| begin_poly()              |
+| end_poly()                |
+| get_poly()                |
+| clone()                   |
+| getturtle()               |
+| getpen()                  |
+| getscreen()               |
+| setundobuffer()           |
+| undobufferentries()       |
+| bgcolor()                 |
+| bgpic()                   |
+| clearscreen()             |
+| resetscreen()             |
+| screensize()              |
+| setworldcoordinates()     |
+| delay()                   |
+| tracer()                  |
+| update()                  |
+| listen()                  |
+| onkey()                   |
+| onkeyrelease()            |
+| onkeypress()              |
+| onclick()                 |
+| onscreenclick()           |
+| ontimer()                 |
+| mainloop()                |
+| done()                    |
+| mode()                    |
+| colormode()               |
+| getcanvas()               |
+| getshapes()               |
+| register_shape()          |
+| addshape()                |
+| turtles()                 |
+| window_height()           |
+| window_width()            |
+| textinput()               |
+| numinput()                |
+| bye()                     |
+| exitonclick()             |
+| setup()                   |
+| title()                   |
+| arrow                     |
+| turtle                    |
+| circle                    |
+| square                    |
+| triangle                  |
+| classic                   |
+| auto                      |
+| user                      |
+| noresize                  |
+| black                     |
+| blue                      |
+| brown                     |
+| orange                    |
+| gray                      |
+| green                     |
+| purple                    |
+| pink                      |
+| yellow                    |
+| red                       |
+| white                     |
