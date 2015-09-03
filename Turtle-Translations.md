@@ -8,6 +8,8 @@ If you have reviewed all of the terms for a language VERY CAREFULLY, please put 
 
 Thank you!
 
+The following has been initially populated by results from Google translate. Until a native speaker can sign off on them, they are **not** suitable to use.
+
 | ENGLISH (asweigart)       | SPANISH                   | GERMAN                    | FRENCH                    | ARABIC                    | HINDI                     | PORTUGUESE                | BENGALI                   | RUSSIAN                   | JAPANESE                  | CHINESE_SIMPLIFIED        |
 |---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
 | TurtleScreen              | pantalla de tortuga       | Schildkröten-Bildschirm    | écran de tortue           | شاشة سلحفاة               | कछुआ स्क्रीन              | tela de tartaruga         | কচ্ছপ পর্দা               | экран черепаха            | カメ画面                      | 龟屏幕                       |
