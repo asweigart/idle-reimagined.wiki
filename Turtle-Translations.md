@@ -58,7 +58,7 @@ The following has been initially populated by results from Google translate. Unt
 |                     | resizemode()              | modo de cambio tamaño     |
 |                     | shapesize()               | tamaño de la figura        |
 |                     | turtlesize()              | tamaño de la tortuga   |
-|                     | shearfactor()             | factor de cizalla         |
+|                     | shearfactor()             | factor de inclinación         |
 |                     | settiltangle()            | fijar ángulo rotación |
 |                     | tiltangle()               | ángulo de rotación     |
 |                     | tilt()                    | rotar               |
