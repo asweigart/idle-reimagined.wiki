@@ -128,6 +128,12 @@ The following has been initially populated by results from Google translate. Unt
 |                     | yellow                    | amarillo                  |
 |                     | red                       | rojo                      |
 |                     | white                     | blanco                    |
+|                     | Too small | demasiado pequeña | 
+|                     | The allowed minimum value is %s. Please try again. | El valor mínimo permitido es %s. Por favor, inténtelo de nuevo. | 
+|                     | Too large | demasiado grande | 
+|                     | The allowed maximum value is %s. Please try again. | El valor máximo permitido es %s. Por favor, inténtelo de nuevo. | 
+|                     | Illegal value | valor ilegal | 
+|                     | Not a floating point value. Please try again. | No es un valor de punto flotante. Por favor, vuelva a intentarlo. | 
 
 
 |Term Used by Scratch | ENGLISH (asweigart)       | GERMAN                    | FRENCH                    | ARABIC                    | HINDI                     | PORTUGUESE                | BENGALI                   | RUSSIAN                   | JAPANESE                  | CHINESE_SIMPLIFIED        |
