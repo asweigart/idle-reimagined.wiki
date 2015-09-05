@@ -10,7 +10,7 @@ Thank you!
 
 The following has been initially populated by results from Google translate. Until a native speaker can sign off on them, they are **not** suitable to use.
 
-|Term Used by Scratch | ENGLISH (asweigart)       | SPANISH                   |
+|Term Used by Scratch | ENGLISH (asweigart)       | SPANISH (aleperno)        |
 |---------------------|---------------------------|---------------------------|
 |                     | TurtleScreen              | pantalla tortuga      |
 |                     | RawTurtle                 | tortuga bruta             |
