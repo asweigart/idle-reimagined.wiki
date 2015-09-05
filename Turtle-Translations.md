@@ -25,7 +25,7 @@ The following has been initially populated by results from Google translate. Unt
 | Y                   | setx()                    | fijar x                   |
 | Y                   | sety()                    | fijar y                   |
 | Y                   | setheading()              | fijar dirección           |
-|                     | home()                    | casa                      |
+|                     | home()                    | origen                    |
 |                     | circle()                  | círculo                   |
 |                     | dot()                     | punto                     |
 | Y                   | stamp()                   | sello                     |
