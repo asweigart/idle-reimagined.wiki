@@ -12,16 +12,16 @@ The following has been initially populated by results from Google translate. Unt
 
 |Term Used by Scratch | ENGLISH (asweigart)       | SPANISH                   |
 |---------------------|---------------------------|---------------------------|
-|                     | TurtleScreen              | pantalla de tortuga       |
-|                     | RawTurtle                 | tortuga prima             |
-|                     | RawPen                    | lápiz prima               |
+|                     | TurtleScreen              | pantalla tortuga      |
+|                     | RawTurtle                 | tortuga bruta             |
+|                     | RawPen                    | lápiz bruto               |
 |                     | Turtle                    | Tortuga                   |
 | Y                   | Pen                       | Lápiz                     |
 |                     | forward()                 | adelante                  |
 |                     | backward()                | atrás                     |
 | Y                   | right()                   | derecho                   |
 | Y                   | left()                    | izquierda                 |
-| Y                   | goto()                    | ir                        |
+| Y                   | goto()                    | ir a                       |
 | Y                   | setx()                    | fijar x                   |
 | Y                   | sety()                    | fijar y                   |
 | Y                   | setheading()              | fijar dirección           |
@@ -49,39 +49,39 @@ The following has been initially populated by results from Google translate. Unt
 | Y                   | color()                   | color                     |
 |                     | pencolor()                | color de lápiz            |
 |                     | fillcolor()               | color de relleno          |
-|                     | reset()                   | reajustar                 |
+|                     | reset()                   | reiniciar                 |
 | Y                   | clear()                   | borrar                    |
 |                     | write()                   | escribir                  |
 | Y                   | showturtle()              | mostrar                   |
 | Y                   | hideturtle()              | esconder                  |
-|                     | shape()                   | forma                     |
-|                     | resizemode()              | modo de cambiar el tamaño |
-|                     | shapesize()               | tamaño de la forma        |
-|                     | turtlesize()              | el tamaño de la tortuga   |
+|                     | shape()                   | figura                    |
+|                     | resizemode()              | modo de cambio tamaño     |
+|                     | shapesize()               | tamaño de la figura        |
+|                     | turtlesize()              | tamaño de la tortuga   |
 |                     | shearfactor()             | factor de cizalla         |
-|                     | settiltangle()            | conjunto ángulo de inclinación |
-|                     | tiltangle()               | ángulo de inclinación     |
-|                     | tilt()                    | inclinación               |
-|                     | shapetransform()          | forma a transformar       |
-|                     | get_shapepoly()           | tener forma de polígono   |
+|                     | settiltangle()            | fijar ángulo rotación |
+|                     | tiltangle()               | ángulo de rotación     |
+|                     | tilt()                    | rotar               |
+|                     | shapetransform()          | transformar figura      |
+|                     | get_shapepoly()           | obtener forma de polígono   |
 | Y                   | onclick()                 | al hacer clic             |
-|                     | onrelease()               | sobre la liberación       |
-|                     | ondrag()                  | el arrastre               |
-|                     | begin_poly()              | comenzará polígono        |
-|                     | end_poly()                | polígono final            |
+|                     | onrelease()               | al liberar     |
+|                     | ondrag()                  | el arrastrar               |
+|                     | begin_poly()              | comienzo polígono        |
+|                     | end_poly()                | fin polígono            |
 |                     | get_poly()                | obtener polígono          |
-| Y                   | clone()                   | clon                      |
+| Y                   | clone()                   | clonar                      |
 |                     | getturtle()               | obtener tortuga           |
-|                     | getpen()                  | conseguir lápiz           |
+|                     | getpen()                  | obtener lápiz           |
 |                     | getscreen()               | obtener la pantalla       |
-|                     | setundobuffer()           | fijar búfer de deshacer   |
+|                     | setundobuffer()           | establecer búfer de deshacer   |
 |                     | undobufferentries()       | tamaño del búfer de deshacer |
 |                     | bgcolor()                 | color de fondo            |
 |                     | bgpic()                   | imagen de fondo           |
 |                     | clear()                   | borrar                    |
-|                     | reset()                   | reajustar                 |
+|                     | reset()                   | reiniciar                 |
 |                     | screensize()              | tamaño de pantalla        |
-|                     | setworldcoordinates()     | establecidos coordenadas mundo |
+|                     | setworldcoordinates()     | fijar coordenadas mundo |
 |                     | delay()                   | retraso                   |
 |                     | tracer() (animation)      | animación                 |
 |                     | update() (redraw)         | redibujar                 |
@@ -89,23 +89,23 @@ The following has been initially populated by results from Google translate. Unt
 |                     | onkey()                   | en la tecla               |
 |                     | onkeyrelease()            | al soltar la tecla        |
 |                     | onkeypress()              | al pulsar la tecla        |
-|                     | onscreenclick()           | haz clic en la pantalla   |
-|                     | ontimer()                 | el temporizador           |
+|                     | onscreenclick()           | al clickear en la pantalla   |
+|                     | ontimer()                 | temporizador           |
 |                     | mainloop()                | bucle principal           |
 |                     | done()                    | hecho                     |
 |                     | mode()                    | modo                      |
 |                     | colormode()               | modo de color             |
-|                     | getcanvas()               | obtener la lona           |
-|                     | getshapes()               | conseguir formas          |
-|                     | register_shape()          | registrarse de forma      |
-|                     | addshape()                | agregar forma             |
+|                     | getcanvas()               | obtener el lienzo         |
+|                     | getshapes()               | conseguir figuras          |
+|                     | register_shape()          | registrar figura     |
+|                     | addshape()                | agregar figura             |
 |                     | turtles()                 | tortugas                  |
 |                     | window_height()           | altura de la ventana      |
 |                     | window_width()            | ancho de la ventana       |
 |                     | textinput()               | entrada de texto          |
 |                     | numinput()                | entrada num               |
 | Y                   | bye()                     | adiós                     |
-|                     | exitonclick()             | salida de clic            |
+|                     | exitonclick()             | salida en clic            |
 |                     | setup()                   | configurar                |
 |                     | title()                   | título                    |
 |                     | arrow                     | flecha                    |
