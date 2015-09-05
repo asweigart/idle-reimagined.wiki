@@ -74,22 +74,22 @@ The following has been initially populated by results from Google translate. Unt
 |                     | getturtle()               | obtener tortuga           |
 |                     | getpen()                  | conseguir lápiz           |
 |                     | getscreen()               | obtener la pantalla       |
-|                     | setundobuffer()           | juego de tampones de deshacer |
-|                     | undobufferentries()       | deshacer entradas del búfer |
+|                     | setundobuffer()           | fijar búfer de deshacer   |
+|                     | undobufferentries()       | tamaño del búfer de deshacer |
 |                     | bgcolor()                 | color de fondo            |
 |                     | bgpic()                   | imagen de fondo           |
-|                     | clearscreen()             | pantalla clara            |
-|                     | resetscreen()             | pantalla de reinicio      |
+|                     | clear()                   | borrar                    |
+|                     | reset()                   | reajustar                 |
 |                     | screensize()              | tamaño de pantalla        |
 |                     | setworldcoordinates()     | establecidos coordenadas mundo |
 |                     | delay()                   | retraso                   |
-|                     | tracer()                  | trazador                  |
-|                     | update()                  | actualización             |
+|                     | tracer() (animation)      | animación                 |
+|                     | update() (redraw)         | redibujar                 |
 |                     | listen()                  | escuchar                  |
 |                     | onkey()                   | en la tecla               |
 |                     | onkeyrelease()            | al soltar la tecla        |
 |                     | onkeypress()              | al pulsar la tecla        |
-|                     | onscreenclick()           | Haz clic en la pantalla   |
+|                     | onscreenclick()           | haz clic en la pantalla   |
 |                     | ontimer()                 | el temporizador           |
 |                     | mainloop()                | bucle principal           |
 |                     | done()                    | hecho                     |
