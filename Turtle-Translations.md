@@ -78,8 +78,6 @@ The following has been initially populated by results from Google translate. Unt
 |                     | undobufferentries()       | tamaño del búfer de deshacer |
 |                     | bgcolor()                 | color de fondo            |
 |                     | bgpic()                   | imagen de fondo           |
-|                     | clear()                   | borrar                    |
-|                     | reset()                   | reiniciar                 |
 |                     | screensize()              | tamaño de pantalla        |
 |                     | setworldcoordinates()     | fijar coordenadas mundo |
 |                     | delay()                   | retraso                   |
