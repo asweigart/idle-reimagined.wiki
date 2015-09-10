@@ -134,121 +134,1128 @@ The following has been initially populated by results from Google translate. Unt
 |                     | Not a floating point value. Please try again. | No es un valor de punto flotante. Por favor, vuelva a intentarlo. | 
 
 
-|Term Used by Scratch | ENGLISH (asweigart)       | GERMAN                    | FRENCH                    | ARABIC                    | HINDI                     | PORTUGUESE                | BENGALI                   | RUSSIAN                   | JAPANESE                  | CHINESE_SIMPLIFIED        |
-|---------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
-|                     | TurtleScreen              | Schildkröten-Bildschirm    | écran de tortue           | شاشة سلحفاة               | कछुआ स्क्रीन              | tela de tartaruga         | কচ্ছপ পর্দা               | экран черепаха            | カメ画面                      | 龟屏幕                       |
-|                     | RawTurtle                 | unbearbeitete Schildkröte                | tortue premières          | سلحفاة الخام              | कच्चे कछुआ                | tartaruga matéria-        | কাঁচা টার্টল              | сырье черепаха            | 生のカメ                      | 生鳖甲                       |
-|                     | RawPen                    | unbearbeiteter Stift                 | stylo premières           | القلم الخام               | कच्चे कलम                 | caneta matéria-           | কাঁচা কলম                 | сырье ручка               | 生ペン                       | 原笔                        |
-|                     | Turtle                    | Schildkröte               | tortue                    | سلحفاة                    | कछुआ                      | tartaruga                 | কচ্ছপ                     | черепаха                  | カメ                        | 龟                         |
-| Y                   | Pen                       | Stift                     | stylo                     | قلم                       | लेखनी                     | caneta                    | কলম                       | ручка                     | ペン                        | 笔                         |
-|                     | forward()                 | vorwärts                  | vers l'avant              | إلى الأمام                | आगे                       | para a frente             | অগ্রবর্তী                 | вперед                    | フォワード                     | 前锋                        |
-|                     | backward()                | rückwärts                 | arriéré                   | الى الوراء                | पिछड़ा                    | para trás                 | অনুন্নত                   | назад                     | 後方                        | 落后                        |
-| Y                   | right()                   | rechts                     | droit                     | الصحيح                    | सही                       | certo                     | ডান                       | правильно                 | 右                         | 对                         |
-| Y                   | left()                    | links                     | gauche                    | اليسار                    | बाएं                      | esquerda                  | বাম                       | осталось                  | 左                         | 剩下                        |
-| Y                   | goto()                    | gehe zu                   | aller à                   | توجه إلى                  | के लिए जाओ                | ir para                   | যাও                       | идти к                    | 後藤                        | 去                         |
-| Y                   | setx()                    | setze x                     | ensemble X                | مجموعة س                  | सेट एक्स                  | conjunto x                | সেট x                     | набор х                   | 集合X                       | 集X                        |
-| Y                   | sety()                    | setze y                    | ensemble y                | مجموعة ذ                  | सेट Y                     | conjunto y                | সেট Y                     | множество у               | セットY                      | 集ÿ                        |
-| Y                   | setheading()              | setze Richtung              | direction jeu             | اتجاه مجموعة              | सेट दिशा                  | direção definida          | সেট দিক                   | Установленное направление | セット方向                     | 设置方向                      |
-|                     | home()                    | Zuhause                   | domicile                  | الصفحة الرئيسية           | घर                        | casa                      | বাড়ি                     | Главная                   | ホーム                       | 家                         |
-|                     | circle()                  | Kreis                     | cercle                    | دائرة                     | वृत्त                     | círculo                   | বৃত্ত                     | круг                      | サークル                      | 圈                         |
-|                     | dot()                     | Punkt                     | point                     | نقطة                      | डॉट                       | ponto                     | বিন্দু                    | точка                     | ドット                       | 点                         |
-| Y                   | stamp()                   | Abdruck                | timbre                    | ختم                       | टिकट                      | selo                      | স্ট্যাম্প                 | печать                    | スタンプ                      | 邮票                        |
-| Y                   | clearstamp()              | lösche Abdruck             | timbre clair              | بصمة واضحة                | स्पष्ट मोहर               | claro selo                | স্পষ্ট ডাকটিকিট           | ясно, печать              | 明確なスタンプ                   | 清晰的印记                     |
-|                     | clearstamps()             | lösche Abdrücke              | timbres clairs            | الطوابع واضحة             | स्पष्ट टिकटों             | selos claros              | স্পষ্ট ডাকটিকিট           | четкие марки              | 明確な切手                     | 明确邮票                      |
-|                     | undo()                    | rückgängig machen         | défaire                   | فك                        | पूर्ववत                   | desfazer                  | খোলা                      | аннулировать              | 取り消します                    | 复原                        |
-|                     | speed()                   | Geschwindigkeit           | vitesse                   | سرعة                      | गति                       | velocidade                | স্পীড                     | скорость                  | 速度                        | 速度                        |
-| Y                   | position()                | Position                  | position                  | موضع                      | स्थिति                    | posição                   | স্পীড...                  | позиция                   | 位置                        | 位置                        |
-| Y                   | towards()                 | gegenüber                 | vers                      | تجاه                      | की ओर                     | em direção                | প্রতি                     | в направлении             | 向かって                      | 朝                         |
-| Y                   | xcor()                    | x-Koordinate                | position x                | موقف س                    | एक्स स्थिति               | x posição                 | x অবস্থান                 | X позиция                 | 位置x                       | x位置                       |
-| Y                   | ycor()                    | y-Koordinate                | position Y                | ذ موقف                    | वाई स्थिति                | y posição                 | Y অবস্থান                 | позиция Y                 | y位置                       | y位置                       |
-| Y                   | heading()                 | Richtung                  | direction                 | اتجاه                     | दिशा                      | direção                   | অভিমুখ                    | направление               | 方向                        | 方向                        |
-| Y                   | distance()                | Entfernung                | distance                  | بعد                       | दूरी                      | distância                 | দূরত্ব                    | расстояние                | 距離                        | 距离                        |
-| Y                   | degrees()                 | Grad                      | degrés                    | درجات                     | डिग्री                    | graus                     | ডিগ্রী                    | степени                   | 度                         | 度                         |
-|                     | radians()                 | Radiant                   | radians                   | راديان                    | रेडियंस                   | radianos                  | রেডিয়ান                  | радиан                    | ラジアン                      | 弧度                        |
-| Y                   | pendown()                 | Stift nach unten          | plume                     | القلم إلى أسفل            | कलम नीचे                  | caneta para baixo         | কলম নিচে                  | перо вниз                 | ペンダウン                     | 落笔                        |
-| Y                   | penup()                   | einsperren                | stylo de haut             | القلم يصل                 | कलम                       | caneta para cima          | কলম                       | запирать                  | ペンアップ                     | 抬笔                        |
-| Y                   | pensize()                 | Stiftgröße                | taille crayon             | حجم القلم                 | कलम आकार                  | caneta tamanho            | কলম আকার                  | размер ручки              | ペンサイズ                     | 画笔大小                      |
-| Y                   | pen()                     | Stift                     | stylo                     | قلم                       | लेखनी                     | caneta                    | কলম                       | ручка                     | ペン                        | 笔                         |
-| Y                   | isdown()                  | ist unten                 | est éteint                | هو أسفل                   | नीचे है                   | é baixo                   | ডাউন                      | вниз                      | ダウンしています                  | 已关闭                       |
-| Y                   | color()                   | Farbe                     | couleur                   | اللون                     | रंग                       | cor                       | রঙ                        | цвет                      | 色                         | 颜色                        |
-|                     | pencolor()                | Stiftfarbe                | plume de couleur          | لون القلم                 | कलम रंग                   | caneta de cor             | কলম রঙ                    | цвет пера                 | ペンの色                      | 笔的颜色                      |
-|                     | fillcolor()               | Füllfarbe                 | la couleur de remplissage | لون التعبئة               | रंग भरना                  | cor de preenchimento      | ভরাটের রং                 | цвет заливки              | 塗りつぶしの色                   | 填充颜色                      |
-|                     | reset()                   | rücksetzen                | réinitialiser             | إعادة تعيين               | रीसेट                     | restabelecer              | রিসেট                     | сброс                     | リセット                      | 重置                        |
-| Y                   | clear()                   | beseitigen                      | clair                     | واضح                      | स्पष्ट                    | Claro                     | পরিষ্কার                  | Очистить                  | 明確な                       | 明确                        |
-|                     | write()                   | schreiben                 | écrire                    | أكتب                      | लिखना                     | Escreva                   | লেখা                      | записывать                | 書きます                      | 写                         |
-| Y                   | showturtle()              | zeige Schildkröte               | spectacle tortue          | مشاهدة السلاحف            | शो कछुआ                   | show de tartaruga         | শো টার্টল                 | показать черепаха         | ショーカメ                     | 显示龟                       |
-| Y                   | hideturtle()              | verstecke Schildkröte               | hide tortue               | اخفاء السلحفاة            | छिपाने कछुआ               | hide tartaruga            | আড়াল টার্টল              | спрятать черепаха         | 非表示カメ                     | 皮龟                        |
-|                     | shape()                   | Form                      | forme                     | شكل                       | आकार                      | forma                     | আকৃতি                     | форма                     | 形状                        | 形状                        |
-|                     | resizemode()              | Größe ändern-Modus        | Mode redimensionner       | وضع تغيير                 | मोड का आकार बदलने         | modo de redimensionar     | মোড মাপ পরিবর্তন          | режим изменения размера   | モードのサイズを変更します             | 调整模式                      |
-|                     | shapesize()               | Formgröße                 | la taille de forme        | حجم شكل                   | आकृति का आकार             | tamanho da forma          | আকার আকৃতি                | форма размер              | 形状寸法                      | 外形尺寸                      |
-|                     | turtlesize()              | Schildkröte Größe         | la taille de la tortue    | حجم السلحفاة              | कछुआ आकार                 | tamanho tartaruga         | কচ্ছপ আকার                | размер черепаха           | カメの大きさ                    | 龟大小                       |
-|                     | shearfactor()             | Scherfaktor               | facteur de cisaillement   | عامل القص                 | कतरनी कारक                | fator de cisalhamento     | শিয়ার ফ্যাক্টর           | коэффициент сдвига        | 剪断係数                      | 剪切因子                      |
-|                     | settiltangle()            |ión | setze Neigungswinkel        | angle d'inclinaison défini | تعيين زاوية الميل         | सेट झुकाव कोण             | conjunto ângulo de inclinação | সেট ঢাল কোণ               | Набор угол наклона        | セット傾斜角度                   | 集倾角                       |
-|                     | tiltangle()               | Neigungswinkel            | angle d'inclinaison       | زاوية الميل               | टिल्ट एंगल                | ângulo de inclinação      | ঢালু কোণ                  | угол наклона              | 傾斜角                       | 倾斜角度                      |
-|                     | tilt()                    | Neigung                   | inclinaison               | إمالة                     | झुकाव                     | toldo                     | ঘটাটোপ                    | наклон                    | チルト                       | 倾斜                        |
-|                     | shapetransform()          | Form Umwandlung           | forme transformer         | شكل على تحويل             | बदलना आकार                | Shape Transform           | রুপান্তর আকৃতি            | форма преобразования      | 変換形状                      | 形状变换                      |
-|                     | get_shapepoly()           | bekomme Form Polygon     | obtenir la forme polygone | الحصول على شكل مضلع       | आकार बहुभुज मिल           | obter forma poligonal     | আকৃতি বহুভুজ পেতে         | получить форму многоугольника | 形状ポリゴンを取得                 | 获得形状的多边形                  |
-| Y                   | onclick()                 | bei Klick                 | sur clic                  | عند النقر                 | क्लिक पर                  | clique em                 | ক্লিক                     | по щелчку                 | クリックで                     | 在点击                       |
-|                     | onrelease()               | bei Freigabe               | sur la libération         | على الإفراج               | रिहाई पर                  | na liberação              | রিলিজ                     | по выпуску                | リリースに                     | 在发布                       |
-|                     | ondrag()                  | beim ziehen                  | sur glisser               | على السحب                 | खींचें पर                 | no arrasto                | ড্র্যাগ                   | на сопротивление          | ドラッグオン                    | 就拖                        |
-|                     | begin_poly()              | beginne Polygon          | commencer polygone        | بدء المضلع                | बहुभुज शुरू               | no arrasto...             | বহুভুজ শুরু               | начать полигон            | ポリゴンを開始                   | 开始多边形                     |
-|                     | end_poly()                | beende Polygon              | polygone d'extrémité      | نهاية المضلع              | अंत बहुभुज                | polígono final            | শেষ বহুভুজ                | конец полигон             | 最終ポリゴン                    | 结束面                       |
-|                     | get_poly()                | bekomme Polygon          | obtenir polygone          | الحصول المضلع             | बहुभुज मिल                | obter polígono            | বহুভুজ পেতে               | получить многоугольник    | ポリゴンを取得します                | 得到多边形                     |
-| Y                   | clone()                   | klonen                      | cloner                    | استنساخ                   | क्लोन                     | clone                     | ক্লোন                     | клон                      | クローン                      | 克隆                        |
-|                     | getturtle()               | bekomme Schildkröte           | obtenir tortue            | الحصول على سلحفاة         | कछुआ मिल                  | obter tartaruga           | কচ্ছপ পেতে                | получить черепаху         | カメを取得                     | 让龟                        |
-|                     | getpen()                  | bekomme Stift            | obtenir un stylo          | الحصول على ركلة جزاء      | कलम मिल                   | obter caneta              | কলম পেতে                  | получить ручку            | ペンを取得                     | 拿到笔                       |
-|                     | getscreen()               | bekomme Bildschirm       | obtenir écran             | الحصول على الشاشة         | स्क्रीन मिल               | obter a tela              | পর্দা পেতে                | получить экран            | 画面を取得します                  | 让屏幕                       |
-|                     | setundobuffer()           |er | setze Rücksetzen-Puffer           | tampon d'annulation de jeu | مجموعة عازلة التراجع      | सेट पूर्ववत बफर           | buffer de desfazer set    | সেট পূর্বাবস্থা বাফার     | Набор отмены буфер        | セットのアンドゥバッファ              | 设置撤消缓冲                    |
-|                     | undobufferentries()       | | Rücksetzen-Puffer Einträge      | annuler des entrées de tampon | التراجع عن إدخالات عازلة  | बफर प्रविष्टियों पूर्ववत  | desfazer as entradas de buffer | বাফার এন্ট্রি পূর্বাবস্থা | отменить записи буфера    | バッファエントリを元に戻します           | 撤消缓冲区条目                   |
-|                     | bgcolor()                 | Hintergrundfarbe          | Couleur de fond           | لون الخلفية               | पीछे का रंग               | cor de fundo              | পিছনের রঙ                 | фоновый цвет              | 背景の色                      | 背景颜色                      |
-|                     | bgpic()                   | Hintergrundbild           | image de fond             | الصورة الخلفية            | पृष्ठभूमि छवि             | imagem de fundo           | পটভূমি চিত্র              | изображение на заднем плане | 背景画像                      | 背景图                       |
-|                     | clearscreen()             | bereinige Bildschirm         | écran clair               | شاشة واضحة                | साफ़ स्क्रीन              | tela clara                | পরিষ্কার পর্দা            | очистить экран            | 画面クリア                     | 画面清晰                      |
-|                     | resetscreen()             | Bildschirm rücksetzen         | écran reset               | شاشة إعادة تعيين          | रीसेट स्क्रीन             | tela de reinicialização   | রিসেট পর্দা               | сброс экрана              | リセット画面                    | 复位屏幕                      |
-|                     | screensize()              | Bildschirmgröße           | taille de l'écran         | حجم الشاشة                | परदे का आकार              | tamanho da tela           | স্ক্রিন সাইজ              | Размер экрана             | 画面サイズ                     | 屏幕尺寸                      |
-|                     | setworldcoordinates()     |ndo | setze Weltkoordinaten       | coordonnées prévues du monde | تعيين إحداثيات العالم     | सेट दुनिया निर्देशांक     | coordenadas globais definidos | সেট বিশ্বের স্থানাঙ্ক     | установленные мировые координаты | 設定ワールド座標                  | 集世界坐标                     |
-|                     | delay()                   | Verzögerung               | retard                    | تأخير                     | विलंब                     | atraso                    | বিলম্ব                    | задержка                  | 遅延                        | 延迟                        |
-|                     | tracer()                  | Indikator                 | traceur                   | مرسمة                     | दरियाफ्त                  | tracer                    | রেখক                      | трассирующий снаряд       | トレーサー                     | 曳光弹                       |
-|                     | update()                  | Aktualisierung            | mettre à jour             | التحديث                   | अद्यतन                    | atualizar                 | আপডেট                     | обновление                | アップデート                    | 更新                        |
-|                     | listen()                  | zuhören                     | écouter                   | استمع                     | सुनना                     | ouço                      | শোনা                      | слушать                   | 聞きます                      | 听                         |
-|                     | onkey()                   | bei Taste       | sur clé                   | على مفتاح                 | कुंजी पर                  | na tecla                  | কী তে                     | на ключе                  | キー上                       | 重点                        |
-|                     | onkeyrelease()            | bei Tastenfreigabe | le relâchement de la touche | على الإفراج الرئيسي       | कुंजी रिहाई पर            | na liberação chave        | কী রিলিজ                  | по ключевым выпуска       | キーのリリースに                  | 在按键释放                     |
-|                     | onkeypress()              | bei Tastendruck           | sur appuyez sur la touche | على اضغط على مفتاح        | कुंजी प्रेस पर            | em pressione a tecla      | কী প্রেস নেভিগেশন         | по ключевым прессы        | キーを押し上                    | 在按键                       |
-|                     | onscreenclick()           | bei klick auf dem Bildschirm | Cliquez sur l'écran       | على الشاشة إضغط           | स्क्रीन पर क्लिक करें     | clique na tela            | পর্দায় ক্লিক করুন        | на экране нажмите         | 画面をクリックしたときに、             | 在屏幕上点击                    |
-|                     | ontimer()                 | auf Timer                | au chronomètre            | على توقيت                 | टाइमर पर                  | No temporizador           | টাইমার উপর                | по таймеру                | タイマーの                     | 计时器                       |
-|                     | mainloop()                | Hauptschleife             | boucle principale         | الحلقة الرئيسية           | मुख्य घेरा                | loop principal            | প্রধান লুপ                | основной цикл             | メインループ                    | 主循环                       |
-|                     | done()                    | Fertig                    | terminé                   | فعله                      | किया                      | feito                     | কৃত                       | сделанный                 | DONE                      | 做完                        |
-|                     | mode()                    | Modus                     | mode                      | طريقة                     | मोड                       | modo                      | মোড                       | режим                     | モード                       | 模式                        |
-|                     | colormode()               | Farbmodus                 | mode couleur              | وضع الألوان               | रंग मोड                   | modo de cor               | রং মোড                    | цветной режим             | 色モード                      | 色彩模式                      |
-|                     | getcanvas()               | bekomme Leinwand         | obtenir la toile          | الحصول على قماش           | कैनवास मिल                | obter canvas              | ক্যানভাস পেতে             | получить холст            | キャンバスを取得                  | 让帆布                       |
-|                     | getshapes()               | bekomme Formen           | obtenir des formes        | الحصول على الأشكال        | आकार पाने                 | obter formas              | আকার পেতে                 | получить формы            | 図形を取得                     | 得到的形状                     |
-|                     | register_shape()          | registriere Form         | inscrivez-forme           | تسجيل شكل                 | आकार रजिस्टर              | cadastre-forma            | আকৃতি রেজিস্টার           | зарегистрируйтесь форму   | 形状を登録                     | 注册形状                      |
-|                     | addshape()                | füge Form hinzu               | ajouter la forme          | إضافة شكل                 | आकृति जोड़ें              | adicionar a forma         | আকৃতি যোগ                 | добавить форму            | 図形を追加                     | 添加形状                      |
-|                     | turtles()                 | Schildkröten              | tortues                   | السلاحف                   | कछुए                      | tartarugas                | কচ্ছপ                     | черепахи                  | カメ                        | 龟                         |
-|                     | window_height()           | Fensterhöhe               | hauteur de la fenêtre     | ارتفاع النافذة            | खिड़की ऊंचाई              | altura da janela          | উইন্ডোর উচ্চতা            | высота окна               | ウィンドウの高さ                  | 窗口的高度                     |
-|                     | window_width()            | Fensterbreite             | largeur de la fenêtre     | عرض نافذة                 | खिड़की चौड़ाई             | largura da janela         | উইন্ডোর প্রস্থ            | ширина окна               | ウィンドウ幅                    | 窗口宽度                      |
-|                     | textinput()               | Texteingabe               | la saisie de texte        | إدخال النص                | पाठ इनपुट                 | entrada de texto          | টেক্সট ইনপুট              | ввод текста               | テキスト入力                    | 文字输入                      |
-|                     | numinput()                | Zifferneingabe              | entrée num                | الأسطوانات المدخلات       | NUM इनपुट                 | entrada num               | NUM ইনপুট                 | Num вход                  | NUM入力                     | NUM输入                     |
-| Y                   | bye()                     | Wiedersehen               | au revoir                 | وداعا                     | नमस्कार                   | tchau                     | বিদায়                    | пока                      | さようなら                     | 再见                        |
-|                     | exitonclick()             | beenden bei klick        | sortie sur clic           | الخروج على نقرة           | क्लिक पर बाहर निकलें      | Sair no clique            | ক্লিক করলে প্রস্থান       | выход на мыши             | クリックで終了                   | 退出的点击                     |
-|                     | setup()                   | einrichten                | installer                 | نصب                       | सेट अप                    | estabelecer               | সেটআপ                     | настроить                 | セットアップ                    | 建立                        |
-|                     | title()                   | Titel                     | titre                     | عنوان                     | शीर्षक                    | título                    | খেতাব                     | название                  | タイトル                      | 称号                        |
-|                     | arrow                     | Pfeil                     | flèche                    | سهم                       | तीर                       | flecha                    | তীর                       | стрелка                   | 矢印                        | 箭头                        |
-|                     | turtle                    | Schildkröte               | tortue                    | سلحفاة                    | कछुआ                      | tartaruga                 | কচ্ছপ                     | черепаха                  | カメ                        | 龟                         |
-|                     | circle                    | Kreis                     | cercle                    | دائرة                     | वृत्त                     | círculo                   | বৃত্ত                     | круг                      | サークル                      | 圈                         |
-|                     | square                    | Viereck                     | carré                     | مربع                      | वर्ग                      | Praça                     | বর্গক্ষেত্র               | квадрат                   | 平方                        | 广场                        |
-|                     | triangle                  | Dreieck                   | triangle                  | مثلث                      | त्रिकोण                   | triângulo                 | ত্রিভুজ                   | треугольник               | 三角形                       | 三角形                       |
-|                     | classic                   | klassisch                 | classique                 | كلاسيكي                   | क्लासिक                   | clássico                  | সর্বোত্তম                 | классический              | 古典                        | 经典                        |
-|                     | auto                      | automatisch                      | auto                      | السيارات                  | ऑटो                       | automático                | অটো                       | автоматический            | オート                       | 汽车                        |
-|                     | user                      | Benutzer                  | utilisateur               | المستخدم                  | उपयोगकर्ता                | do utilizador             | ব্যবহারকারী               | пользователь              | ユーザー                      | 用户                        |
-|                     | noresize                  | keine Größenänderung      | pas de redimensionnement  | لا تغيير الحجم            | कोई आकार बदलने            | sem redimensionamento     | কোন Resize                | нет изменения размера     | 全くリサイズありません               | 没有调整大小                    |
-|                     | black                     | schwarz                   | noir                      | أسود                      | काली                      | preto                     | কালো                      | черный                    | 黒                         | 黑                         |
-|                     | blue                      | blau                      | noir...                   | أزرق                      | नीला                      | azul                      | নীল                       | синий                     | 青                         | 蓝色                        |
-|                     | brown                     | braun                     | marron                    | بنى                       | भूरा                      | Castanho                  | বাদামী                    | коричневый                | ブラウン                      | 褐色                        |
-|                     | orange                    | Orange                    | Orange                    | البرتقالي                 | नारंगी                    | laranja                   | কমলা                      | оранжевый                 | オレンジ                      | 橙                         |
-|                     | gray                      | grau                      | gris                      | اللون الرمادي             | धूसर                      | cinza                     | ধূসর                      | серый                     | グレー                       | 灰                         |
-|                     | green                     | grün                      | vert                      | أخضر                      | ग्रीन                     | verde                     | সবুজ                      | зеленый                   | 緑色                        | 绿                         |
-|                     | purple                    | lila                      | pourpre                   | أرجواني                   | बैंगनी                    | roxo                      | রক্তবর্ণ                  | пурпурный                 | パープル                      | 紫                         |
-|                     | pink                      | pink                      | rose                      | وردي                      | गुलाबी                    | rosa                      | পরাকাষ্ঠা                 | розовый                   | ピンク                       | 粉红色                       |
-|                     | yellow                    | gelb                      | jaune                     | أصفر                      | पीला                      | amarelo                   | হলুদ                      | желтый                    | 黄                         | 黄                         |
-|                     | red                       | rot                       | rouge                     | أحمر                      | लाल                       | vermelho                  | লাল                       | красный                   | 赤                         | 红                         |
-|                     | white                     | Weiß                      | blanc                     | أبيض                      | सफेद                      | branco                    | সাদা                      | белый                     | ホワイト                      | 白                         |
+| ENGLISH                   | HINDI                     | CONTEXT                   |
+|---------------------------|---------------------------|---------------------------|
+| TurtleScreen              | कछुआ स्क्रीन              | The window the turtle appears in. |
+| RawTurtle                 | कच्चे कछुआ                | Parent class of Turtle, "raw" meaning prime, unchanged |
+| RawPen                    | कच्चे कलम                 | Alias name of RawTurtle, "raw" menaing prime, unchanged, "pen" as in writing instrument |
+| Turtle                    | कछुआ                      | The animal                |
+| Pen                       | लेखनी                     | The writing instrument (okay to use "pencil" if that works better) |
+| forward()                 | आगे                       | To move forward           |
+| backward()                | पिछड़ा                    | To move backwards, in the opposite direction the turtle is facing |
+| right()                   | सही                       | To turn right/clockwise   |
+| left()                    | बाएं                      | To turn left/counter-clockwise |
+| goto()                    | के लिए जाओ                | Move to an XY coordinate  |
+| setx()                    | सेट एक्स                  | Move to an X coordinate (Y stays the same) |
+| sety()                    | सेट Y                     | Move to a Y coordinate (X stays the same) |
+| setheading()              | सेट दिशा                  | Set the direction the turtle is facing. |
+| home()                    | घर                        | Go back to XY of 0,0. Okay to use "origin" if that works better |
+| circle()                  | वृत्त                     | Draws a circle (just the outline) |
+| dot()                     | डॉट                       | Draws a filled-in, solid circle |
+| stamp()                   | टिकट                      | "Stamp" like stamping ink onto paper, stamps an image of the turtle at the current position |
+| clearstamp()              | स्पष्ट मोहर               | Delete/clears/erases a particular stamp |
+| clearstamps()             | स्पष्ट टिकटों             | Delete/clears/erases all stamps |
+| undo()                    | पूर्ववत                   | Undo the last action given to the turtle. |
+| speed()                   | गति                       | Set the speed/velocity of the turtle. |
+| position()                | स्थिति                    | Returns the XY coordinates of the turtle's current position in the window. |
+| towards()                 | की ओर                     | Moves the turtle towards an XY coordinate, regardless of which direction the turtle is facing. |
+| xcor()                    | एक्स स्थिति               | Returns the X coordinate. "getx()" or "xposition()" would also be fine. |
+| ycor()                    | वाई स्थिति                | Returns the Y coordinate. "gety()" or "yposition()" would also be fine. |
+| heading()                 | दिशा                      | Returns the direction. "direction()" would also be fine. |
+| distance()                | दूरी                      | Returns Pythagorean distance to an XY coordiante. |
+| degrees()                 | डिग्री                    | Change to using degrees for all angles in function calls. |
+| radians()                 | रेडियंस                   | Change to using radians for all angles in function calls. |
+| pendown()                 | कलम नीचे                  | The writing instrument, put the pen down on the ground, start drawing. |
+| penup()                   | कलम                       | The writing instrument, take the pen off the ground, stop drawing. |
+| pensize()                 | कलम आकार                  | Change the size/diameter of the lines the pen draws. |
+| pen()                     | लेखनी                     | The writing instrument. "Pencil" is also fine. |
+| isdown()                  | नीचे है                   | Return True if the pen is currently set "down" or is drawing as the turtle moves. |
+| color()                   | रंग                       | Color the pen draws as the turtle moves. |
+| pencolor()                | कलम रंग                   | Color the pen draws as the turtle moves. |
+| fillcolor()               | रंग भरना                  | By "fill", this means the color of the turtle itself. |
+| reset()                   | रीसेट                     | Deletes/clears/erases all the lines and sets the turtle back at the origin/home coordinate. |
+| clear()                   | स्पष्ट                    | Deletes/clears/erases all the lines without moving the turtle |
+| write()                   | लिखना                     | Writes text on the window where the turtle is. |
+| showturtle()              | शो कछुआ                   | Make the turtle visible   |
+| hideturtle()              | छिपाने कछुआ               | Make the turtle invisible |
+| shape()                   | आकार                      | Sets the image of the turtle to a different shape, so it looks like something else besides a turtle is drawing lines. |
+| resizemode()              | मोड का आकार बदलने         | Set how the size of the turtle on the screen changes/resizes when the pen size is changed. |
+| shapesize()               | आकृति का आकार             | Set the size of the turtle on the screen. |
+| turtlesize()              | कछुआ आकार                 | Set the size of the turtle on the screen. |
+| shearfactor()             | कतरनी कारक                | By "shear", we mean how slanted/distorted the image of the turtle on the screen appears. |
+| settiltangle()            | تعيين زاوية الميل         | Rotates the *image* of the turtle on the screen to an *absolute* angle, but doesn't change the turtle's "direction" setting. |
+| tiltangle()               | टिल्ट एंगल                | Same as settiltangle(), but also returns the tilt angle setting itself. |
+| tilt()                    | झुकाव                     | Rotates the *image* of the turtle on the screen *relative* to its current tilt, but doesn't change the turtle's "direction" setting. |
+| shapetransform()          | बदलना आकार                | Modifies the shape of the turtle on the screen according to a matrix passed to this function. |
+| get_shapepoly()           | आकार बहुभुज मिल           | Return the polygon of the turtle. |
+| onclick()                 | क्लिक पर                  | Specify a function to call when the screen is clicked. (When the mouse button is pressed down.) |
+| onrelease()               | रिहाई पर                  | Specify a function to call when the mouse button is released up. |
+| ondrag()                  | खींचें पर                 | Specify a function to call when the mouse drags on the screen. |
+| begin_poly()              | बहुभुज शुरू               | Start recording the vertices of a polygon. |
+| end_poly()                | अंत बहुभुज                | Stop recording the vertices of a polygon. |
+| get_poly()                | बहुभुज मिल                | Returns the last recorded polygon. |
+| clone()                   | क्लोन                     | Creates a new turtle object that is cloned from the current turtle. |
+| getturtle()               | कछुआ मिल                  | Return the turtle object itself. |
+| getpen()                  | कलम मिल                   | Alias name for "getturtle()" |
+| getscreen()               | स्क्रीन मिल               | Return the TurtleScreen object. Screen as in computer monitor or a window on the screen. |
+| setundobuffer()           | مجموعة عازلة التراجع      | The "undo buffer" is how many actions can be undone. Feel free to translate this to different words that make more sense. |
+| undobufferentries()       | التراجع عن إدخالات عازلة  | Returns the size of the undo buffer. Feel free to translate this to different words that make more sense. |
+| bgcolor()                 | पीछे का रंग               | Background color, the color of the window. |
+| bgpic()                   | पृष्ठभूमि छवि             | Background image/picture, used in the background for the window |
+| screensize()              | साफ़ स्क्रीन              | Set the width & height of the window the turtle is in. |
+| setworldcoordinates()     | रीसेट स्क्रीन             | Change the coordinates so that one "turtle step unit" is different from one pixel, the "world" is the area the turtle is moving around. |
+| delay()                   | परदे का आकार              | Set how long each function call takes to draw on the screen, so that drawing doesn't happen instantaneously. |
+| tracer() (drawing)        | تعيين إحداثيات العالم     | Turn the animation for drawing on/off, so that the drawing does/doesn't happen instantaneously. "Drawing" is a better name. |
+| update() (redraw)         | विलंब                     | When to redraw the screen, in case tracer() is turned off. "Redraw" is a better name. |
+| listen() (focus)          | दरियाफ्त                  | Bring the turtle window into focus as the top window. "Focus" is a better name. |
+| onkey()                   | अद्यतन                    | Specify a function to call when a keyboard key is released up. |
+| onkeyrelease()            | सुनना                     | Alias name of onkey()     |
+| onkeypress()              | कुंजी पर                  | Specify a function to call when a keyboard key is pressed down. |
+| onscreenclick()           | कुंजी रिहाई पर            | Alias name of onclick()   |
+| ontimer()                 | कुंजी प्रेस पर            | Specify a function to call a certain number of milliseconds from now. |
+| mainloop()                | स्क्रीन पर क्लिक करें     | Start the main loop for the turtle program. This kicks off the main turtle program. |
+| done()                    | टाइमर पर                  | Alias name for mainloop(). Called "done" because this function is often called at the end of the source code. |
+| mode()                    | मुख्य घेरा                | Sets the default world settings and type of turtle program this is. (Basically, whether it should start with  the original LOGO turtle program's settings or use the modern Python one. |
+| colormode()               | किया                      | Returns (and sets) whether color arguments for RGB values are specified as between 0.0 and 1.0, or between 0 and 255. |
+| getcanvas()               | मोड                       | Returns the TK inter canvas object used by the TurtleScreen object. "Canvas" is a tkinter term, in the sense of a surface to paint on. |
+| getshapes()               | रंग मोड                   | Return a list of names of all shapes usable as the turtle's image. |
+| register_shape()          | कैनवास मिल                | Add a new shape to use as the turtle's image. |
+| addshape()                | आकार पाने                 | Alias name of register_shape() |
+| turtles()                 | आकार रजिस्टर              | Return a list of all the turtle objects on the creen. |
+| window_height()           | आकृति जोड़ें              | Return the height of the window. |
+| window_width()            | कछुए                      | Return the width of the window. |
+| textinput()               | खिड़की ऊंचाई              | Displays a popup window letting the user type in some text input, like Python's input() or raw_input(). |
+| numinput()                | खिड़की चौड़ाई             | Displays a popup window letting the user type in some number input, like Python's input() or raw_input(). |
+| bye()                     | पाठ इनपुट                 | Quit/closes the turtle window. |
+| exitonclick()             | NUM इनपुट                 | Set the turtle window so that it quits/closes/exits when clicked on. |
+| setup()                   | नमस्कार                   | Set various settings for the turtle window. |
+| title()                   | क्लिक पर बाहर निकलें      | Set the text that appears in the turtle window's title/caption at the top. |
+| arrow                     | सेट अप                    | A pointing arrow shape.   |
+| turtle                    | शीर्षक                    | The animal                |
+| circle                    | तीर                       | The shape                 |
+| square                    | कछुआ                      | The shape                 |
+| triangle                  | वृत्त                     | The shape                 |
+| classic                   | वर्ग                      | aka "original", in this case the original turtle shape |
+| auto                      | त्रिकोण                   | "automatic"               |
+| user                      | क्लासिक                   | "user-specified" or "custom" |
+| noresize                  | ऑटो                       | "Cannot be resized"       |
+| black                     | उपयोगकर्ता                | The color.                |
+| blue                      | कोई आकार बदलने            | The color.                |
+| brown                     | काली                      | The color.                |
+| orange                    | नीला                      | The color.                |
+| gray                      | भूरा                      | The color.                |
+| green                     | नारंगी                    | The color.                |
+| purple                    | धूसर                      | The color.                |
+| pink                      | ग्रीन                     | The color.                |
+| yellow                    | बैंगनी                    | The color.                |
+| red                       | गुलाबी                    | The color.                |
+| white                     | पीला                      | The color.                |
+| Too small                 | लाल                       | Short window title saying the amount is smaller than allowed. |
+| The allowed minimum value is %s. Please try again. | सफेद                      | The given input was too small and the user should enter a new input. |
+| Too large                 | xxx                       | Short window title saying the amount is larger than allowed. |
+| The allowed maximum value is %s. Please try again. | xxx                       | The given input was too large and the user should enter a new input. |
+| Illegal value             | xxx                       | Short window title saying the amount is not allowed. |
+| Not a floating point value. Please try again. | xxx                       | The given input was invalid and the uesr should enter a new input. |
+| isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+
+
+| ENGLISH                   | FRENCH                    | CONTEXT                   |
+|---------------------------|---------------------------|---------------------------|
+| TurtleScreen              | écran de tortue           | The window the turtle appears in. |
+| RawTurtle                 | tortue premières          | Parent class of Turtle, "raw" meaning prime, unchanged |
+| RawPen                    | stylo premières           | Alias name of RawTurtle, "raw" menaing prime, unchanged, "pen" as in writing instrument |
+| Turtle                    | tortue                    | The animal                |
+| Pen                       | stylo                     | The writing instrument (okay to use "pencil" if that works better) |
+| forward()                 | vers l'avant              | To move forward           |
+| backward()                | arriéré                   | To move backwards, in the opposite direction the turtle is facing |
+| right()                   | droit                     | To turn right/clockwise   |
+| left()                    | gauche                    | To turn left/counter-clockwise |
+| goto()                    | aller à                   | Move to an XY coordinate  |
+| setx()                    | ensemble X                | Move to an X coordinate (Y stays the same) |
+| sety()                    | ensemble y                | Move to a Y coordinate (X stays the same) |
+| setheading()              | direction jeu             | Set the direction the turtle is facing. |
+| home()                    | domicile                  | Go back to XY of 0,0. Okay to use "origin" if that works better |
+| circle()                  | cercle                    | Draws a circle (just the outline) |
+| dot()                     | point                     | Draws a filled-in, solid circle |
+| stamp()                   | timbre                    | "Stamp" like stamping ink onto paper, stamps an image of the turtle at the current position |
+| clearstamp()              | timbre clair              | Delete/clears/erases a particular stamp |
+| clearstamps()             | timbres clairs            | Delete/clears/erases all stamps |
+| undo()                    | défaire                   | Undo the last action given to the turtle. |
+| speed()                   | vitesse                   | Set the speed/velocity of the turtle. |
+| position()                | position                  | Returns the XY coordinates of the turtle's current position in the window. |
+| towards()                 | vers                      | Moves the turtle towards an XY coordinate, regardless of which direction the turtle is facing. |
+| xcor()                    | position x                | Returns the X coordinate. "getx()" or "xposition()" would also be fine. |
+| ycor()                    | position Y                | Returns the Y coordinate. "gety()" or "yposition()" would also be fine. |
+| heading()                 | direction                 | Returns the direction. "direction()" would also be fine. |
+| distance()                | distance                  | Returns Pythagorean distance to an XY coordiante. |
+| degrees()                 | degrés                    | Change to using degrees for all angles in function calls. |
+| radians()                 | radians                   | Change to using radians for all angles in function calls. |
+| pendown()                 | plume                     | The writing instrument, put the pen down on the ground, start drawing. |
+| penup()                   | stylo de haut             | The writing instrument, take the pen off the ground, stop drawing. |
+| pensize()                 | taille crayon             | Change the size/diameter of the lines the pen draws. |
+| pen()                     | stylo                     | The writing instrument. "Pencil" is also fine. |
+| isdown()                  | est éteint                | Return True if the pen is currently set "down" or is drawing as the turtle moves. |
+| color()                   | couleur                   | Color the pen draws as the turtle moves. |
+| pencolor()                | plume de couleur          | Color the pen draws as the turtle moves. |
+| fillcolor()               | la couleur de remplissage | By "fill", this means the color of the turtle itself. |
+| reset()                   | réinitialiser             | Deletes/clears/erases all the lines and sets the turtle back at the origin/home coordinate. |
+| clear()                   | clair                     | Deletes/clears/erases all the lines without moving the turtle |
+| write()                   | écrire                    | Writes text on the window where the turtle is. |
+| showturtle()              | spectacle tortue          | Make the turtle visible   |
+| hideturtle()              | hide tortue               | Make the turtle invisible |
+| shape()                   | forme                     | Sets the image of the turtle to a different shape, so it looks like something else besides a turtle is drawing lines. |
+| resizemode()              | Mode redimensionner       | Set how the size of the turtle on the screen changes/resizes when the pen size is changed. |
+| shapesize()               | la taille de forme        | Set the size of the turtle on the screen. |
+| turtlesize()              | la taille de la tortue    | Set the size of the turtle on the screen. |
+| shearfactor()             | facteur de cisaillement   | By "shear", we mean how slanted/distorted the image of the turtle on the screen appears. |
+| settiltangle()            | setze Neigungswinkel      | Rotates the *image* of the turtle on the screen to an *absolute* angle, but doesn't change the turtle's "direction" setting. |
+| tiltangle()               | angle d'inclinaison       | Same as settiltangle(), but also returns the tilt angle setting itself. |
+| tilt()                    | inclinaison               | Rotates the *image* of the turtle on the screen *relative* to its current tilt, but doesn't change the turtle's "direction" setting. |
+| shapetransform()          | forme transformer         | Modifies the shape of the turtle on the screen according to a matrix passed to this function. |
+| get_shapepoly()           | obtenir la forme polygone | Return the polygon of the turtle. |
+| onclick()                 | sur clic                  | Specify a function to call when the screen is clicked. (When the mouse button is pressed down.) |
+| onrelease()               | sur la libération         | Specify a function to call when the mouse button is released up. |
+| ondrag()                  | sur glisser               | Specify a function to call when the mouse drags on the screen. |
+| begin_poly()              | commencer polygone        | Start recording the vertices of a polygon. |
+| end_poly()                | polygone d'extrémité      | Stop recording the vertices of a polygon. |
+| get_poly()                | obtenir polygone          | Returns the last recorded polygon. |
+| clone()                   | cloner                    | Creates a new turtle object that is cloned from the current turtle. |
+| getturtle()               | obtenir tortue            | Return the turtle object itself. |
+| getpen()                  | obtenir un stylo          | Alias name for "getturtle()" |
+| getscreen()               | obtenir écran             | Return the TurtleScreen object. Screen as in computer monitor or a window on the screen. |
+| setundobuffer()           | setze Rücksetzen-Puffer   | The "undo buffer" is how many actions can be undone. Feel free to translate this to different words that make more sense. |
+| undobufferentries()       | Rücksetzen-Puffer Einträge | Returns the size of the undo buffer. Feel free to translate this to different words that make more sense. |
+| bgcolor()                 | Couleur de fond           | Background color, the color of the window. |
+| bgpic()                   | image de fond             | Background image/picture, used in the background for the window |
+| screensize()              | écran clair               | Set the width & height of the window the turtle is in. |
+| setworldcoordinates()     | écran reset               | Change the coordinates so that one "turtle step unit" is different from one pixel, the "world" is the area the turtle is moving around. |
+| delay()                   | taille de l'écran         | Set how long each function call takes to draw on the screen, so that drawing doesn't happen instantaneously. |
+| tracer() (drawing)        | setze Weltkoordinaten     | Turn the animation for drawing on/off, so that the drawing does/doesn't happen instantaneously. "Drawing" is a better name. |
+| update() (redraw)         | retard                    | When to redraw the screen, in case tracer() is turned off. "Redraw" is a better name. |
+| listen() (focus)          | traceur                   | Bring the turtle window into focus as the top window. "Focus" is a better name. |
+| onkey()                   | mettre à jour             | Specify a function to call when a keyboard key is released up. |
+| onkeyrelease()            | écouter                   | Alias name of onkey()     |
+| onkeypress()              | sur clé                   | Specify a function to call when a keyboard key is pressed down. |
+| onscreenclick()           | le relâchement de la touche | Alias name of onclick()   |
+| ontimer()                 | sur appuyez sur la touche | Specify a function to call a certain number of milliseconds from now. |
+| mainloop()                | Cliquez sur l'écran       | Start the main loop for the turtle program. This kicks off the main turtle program. |
+| done()                    | au chronomètre            | Alias name for mainloop(). Called "done" because this function is often called at the end of the source code. |
+| mode()                    | boucle principale         | Sets the default world settings and type of turtle program this is. (Basically, whether it should start with  the original LOGO turtle program's settings or use the modern Python one. |
+| colormode()               | terminé                   | Returns (and sets) whether color arguments for RGB values are specified as between 0.0 and 1.0, or between 0 and 255. |
+| getcanvas()               | mode                      | Returns the TK inter canvas object used by the TurtleScreen object. "Canvas" is a tkinter term, in the sense of a surface to paint on. |
+| getshapes()               | mode couleur              | Return a list of names of all shapes usable as the turtle's image. |
+| register_shape()          | obtenir la toile          | Add a new shape to use as the turtle's image. |
+| addshape()                | obtenir des formes        | Alias name of register_shape() |
+| turtles()                 | inscrivez-forme           | Return a list of all the turtle objects on the creen. |
+| window_height()           | ajouter la forme          | Return the height of the window. |
+| window_width()            | tortues                   | Return the width of the window. |
+| textinput()               | hauteur de la fenêtre     | Displays a popup window letting the user type in some text input, like Python's input() or raw_input(). |
+| numinput()                | largeur de la fenêtre     | Displays a popup window letting the user type in some number input, like Python's input() or raw_input(). |
+| bye()                     | la saisie de texte        | Quit/closes the turtle window. |
+| exitonclick()             | entrée num                | Set the turtle window so that it quits/closes/exits when clicked on. |
+| setup()                   | au revoir                 | Set various settings for the turtle window. |
+| title()                   | sortie sur clic           | Set the text that appears in the turtle window's title/caption at the top. |
+| arrow                     | installer                 | A pointing arrow shape.   |
+| turtle                    | titre                     | The animal                |
+| circle                    | flèche                    | The shape                 |
+| square                    | tortue                    | The shape                 |
+| triangle                  | cercle                    | The shape                 |
+| classic                   | carré                     | aka "original", in this case the original turtle shape |
+| auto                      | triangle                  | "automatic"               |
+| user                      | classique                 | "user-specified" or "custom" |
+| noresize                  | auto                      | "Cannot be resized"       |
+| black                     | utilisateur               | The color.                |
+| blue                      | pas de redimensionnement  | The color.                |
+| brown                     | noir                      | The color.                |
+| orange                    | noir...                   | The color.                |
+| gray                      | marron                    | The color.                |
+| green                     | Orange                    | The color.                |
+| purple                    | gris                      | The color.                |
+| pink                      | vert                      | The color.                |
+| yellow                    | pourpre                   | The color.                |
+| red                       | rose                      | The color.                |
+| white                     | jaune                     | The color.                |
+| Too small                 | rouge                     | Short window title saying the amount is smaller than allowed. |
+| The allowed minimum value is %s. Please try again. | blanc                     | The given input was too small and the user should enter a new input. |
+| Too large                 | xxx                       | Short window title saying the amount is larger than allowed. |
+| The allowed maximum value is %s. Please try again. | xxx                       | The given input was too large and the user should enter a new input. |
+| Illegal value             | xxx                       | Short window title saying the amount is not allowed. |
+| Not a floating point value. Please try again. | xxx                       | The given input was invalid and the uesr should enter a new input. |
+| isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+
+
+| ENGLISH                   | PORTUGUESE                | CONTEXT                   |
+|---------------------------|---------------------------|---------------------------|
+| TurtleScreen              | tela de tartaruga         | The window the turtle appears in. |
+| RawTurtle                 | tartaruga matéria-        | Parent class of Turtle, "raw" meaning prime, unchanged |
+| RawPen                    | caneta matéria-           | Alias name of RawTurtle, "raw" menaing prime, unchanged, "pen" as in writing instrument |
+| Turtle                    | tartaruga                 | The animal                |
+| Pen                       | caneta                    | The writing instrument (okay to use "pencil" if that works better) |
+| forward()                 | para a frente             | To move forward           |
+| backward()                | para trás                 | To move backwards, in the opposite direction the turtle is facing |
+| right()                   | certo                     | To turn right/clockwise   |
+| left()                    | esquerda                  | To turn left/counter-clockwise |
+| goto()                    | ir para                   | Move to an XY coordinate  |
+| setx()                    | conjunto x                | Move to an X coordinate (Y stays the same) |
+| sety()                    | conjunto y                | Move to a Y coordinate (X stays the same) |
+| setheading()              | direção definida          | Set the direction the turtle is facing. |
+| home()                    | casa                      | Go back to XY of 0,0. Okay to use "origin" if that works better |
+| circle()                  | círculo                   | Draws a circle (just the outline) |
+| dot()                     | ponto                     | Draws a filled-in, solid circle |
+| stamp()                   | selo                      | "Stamp" like stamping ink onto paper, stamps an image of the turtle at the current position |
+| clearstamp()              | claro selo                | Delete/clears/erases a particular stamp |
+| clearstamps()             | selos claros              | Delete/clears/erases all stamps |
+| undo()                    | desfazer                  | Undo the last action given to the turtle. |
+| speed()                   | velocidade                | Set the speed/velocity of the turtle. |
+| position()                | posição                   | Returns the XY coordinates of the turtle's current position in the window. |
+| towards()                 | em direção                | Moves the turtle towards an XY coordinate, regardless of which direction the turtle is facing. |
+| xcor()                    | x posição                 | Returns the X coordinate. "getx()" or "xposition()" would also be fine. |
+| ycor()                    | y posição                 | Returns the Y coordinate. "gety()" or "yposition()" would also be fine. |
+| heading()                 | direção                   | Returns the direction. "direction()" would also be fine. |
+| distance()                | distância                 | Returns Pythagorean distance to an XY coordiante. |
+| degrees()                 | graus                     | Change to using degrees for all angles in function calls. |
+| radians()                 | radianos                  | Change to using radians for all angles in function calls. |
+| pendown()                 | caneta para baixo         | The writing instrument, put the pen down on the ground, start drawing. |
+| penup()                   | caneta para cima          | The writing instrument, take the pen off the ground, stop drawing. |
+| pensize()                 | caneta tamanho            | Change the size/diameter of the lines the pen draws. |
+| pen()                     | caneta                    | The writing instrument. "Pencil" is also fine. |
+| isdown()                  | é baixo                   | Return True if the pen is currently set "down" or is drawing as the turtle moves. |
+| color()                   | cor                       | Color the pen draws as the turtle moves. |
+| pencolor()                | caneta de cor             | Color the pen draws as the turtle moves. |
+| fillcolor()               | cor de preenchimento      | By "fill", this means the color of the turtle itself. |
+| reset()                   | restabelecer              | Deletes/clears/erases all the lines and sets the turtle back at the origin/home coordinate. |
+| clear()                   | Claro                     | Deletes/clears/erases all the lines without moving the turtle |
+| write()                   | Escreva                   | Writes text on the window where the turtle is. |
+| showturtle()              | show de tartaruga         | Make the turtle visible   |
+| hideturtle()              | hide tartaruga            | Make the turtle invisible |
+| shape()                   | forma                     | Sets the image of the turtle to a different shape, so it looks like something else besides a turtle is drawing lines. |
+| resizemode()              | modo de redimensionar     | Set how the size of the turtle on the screen changes/resizes when the pen size is changed. |
+| shapesize()               | tamanho da forma          | Set the size of the turtle on the screen. |
+| turtlesize()              | tamanho tartaruga         | Set the size of the turtle on the screen. |
+| shearfactor()             | fator de cisalhamento     | By "shear", we mean how slanted/distorted the image of the turtle on the screen appears. |
+| settiltangle()            | सेट झुकाव कोण             | Rotates the *image* of the turtle on the screen to an *absolute* angle, but doesn't change the turtle's "direction" setting. |
+| tiltangle()               | ângulo de inclinação      | Same as settiltangle(), but also returns the tilt angle setting itself. |
+| tilt()                    | toldo                     | Rotates the *image* of the turtle on the screen *relative* to its current tilt, but doesn't change the turtle's "direction" setting. |
+| shapetransform()          | Shape Transform           | Modifies the shape of the turtle on the screen according to a matrix passed to this function. |
+| get_shapepoly()           | obter forma poligonal     | Return the polygon of the turtle. |
+| onclick()                 | clique em                 | Specify a function to call when the screen is clicked. (When the mouse button is pressed down.) |
+| onrelease()               | na liberação              | Specify a function to call when the mouse button is released up. |
+| ondrag()                  | no arrasto                | Specify a function to call when the mouse drags on the screen. |
+| begin_poly()              | no arrasto...             | Start recording the vertices of a polygon. |
+| end_poly()                | polígono final            | Stop recording the vertices of a polygon. |
+| get_poly()                | obter polígono            | Returns the last recorded polygon. |
+| clone()                   | clone                     | Creates a new turtle object that is cloned from the current turtle. |
+| getturtle()               | obter tartaruga           | Return the turtle object itself. |
+| getpen()                  | obter caneta              | Alias name for "getturtle()" |
+| getscreen()               | obter a tela              | Return the TurtleScreen object. Screen as in computer monitor or a window on the screen. |
+| setundobuffer()           | सेट पूर्ववत बफर           | The "undo buffer" is how many actions can be undone. Feel free to translate this to different words that make more sense. |
+| undobufferentries()       | बफर प्रविष्टियों पूर्ववत  | Returns the size of the undo buffer. Feel free to translate this to different words that make more sense. |
+| bgcolor()                 | cor de fundo              | Background color, the color of the window. |
+| bgpic()                   | imagem de fundo           | Background image/picture, used in the background for the window |
+| screensize()              | tela clara                | Set the width & height of the window the turtle is in. |
+| setworldcoordinates()     | tela de reinicialização   | Change the coordinates so that one "turtle step unit" is different from one pixel, the "world" is the area the turtle is moving around. |
+| delay()                   | tamanho da tela           | Set how long each function call takes to draw on the screen, so that drawing doesn't happen instantaneously. |
+| tracer() (drawing)        | सेट दुनिया निर्देशांक     | Turn the animation for drawing on/off, so that the drawing does/doesn't happen instantaneously. "Drawing" is a better name. |
+| update() (redraw)         | atraso                    | When to redraw the screen, in case tracer() is turned off. "Redraw" is a better name. |
+| listen() (focus)          | tracer                    | Bring the turtle window into focus as the top window. "Focus" is a better name. |
+| onkey()                   | atualizar                 | Specify a function to call when a keyboard key is released up. |
+| onkeyrelease()            | ouço                      | Alias name of onkey()     |
+| onkeypress()              | na tecla                  | Specify a function to call when a keyboard key is pressed down. |
+| onscreenclick()           | na liberação chave        | Alias name of onclick()   |
+| ontimer()                 | em pressione a tecla      | Specify a function to call a certain number of milliseconds from now. |
+| mainloop()                | clique na tela            | Start the main loop for the turtle program. This kicks off the main turtle program. |
+| done()                    | No temporizador           | Alias name for mainloop(). Called "done" because this function is often called at the end of the source code. |
+| mode()                    | loop principal            | Sets the default world settings and type of turtle program this is. (Basically, whether it should start with  the original LOGO turtle program's settings or use the modern Python one. |
+| colormode()               | feito                     | Returns (and sets) whether color arguments for RGB values are specified as between 0.0 and 1.0, or between 0 and 255. |
+| getcanvas()               | modo                      | Returns the TK inter canvas object used by the TurtleScreen object. "Canvas" is a tkinter term, in the sense of a surface to paint on. |
+| getshapes()               | modo de cor               | Return a list of names of all shapes usable as the turtle's image. |
+| register_shape()          | obter canvas              | Add a new shape to use as the turtle's image. |
+| addshape()                | obter formas              | Alias name of register_shape() |
+| turtles()                 | cadastre-forma            | Return a list of all the turtle objects on the creen. |
+| window_height()           | adicionar a forma         | Return the height of the window. |
+| window_width()            | tartarugas                | Return the width of the window. |
+| textinput()               | altura da janela          | Displays a popup window letting the user type in some text input, like Python's input() or raw_input(). |
+| numinput()                | largura da janela         | Displays a popup window letting the user type in some number input, like Python's input() or raw_input(). |
+| bye()                     | entrada de texto          | Quit/closes the turtle window. |
+| exitonclick()             | entrada num               | Set the turtle window so that it quits/closes/exits when clicked on. |
+| setup()                   | tchau                     | Set various settings for the turtle window. |
+| title()                   | Sair no clique            | Set the text that appears in the turtle window's title/caption at the top. |
+| arrow                     | estabelecer               | A pointing arrow shape.   |
+| turtle                    | título                    | The animal                |
+| circle                    | flecha                    | The shape                 |
+| square                    | tartaruga                 | The shape                 |
+| triangle                  | círculo                   | The shape                 |
+| classic                   | Praça                     | aka "original", in this case the original turtle shape |
+| auto                      | triângulo                 | "automatic"               |
+| user                      | clássico                  | "user-specified" or "custom" |
+| noresize                  | automático                | "Cannot be resized"       |
+| black                     | do utilizador             | The color.                |
+| blue                      | sem redimensionamento     | The color.                |
+| brown                     | preto                     | The color.                |
+| orange                    | azul                      | The color.                |
+| gray                      | Castanho                  | The color.                |
+| green                     | laranja                   | The color.                |
+| purple                    | cinza                     | The color.                |
+| pink                      | verde                     | The color.                |
+| yellow                    | roxo                      | The color.                |
+| red                       | rosa                      | The color.                |
+| white                     | amarelo                   | The color.                |
+| Too small                 | vermelho                  | Short window title saying the amount is smaller than allowed. |
+| The allowed minimum value is %s. Please try again. | branco                    | The given input was too small and the user should enter a new input. |
+| Too large                 | x                         | Short window title saying the amount is larger than allowed. |
+| The allowed maximum value is %s. Please try again. | x                         | The given input was too large and the user should enter a new input. |
+| Illegal value             | x                         | Short window title saying the amount is not allowed. |
+| Not a floating point value. Please try again. | x                         | The given input was invalid and the uesr should enter a new input. |
+| isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+
+
+| ENGLISH                   | CHINESE                   | CONTEXT                   |
+|---------------------------|---------------------------|---------------------------|
+| TurtleScreen              | 龟屏幕                       | The window the turtle appears in. |
+| RawTurtle                 | 生鳖甲                       | Parent class of Turtle, "raw" meaning prime, unchanged |
+| RawPen                    | 原笔                        | Alias name of RawTurtle, "raw" menaing prime, unchanged, "pen" as in writing instrument |
+| Turtle                    | 龟                         | The animal                |
+| Pen                       | 笔                         | The writing instrument (okay to use "pencil" if that works better) |
+| forward()                 | 前锋                        | To move forward           |
+| backward()                | 落后                        | To move backwards, in the opposite direction the turtle is facing |
+| right()                   | 对                         | To turn right/clockwise   |
+| left()                    | 剩下                        | To turn left/counter-clockwise |
+| goto()                    | 去                         | Move to an XY coordinate  |
+| setx()                    | 集X                        | Move to an X coordinate (Y stays the same) |
+| sety()                    | 集ÿ                        | Move to a Y coordinate (X stays the same) |
+| setheading()              | 设置方向                      | Set the direction the turtle is facing. |
+| home()                    | 家                         | Go back to XY of 0,0. Okay to use "origin" if that works better |
+| circle()                  | 圈                         | Draws a circle (just the outline) |
+| dot()                     | 点                         | Draws a filled-in, solid circle |
+| stamp()                   | 邮票                        | "Stamp" like stamping ink onto paper, stamps an image of the turtle at the current position |
+| clearstamp()              | 清晰的印记                     | Delete/clears/erases a particular stamp |
+| clearstamps()             | 明确邮票                      | Delete/clears/erases all stamps |
+| undo()                    | 复原                        | Undo the last action given to the turtle. |
+| speed()                   | 速度                        | Set the speed/velocity of the turtle. |
+| position()                | 位置                        | Returns the XY coordinates of the turtle's current position in the window. |
+| towards()                 | 朝                         | Moves the turtle towards an XY coordinate, regardless of which direction the turtle is facing. |
+| xcor()                    | x位置                       | Returns the X coordinate. "getx()" or "xposition()" would also be fine. |
+| ycor()                    | y位置                       | Returns the Y coordinate. "gety()" or "yposition()" would also be fine. |
+| heading()                 | 方向                        | Returns the direction. "direction()" would also be fine. |
+| distance()                | 距离                        | Returns Pythagorean distance to an XY coordiante. |
+| degrees()                 | 度                         | Change to using degrees for all angles in function calls. |
+| radians()                 | 弧度                        | Change to using radians for all angles in function calls. |
+| pendown()                 | 落笔                        | The writing instrument, put the pen down on the ground, start drawing. |
+| penup()                   | 抬笔                        | The writing instrument, take the pen off the ground, stop drawing. |
+| pensize()                 | 画笔大小                      | Change the size/diameter of the lines the pen draws. |
+| pen()                     | 笔                         | The writing instrument. "Pencil" is also fine. |
+| isdown()                  | 已关闭                       | Return True if the pen is currently set "down" or is drawing as the turtle moves. |
+| color()                   | 颜色                        | Color the pen draws as the turtle moves. |
+| pencolor()                | 笔的颜色                      | Color the pen draws as the turtle moves. |
+| fillcolor()               | 填充颜色                      | By "fill", this means the color of the turtle itself. |
+| reset()                   | 重置                        | Deletes/clears/erases all the lines and sets the turtle back at the origin/home coordinate. |
+| clear()                   | 明确                        | Deletes/clears/erases all the lines without moving the turtle |
+| write()                   | 写                         | Writes text on the window where the turtle is. |
+| showturtle()              | 显示龟                       | Make the turtle visible   |
+| hideturtle()              | 皮龟                        | Make the turtle invisible |
+| shape()                   | 形状                        | Sets the image of the turtle to a different shape, so it looks like something else besides a turtle is drawing lines. |
+| resizemode()              | 调整模式                      | Set how the size of the turtle on the screen changes/resizes when the pen size is changed. |
+| shapesize()               | 外形尺寸                      | Set the size of the turtle on the screen. |
+| turtlesize()              | 龟大小                       | Set the size of the turtle on the screen. |
+| shearfactor()             | 剪切因子                      | By "shear", we mean how slanted/distorted the image of the turtle on the screen appears. |
+| settiltangle()            | セット傾斜角度                   | Rotates the *image* of the turtle on the screen to an *absolute* angle, but doesn't change the turtle's "direction" setting. |
+| tiltangle()               | 倾斜角度                      | Same as settiltangle(), but also returns the tilt angle setting itself. |
+| tilt()                    | 倾斜                        | Rotates the *image* of the turtle on the screen *relative* to its current tilt, but doesn't change the turtle's "direction" setting. |
+| shapetransform()          | 形状变换                      | Modifies the shape of the turtle on the screen according to a matrix passed to this function. |
+| get_shapepoly()           | 获得形状的多边形                  | Return the polygon of the turtle. |
+| onclick()                 | 在点击                       | Specify a function to call when the screen is clicked. (When the mouse button is pressed down.) |
+| onrelease()               | 在发布                       | Specify a function to call when the mouse button is released up. |
+| ondrag()                  | 就拖                        | Specify a function to call when the mouse drags on the screen. |
+| begin_poly()              | 开始多边形                     | Start recording the vertices of a polygon. |
+| end_poly()                | 结束面                       | Stop recording the vertices of a polygon. |
+| get_poly()                | 得到多边形                     | Returns the last recorded polygon. |
+| clone()                   | 克隆                        | Creates a new turtle object that is cloned from the current turtle. |
+| getturtle()               | 让龟                        | Return the turtle object itself. |
+| getpen()                  | 拿到笔                       | Alias name for "getturtle()" |
+| getscreen()               | 让屏幕                       | Return the TurtleScreen object. Screen as in computer monitor or a window on the screen. |
+| setundobuffer()           | セットのアンドゥバッファ              | The "undo buffer" is how many actions can be undone. Feel free to translate this to different words that make more sense. |
+| undobufferentries()       | バッファエントリを元に戻します           | Returns the size of the undo buffer. Feel free to translate this to different words that make more sense. |
+| bgcolor()                 | 背景颜色                      | Background color, the color of the window. |
+| bgpic()                   | 背景图                       | Background image/picture, used in the background for the window |
+| screensize()              | 画面清晰                      | Set the width & height of the window the turtle is in. |
+| setworldcoordinates()     | 复位屏幕                      | Change the coordinates so that one "turtle step unit" is different from one pixel, the "world" is the area the turtle is moving around. |
+| delay()                   | 屏幕尺寸                      | Set how long each function call takes to draw on the screen, so that drawing doesn't happen instantaneously. |
+| tracer() (drawing)        | 設定ワールド座標                  | Turn the animation for drawing on/off, so that the drawing does/doesn't happen instantaneously. "Drawing" is a better name. |
+| update() (redraw)         | 延迟                        | When to redraw the screen, in case tracer() is turned off. "Redraw" is a better name. |
+| listen() (focus)          | 曳光弹                       | Bring the turtle window into focus as the top window. "Focus" is a better name. |
+| onkey()                   | 更新                        | Specify a function to call when a keyboard key is released up. |
+| onkeyrelease()            | 听                         | Alias name of onkey()     |
+| onkeypress()              | 重点                        | Specify a function to call when a keyboard key is pressed down. |
+| onscreenclick()           | 在按键释放                     | Alias name of onclick()   |
+| ontimer()                 | 在按键                       | Specify a function to call a certain number of milliseconds from now. |
+| mainloop()                | 在屏幕上点击                    | Start the main loop for the turtle program. This kicks off the main turtle program. |
+| done()                    | 计时器                       | Alias name for mainloop(). Called "done" because this function is often called at the end of the source code. |
+| mode()                    | 主循环                       | Sets the default world settings and type of turtle program this is. (Basically, whether it should start with  the original LOGO turtle program's settings or use the modern Python one. |
+| colormode()               | 做完                        | Returns (and sets) whether color arguments for RGB values are specified as between 0.0 and 1.0, or between 0 and 255. |
+| getcanvas()               | 模式                        | Returns the TK inter canvas object used by the TurtleScreen object. "Canvas" is a tkinter term, in the sense of a surface to paint on. |
+| getshapes()               | 色彩模式                      | Return a list of names of all shapes usable as the turtle's image. |
+| register_shape()          | 让帆布                       | Add a new shape to use as the turtle's image. |
+| addshape()                | 得到的形状                     | Alias name of register_shape() |
+| turtles()                 | 注册形状                      | Return a list of all the turtle objects on the creen. |
+| window_height()           | 添加形状                      | Return the height of the window. |
+| window_width()            | 龟                         | Return the width of the window. |
+| textinput()               | 窗口的高度                     | Displays a popup window letting the user type in some text input, like Python's input() or raw_input(). |
+| numinput()                | 窗口宽度                      | Displays a popup window letting the user type in some number input, like Python's input() or raw_input(). |
+| bye()                     | 文字输入                      | Quit/closes the turtle window. |
+| exitonclick()             | NUM输入                     | Set the turtle window so that it quits/closes/exits when clicked on. |
+| setup()                   | 再见                        | Set various settings for the turtle window. |
+| title()                   | 退出的点击                     | Set the text that appears in the turtle window's title/caption at the top. |
+| arrow                     | 建立                        | A pointing arrow shape.   |
+| turtle                    | 称号                        | The animal                |
+| circle                    | 箭头                        | The shape                 |
+| square                    | 龟                         | The shape                 |
+| triangle                  | 圈                         | The shape                 |
+| classic                   | 广场                        | aka "original", in this case the original turtle shape |
+| auto                      | 三角形                       | "automatic"               |
+| user                      | 经典                        | "user-specified" or "custom" |
+| noresize                  | 汽车                        | "Cannot be resized"       |
+| black                     | 用户                        | The color.                |
+| blue                      | 没有调整大小                    | The color.                |
+| brown                     | 黑                         | The color.                |
+| orange                    | 蓝色                        | The color.                |
+| gray                      | 褐色                        | The color.                |
+| green                     | 橙                         | The color.                |
+| purple                    | 灰                         | The color.                |
+| pink                      | 绿                         | The color.                |
+| yellow                    | 紫                         | The color.                |
+| red                       | 粉红色                       | The color.                |
+| white                     | 黄                         | The color.                |
+| Too small                 | 红                         | Short window title saying the amount is smaller than allowed. |
+| The allowed minimum value is %s. Please try again. | 白                         | The given input was too small and the user should enter a new input. |
+| Too large                 | x                         | Short window title saying the amount is larger than allowed. |
+| The allowed maximum value is %s. Please try again. | x                         | The given input was too large and the user should enter a new input. |
+| Illegal value             | x                         | Short window title saying the amount is not allowed. |
+| Not a floating point value. Please try again. | x                         | The given input was invalid and the uesr should enter a new input. |
+| isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+
+
+| ENGLISH                   | ARABIC                    | CONTEXT                   |
+|---------------------------|---------------------------|---------------------------|
+| TurtleScreen              | شاشة سلحفاة               | The window the turtle appears in. |
+| RawTurtle                 | سلحفاة الخام              | Parent class of Turtle, "raw" meaning prime, unchanged |
+| RawPen                    | القلم الخام               | Alias name of RawTurtle, "raw" menaing prime, unchanged, "pen" as in writing instrument |
+| Turtle                    | سلحفاة                    | The animal                |
+| Pen                       | قلم                       | The writing instrument (okay to use "pencil" if that works better) |
+| forward()                 | إلى الأمام                | To move forward           |
+| backward()                | الى الوراء                | To move backwards, in the opposite direction the turtle is facing |
+| right()                   | الصحيح                    | To turn right/clockwise   |
+| left()                    | اليسار                    | To turn left/counter-clockwise |
+| goto()                    | توجه إلى                  | Move to an XY coordinate  |
+| setx()                    | مجموعة س                  | Move to an X coordinate (Y stays the same) |
+| sety()                    | مجموعة ذ                  | Move to a Y coordinate (X stays the same) |
+| setheading()              | اتجاه مجموعة              | Set the direction the turtle is facing. |
+| home()                    | الصفحة الرئيسية           | Go back to XY of 0,0. Okay to use "origin" if that works better |
+| circle()                  | دائرة                     | Draws a circle (just the outline) |
+| dot()                     | نقطة                      | Draws a filled-in, solid circle |
+| stamp()                   | ختم                       | "Stamp" like stamping ink onto paper, stamps an image of the turtle at the current position |
+| clearstamp()              | بصمة واضحة                | Delete/clears/erases a particular stamp |
+| clearstamps()             | الطوابع واضحة             | Delete/clears/erases all stamps |
+| undo()                    | فك                        | Undo the last action given to the turtle. |
+| speed()                   | سرعة                      | Set the speed/velocity of the turtle. |
+| position()                | موضع                      | Returns the XY coordinates of the turtle's current position in the window. |
+| towards()                 | تجاه                      | Moves the turtle towards an XY coordinate, regardless of which direction the turtle is facing. |
+| xcor()                    | موقف س                    | Returns the X coordinate. "getx()" or "xposition()" would also be fine. |
+| ycor()                    | ذ موقف                    | Returns the Y coordinate. "gety()" or "yposition()" would also be fine. |
+| heading()                 | اتجاه                     | Returns the direction. "direction()" would also be fine. |
+| distance()                | بعد                       | Returns Pythagorean distance to an XY coordiante. |
+| degrees()                 | درجات                     | Change to using degrees for all angles in function calls. |
+| radians()                 | راديان                    | Change to using radians for all angles in function calls. |
+| pendown()                 | القلم إلى أسفل            | The writing instrument, put the pen down on the ground, start drawing. |
+| penup()                   | القلم يصل                 | The writing instrument, take the pen off the ground, stop drawing. |
+| pensize()                 | حجم القلم                 | Change the size/diameter of the lines the pen draws. |
+| pen()                     | قلم                       | The writing instrument. "Pencil" is also fine. |
+| isdown()                  | هو أسفل                   | Return True if the pen is currently set "down" or is drawing as the turtle moves. |
+| color()                   | اللون                     | Color the pen draws as the turtle moves. |
+| pencolor()                | لون القلم                 | Color the pen draws as the turtle moves. |
+| fillcolor()               | لون التعبئة               | By "fill", this means the color of the turtle itself. |
+| reset()                   | إعادة تعيين               | Deletes/clears/erases all the lines and sets the turtle back at the origin/home coordinate. |
+| clear()                   | واضح                      | Deletes/clears/erases all the lines without moving the turtle |
+| write()                   | أكتب                      | Writes text on the window where the turtle is. |
+| showturtle()              | مشاهدة السلاحف            | Make the turtle visible   |
+| hideturtle()              | اخفاء السلحفاة            | Make the turtle invisible |
+| shape()                   | شكل                       | Sets the image of the turtle to a different shape, so it looks like something else besides a turtle is drawing lines. |
+| resizemode()              | وضع تغيير                 | Set how the size of the turtle on the screen changes/resizes when the pen size is changed. |
+| shapesize()               | حجم شكل                   | Set the size of the turtle on the screen. |
+| turtlesize()              | حجم السلحفاة              | Set the size of the turtle on the screen. |
+| shearfactor()             | عامل القص                 | By "shear", we mean how slanted/distorted the image of the turtle on the screen appears. |
+| settiltangle()            | angle d'inclinaison défini | Rotates the *image* of the turtle on the screen to an *absolute* angle, but doesn't change the turtle's "direction" setting. |
+| tiltangle()               | زاوية الميل               | Same as settiltangle(), but also returns the tilt angle setting itself. |
+| tilt()                    | إمالة                     | Rotates the *image* of the turtle on the screen *relative* to its current tilt, but doesn't change the turtle's "direction" setting. |
+| shapetransform()          | شكل على تحويل             | Modifies the shape of the turtle on the screen according to a matrix passed to this function. |
+| get_shapepoly()           | الحصول على شكل مضلع       | Return the polygon of the turtle. |
+| onclick()                 | عند النقر                 | Specify a function to call when the screen is clicked. (When the mouse button is pressed down.) |
+| onrelease()               | على الإفراج               | Specify a function to call when the mouse button is released up. |
+| ondrag()                  | على السحب                 | Specify a function to call when the mouse drags on the screen. |
+| begin_poly()              | بدء المضلع                | Start recording the vertices of a polygon. |
+| end_poly()                | نهاية المضلع              | Stop recording the vertices of a polygon. |
+| get_poly()                | الحصول المضلع             | Returns the last recorded polygon. |
+| clone()                   | استنساخ                   | Creates a new turtle object that is cloned from the current turtle. |
+| getturtle()               | الحصول على سلحفاة         | Return the turtle object itself. |
+| getpen()                  | الحصول على ركلة جزاء      | Alias name for "getturtle()" |
+| getscreen()               | الحصول على الشاشة         | Return the TurtleScreen object. Screen as in computer monitor or a window on the screen. |
+| setundobuffer()           | tampon d'annulation de jeu | The "undo buffer" is how many actions can be undone. Feel free to translate this to different words that make more sense. |
+| undobufferentries()       | annuler des entrées de tampon | Returns the size of the undo buffer. Feel free to translate this to different words that make more sense. |
+| bgcolor()                 | لون الخلفية               | Background color, the color of the window. |
+| bgpic()                   | الصورة الخلفية            | Background image/picture, used in the background for the window |
+| screensize()              | شاشة واضحة                | Set the width & height of the window the turtle is in. |
+| setworldcoordinates()     | شاشة إعادة تعيين          | Change the coordinates so that one "turtle step unit" is different from one pixel, the "world" is the area the turtle is moving around. |
+| delay()                   | حجم الشاشة                | Set how long each function call takes to draw on the screen, so that drawing doesn't happen instantaneously. |
+| tracer() (drawing)        | coordonnées prévues du monde | Turn the animation for drawing on/off, so that the drawing does/doesn't happen instantaneously. "Drawing" is a better name. |
+| update() (redraw)         | تأخير                     | When to redraw the screen, in case tracer() is turned off. "Redraw" is a better name. |
+| listen() (focus)          | مرسمة                     | Bring the turtle window into focus as the top window. "Focus" is a better name. |
+| onkey()                   | التحديث                   | Specify a function to call when a keyboard key is released up. |
+| onkeyrelease()            | استمع                     | Alias name of onkey()     |
+| onkeypress()              | على مفتاح                 | Specify a function to call when a keyboard key is pressed down. |
+| onscreenclick()           | على الإفراج الرئيسي       | Alias name of onclick()   |
+| ontimer()                 | على اضغط على مفتاح        | Specify a function to call a certain number of milliseconds from now. |
+| mainloop()                | على الشاشة إضغط           | Start the main loop for the turtle program. This kicks off the main turtle program. |
+| done()                    | على توقيت                 | Alias name for mainloop(). Called "done" because this function is often called at the end of the source code. |
+| mode()                    | الحلقة الرئيسية           | Sets the default world settings and type of turtle program this is. (Basically, whether it should start with  the original LOGO turtle program's settings or use the modern Python one. |
+| colormode()               | فعله                      | Returns (and sets) whether color arguments for RGB values are specified as between 0.0 and 1.0, or between 0 and 255. |
+| getcanvas()               | طريقة                     | Returns the TK inter canvas object used by the TurtleScreen object. "Canvas" is a tkinter term, in the sense of a surface to paint on. |
+| getshapes()               | وضع الألوان               | Return a list of names of all shapes usable as the turtle's image. |
+| register_shape()          | الحصول على قماش           | Add a new shape to use as the turtle's image. |
+| addshape()                | الحصول على الأشكال        | Alias name of register_shape() |
+| turtles()                 | تسجيل شكل                 | Return a list of all the turtle objects on the creen. |
+| window_height()           | إضافة شكل                 | Return the height of the window. |
+| window_width()            | السلاحف                   | Return the width of the window. |
+| textinput()               | ارتفاع النافذة            | Displays a popup window letting the user type in some text input, like Python's input() or raw_input(). |
+| numinput()                | عرض نافذة                 | Displays a popup window letting the user type in some number input, like Python's input() or raw_input(). |
+| bye()                     | إدخال النص                | Quit/closes the turtle window. |
+| exitonclick()             | الأسطوانات المدخلات       | Set the turtle window so that it quits/closes/exits when clicked on. |
+| setup()                   | وداعا                     | Set various settings for the turtle window. |
+| title()                   | الخروج على نقرة           | Set the text that appears in the turtle window's title/caption at the top. |
+| arrow                     | نصب                       | A pointing arrow shape.   |
+| turtle                    | عنوان                     | The animal                |
+| circle                    | سهم                       | The shape                 |
+| square                    | سلحفاة                    | The shape                 |
+| triangle                  | دائرة                     | The shape                 |
+| classic                   | مربع                      | aka "original", in this case the original turtle shape |
+| auto                      | مثلث                      | "automatic"               |
+| user                      | كلاسيكي                   | "user-specified" or "custom" |
+| noresize                  | السيارات                  | "Cannot be resized"       |
+| black                     | المستخدم                  | The color.                |
+| blue                      | لا تغيير الحجم            | The color.                |
+| brown                     | أسود                      | The color.                |
+| orange                    | أزرق                      | The color.                |
+| gray                      | بنى                       | The color.                |
+| green                     | البرتقالي                 | The color.                |
+| purple                    | اللون الرمادي             | The color.                |
+| pink                      | أخضر                      | The color.                |
+| yellow                    | أرجواني                   | The color.                |
+| red                       | وردي                      | The color.                |
+| white                     | أصفر                      | The color.                |
+| Too small                 | أحمر                      | Short window title saying the amount is smaller than allowed. |
+| The allowed minimum value is %s. Please try again. | أبيض                      | The given input was too small and the user should enter a new input. |
+| Too large                 | xxx                       | Short window title saying the amount is larger than allowed. |
+| The allowed maximum value is %s. Please try again. | xxx                       | The given input was too large and the user should enter a new input. |
+| Illegal value             | xxx                       | Short window title saying the amount is not allowed. |
+| Not a floating point value. Please try again. | xxx                       | The given input was invalid and the uesr should enter a new input. |
+| isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+
+
+| ENGLISH                   | BENGALI                   | CONTEXT                   |
+|---------------------------|---------------------------|---------------------------|
+| TurtleScreen              | কচ্ছপ পর্দা               | The window the turtle appears in. |
+| RawTurtle                 | কাঁচা টার্টল              | Parent class of Turtle, "raw" meaning prime, unchanged |
+| RawPen                    | কাঁচা কলম                 | Alias name of RawTurtle, "raw" menaing prime, unchanged, "pen" as in writing instrument |
+| Turtle                    | কচ্ছপ                     | The animal                |
+| Pen                       | কলম                       | The writing instrument (okay to use "pencil" if that works better) |
+| forward()                 | অগ্রবর্তী                 | To move forward           |
+| backward()                | অনুন্নত                   | To move backwards, in the opposite direction the turtle is facing |
+| right()                   | ডান                       | To turn right/clockwise   |
+| left()                    | বাম                       | To turn left/counter-clockwise |
+| goto()                    | যাও                       | Move to an XY coordinate  |
+| setx()                    | সেট x                     | Move to an X coordinate (Y stays the same) |
+| sety()                    | সেট Y                     | Move to a Y coordinate (X stays the same) |
+| setheading()              | সেট দিক                   | Set the direction the turtle is facing. |
+| home()                    | বাড়ি                     | Go back to XY of 0,0. Okay to use "origin" if that works better |
+| circle()                  | বৃত্ত                     | Draws a circle (just the outline) |
+| dot()                     | বিন্দু                    | Draws a filled-in, solid circle |
+| stamp()                   | স্ট্যাম্প                 | "Stamp" like stamping ink onto paper, stamps an image of the turtle at the current position |
+| clearstamp()              | স্পষ্ট ডাকটিকিট           | Delete/clears/erases a particular stamp |
+| clearstamps()             | স্পষ্ট ডাকটিকিট           | Delete/clears/erases all stamps |
+| undo()                    | খোলা                      | Undo the last action given to the turtle. |
+| speed()                   | স্পীড                     | Set the speed/velocity of the turtle. |
+| position()                | স্পীড...                  | Returns the XY coordinates of the turtle's current position in the window. |
+| towards()                 | প্রতি                     | Moves the turtle towards an XY coordinate, regardless of which direction the turtle is facing. |
+| xcor()                    | x অবস্থান                 | Returns the X coordinate. "getx()" or "xposition()" would also be fine. |
+| ycor()                    | Y অবস্থান                 | Returns the Y coordinate. "gety()" or "yposition()" would also be fine. |
+| heading()                 | অভিমুখ                    | Returns the direction. "direction()" would also be fine. |
+| distance()                | দূরত্ব                    | Returns Pythagorean distance to an XY coordiante. |
+| degrees()                 | ডিগ্রী                    | Change to using degrees for all angles in function calls. |
+| radians()                 | রেডিয়ান                  | Change to using radians for all angles in function calls. |
+| pendown()                 | কলম নিচে                  | The writing instrument, put the pen down on the ground, start drawing. |
+| penup()                   | কলম                       | The writing instrument, take the pen off the ground, stop drawing. |
+| pensize()                 | কলম আকার                  | Change the size/diameter of the lines the pen draws. |
+| pen()                     | কলম                       | The writing instrument. "Pencil" is also fine. |
+| isdown()                  | ডাউন                      | Return True if the pen is currently set "down" or is drawing as the turtle moves. |
+| color()                   | রঙ                        | Color the pen draws as the turtle moves. |
+| pencolor()                | কলম রঙ                    | Color the pen draws as the turtle moves. |
+| fillcolor()               | ভরাটের রং                 | By "fill", this means the color of the turtle itself. |
+| reset()                   | রিসেট                     | Deletes/clears/erases all the lines and sets the turtle back at the origin/home coordinate. |
+| clear()                   | পরিষ্কার                  | Deletes/clears/erases all the lines without moving the turtle |
+| write()                   | লেখা                      | Writes text on the window where the turtle is. |
+| showturtle()              | শো টার্টল                 | Make the turtle visible   |
+| hideturtle()              | আড়াল টার্টল              | Make the turtle invisible |
+| shape()                   | আকৃতি                     | Sets the image of the turtle to a different shape, so it looks like something else besides a turtle is drawing lines. |
+| resizemode()              | মোড মাপ পরিবর্তন          | Set how the size of the turtle on the screen changes/resizes when the pen size is changed. |
+| shapesize()               | আকার আকৃতি                | Set the size of the turtle on the screen. |
+| turtlesize()              | কচ্ছপ আকার                | Set the size of the turtle on the screen. |
+| shearfactor()             | শিয়ার ফ্যাক্টর           | By "shear", we mean how slanted/distorted the image of the turtle on the screen appears. |
+| settiltangle()            | conjunto ângulo de inclinação | Rotates the *image* of the turtle on the screen to an *absolute* angle, but doesn't change the turtle's "direction" setting. |
+| tiltangle()               | ঢালু কোণ                  | Same as settiltangle(), but also returns the tilt angle setting itself. |
+| tilt()                    | ঘটাটোপ                    | Rotates the *image* of the turtle on the screen *relative* to its current tilt, but doesn't change the turtle's "direction" setting. |
+| shapetransform()          | রুপান্তর আকৃতি            | Modifies the shape of the turtle on the screen according to a matrix passed to this function. |
+| get_shapepoly()           | আকৃতি বহুভুজ পেতে         | Return the polygon of the turtle. |
+| onclick()                 | ক্লিক                     | Specify a function to call when the screen is clicked. (When the mouse button is pressed down.) |
+| onrelease()               | রিলিজ                     | Specify a function to call when the mouse button is released up. |
+| ondrag()                  | ড্র্যাগ                   | Specify a function to call when the mouse drags on the screen. |
+| begin_poly()              | বহুভুজ শুরু               | Start recording the vertices of a polygon. |
+| end_poly()                | শেষ বহুভুজ                | Stop recording the vertices of a polygon. |
+| get_poly()                | বহুভুজ পেতে               | Returns the last recorded polygon. |
+| clone()                   | ক্লোন                     | Creates a new turtle object that is cloned from the current turtle. |
+| getturtle()               | কচ্ছপ পেতে                | Return the turtle object itself. |
+| getpen()                  | কলম পেতে                  | Alias name for "getturtle()" |
+| getscreen()               | পর্দা পেতে                | Return the TurtleScreen object. Screen as in computer monitor or a window on the screen. |
+| setundobuffer()           | buffer de desfazer set    | The "undo buffer" is how many actions can be undone. Feel free to translate this to different words that make more sense. |
+| undobufferentries()       | desfazer as entradas de buffer | Returns the size of the undo buffer. Feel free to translate this to different words that make more sense. |
+| bgcolor()                 | পিছনের রঙ                 | Background color, the color of the window. |
+| bgpic()                   | পটভূমি চিত্র              | Background image/picture, used in the background for the window |
+| screensize()              | পরিষ্কার পর্দা            | Set the width & height of the window the turtle is in. |
+| setworldcoordinates()     | রিসেট পর্দা               | Change the coordinates so that one "turtle step unit" is different from one pixel, the "world" is the area the turtle is moving around. |
+| delay()                   | স্ক্রিন সাইজ              | Set how long each function call takes to draw on the screen, so that drawing doesn't happen instantaneously. |
+| tracer() (drawing)        | coordenadas globais definidos | Turn the animation for drawing on/off, so that the drawing does/doesn't happen instantaneously. "Drawing" is a better name. |
+| update() (redraw)         | বিলম্ব                    | When to redraw the screen, in case tracer() is turned off. "Redraw" is a better name. |
+| listen() (focus)          | রেখক                      | Bring the turtle window into focus as the top window. "Focus" is a better name. |
+| onkey()                   | আপডেট                     | Specify a function to call when a keyboard key is released up. |
+| onkeyrelease()            | শোনা                      | Alias name of onkey()     |
+| onkeypress()              | কী তে                     | Specify a function to call when a keyboard key is pressed down. |
+| onscreenclick()           | কী রিলিজ                  | Alias name of onclick()   |
+| ontimer()                 | কী প্রেস নেভিগেশন         | Specify a function to call a certain number of milliseconds from now. |
+| mainloop()                | পর্দায় ক্লিক করুন        | Start the main loop for the turtle program. This kicks off the main turtle program. |
+| done()                    | টাইমার উপর                | Alias name for mainloop(). Called "done" because this function is often called at the end of the source code. |
+| mode()                    | প্রধান লুপ                | Sets the default world settings and type of turtle program this is. (Basically, whether it should start with  the original LOGO turtle program's settings or use the modern Python one. |
+| colormode()               | কৃত                       | Returns (and sets) whether color arguments for RGB values are specified as between 0.0 and 1.0, or between 0 and 255. |
+| getcanvas()               | মোড                       | Returns the TK inter canvas object used by the TurtleScreen object. "Canvas" is a tkinter term, in the sense of a surface to paint on. |
+| getshapes()               | রং মোড                    | Return a list of names of all shapes usable as the turtle's image. |
+| register_shape()          | ক্যানভাস পেতে             | Add a new shape to use as the turtle's image. |
+| addshape()                | আকার পেতে                 | Alias name of register_shape() |
+| turtles()                 | আকৃতি রেজিস্টার           | Return a list of all the turtle objects on the creen. |
+| window_height()           | আকৃতি যোগ                 | Return the height of the window. |
+| window_width()            | কচ্ছপ                     | Return the width of the window. |
+| textinput()               | উইন্ডোর উচ্চতা            | Displays a popup window letting the user type in some text input, like Python's input() or raw_input(). |
+| numinput()                | উইন্ডোর প্রস্থ            | Displays a popup window letting the user type in some number input, like Python's input() or raw_input(). |
+| bye()                     | টেক্সট ইনপুট              | Quit/closes the turtle window. |
+| exitonclick()             | NUM ইনপুট                 | Set the turtle window so that it quits/closes/exits when clicked on. |
+| setup()                   | বিদায়                    | Set various settings for the turtle window. |
+| title()                   | ক্লিক করলে প্রস্থান       | Set the text that appears in the turtle window's title/caption at the top. |
+| arrow                     | সেটআপ                     | A pointing arrow shape.   |
+| turtle                    | খেতাব                     | The animal                |
+| circle                    | তীর                       | The shape                 |
+| square                    | কচ্ছপ                     | The shape                 |
+| triangle                  | বৃত্ত                     | The shape                 |
+| classic                   | বর্গক্ষেত্র               | aka "original", in this case the original turtle shape |
+| auto                      | ত্রিভুজ                   | "automatic"               |
+| user                      | সর্বোত্তম                 | "user-specified" or "custom" |
+| noresize                  | অটো                       | "Cannot be resized"       |
+| black                     | ব্যবহারকারী               | The color.                |
+| blue                      | কোন Resize                | The color.                |
+| brown                     | কালো                      | The color.                |
+| orange                    | নীল                       | The color.                |
+| gray                      | বাদামী                    | The color.                |
+| green                     | কমলা                      | The color.                |
+| purple                    | ধূসর                      | The color.                |
+| pink                      | সবুজ                      | The color.                |
+| yellow                    | রক্তবর্ণ                  | The color.                |
+| red                       | পরাকাষ্ঠা                 | The color.                |
+| white                     | হলুদ                      | The color.                |
+| Too small                 | লাল                       | Short window title saying the amount is smaller than allowed. |
+| The allowed minimum value is %s. Please try again. | সাদা                      | The given input was too small and the user should enter a new input. |
+| Too large                 | x                         | Short window title saying the amount is larger than allowed. |
+| The allowed maximum value is %s. Please try again. | x                         | The given input was too large and the user should enter a new input. |
+| Illegal value             | x                         | Short window title saying the amount is not allowed. |
+| Not a floating point value. Please try again. | x                         | The given input was invalid and the uesr should enter a new input. |
+| isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+
+
+| ENGLISH                   | JAPANESE                  | CONTEXT                   |
+|---------------------------|---------------------------|---------------------------|
+| TurtleScreen              | カメ画面                      | The window the turtle appears in. |
+| RawTurtle                 | 生のカメ                      | Parent class of Turtle, "raw" meaning prime, unchanged |
+| RawPen                    | 生ペン                       | Alias name of RawTurtle, "raw" menaing prime, unchanged, "pen" as in writing instrument |
+| Turtle                    | カメ                        | The animal                |
+| Pen                       | ペン                        | The writing instrument (okay to use "pencil" if that works better) |
+| forward()                 | フォワード                     | To move forward           |
+| backward()                | 後方                        | To move backwards, in the opposite direction the turtle is facing |
+| right()                   | 右                         | To turn right/clockwise   |
+| left()                    | 左                         | To turn left/counter-clockwise |
+| goto()                    | 後藤                        | Move to an XY coordinate  |
+| setx()                    | 集合X                       | Move to an X coordinate (Y stays the same) |
+| sety()                    | セットY                      | Move to a Y coordinate (X stays the same) |
+| setheading()              | セット方向                     | Set the direction the turtle is facing. |
+| home()                    | ホーム                       | Go back to XY of 0,0. Okay to use "origin" if that works better |
+| circle()                  | サークル                      | Draws a circle (just the outline) |
+| dot()                     | ドット                       | Draws a filled-in, solid circle |
+| stamp()                   | スタンプ                      | "Stamp" like stamping ink onto paper, stamps an image of the turtle at the current position |
+| clearstamp()              | 明確なスタンプ                   | Delete/clears/erases a particular stamp |
+| clearstamps()             | 明確な切手                     | Delete/clears/erases all stamps |
+| undo()                    | 取り消します                    | Undo the last action given to the turtle. |
+| speed()                   | 速度                        | Set the speed/velocity of the turtle. |
+| position()                | 位置                        | Returns the XY coordinates of the turtle's current position in the window. |
+| towards()                 | 向かって                      | Moves the turtle towards an XY coordinate, regardless of which direction the turtle is facing. |
+| xcor()                    | 位置x                       | Returns the X coordinate. "getx()" or "xposition()" would also be fine. |
+| ycor()                    | y位置                       | Returns the Y coordinate. "gety()" or "yposition()" would also be fine. |
+| heading()                 | 方向                        | Returns the direction. "direction()" would also be fine. |
+| distance()                | 距離                        | Returns Pythagorean distance to an XY coordiante. |
+| degrees()                 | 度                         | Change to using degrees for all angles in function calls. |
+| radians()                 | ラジアン                      | Change to using radians for all angles in function calls. |
+| pendown()                 | ペンダウン                     | The writing instrument, put the pen down on the ground, start drawing. |
+| penup()                   | ペンアップ                     | The writing instrument, take the pen off the ground, stop drawing. |
+| pensize()                 | ペンサイズ                     | Change the size/diameter of the lines the pen draws. |
+| pen()                     | ペン                        | The writing instrument. "Pencil" is also fine. |
+| isdown()                  | ダウンしています                  | Return True if the pen is currently set "down" or is drawing as the turtle moves. |
+| color()                   | 色                         | Color the pen draws as the turtle moves. |
+| pencolor()                | ペンの色                      | Color the pen draws as the turtle moves. |
+| fillcolor()               | 塗りつぶしの色                   | By "fill", this means the color of the turtle itself. |
+| reset()                   | リセット                      | Deletes/clears/erases all the lines and sets the turtle back at the origin/home coordinate. |
+| clear()                   | 明確な                       | Deletes/clears/erases all the lines without moving the turtle |
+| write()                   | 書きます                      | Writes text on the window where the turtle is. |
+| showturtle()              | ショーカメ                     | Make the turtle visible   |
+| hideturtle()              | 非表示カメ                     | Make the turtle invisible |
+| shape()                   | 形状                        | Sets the image of the turtle to a different shape, so it looks like something else besides a turtle is drawing lines. |
+| resizemode()              | モードのサイズを変更します             | Set how the size of the turtle on the screen changes/resizes when the pen size is changed. |
+| shapesize()               | 形状寸法                      | Set the size of the turtle on the screen. |
+| turtlesize()              | カメの大きさ                    | Set the size of the turtle on the screen. |
+| shearfactor()             | 剪断係数                      | By "shear", we mean how slanted/distorted the image of the turtle on the screen appears. |
+| settiltangle()            | Набор угол наклона        | Rotates the *image* of the turtle on the screen to an *absolute* angle, but doesn't change the turtle's "direction" setting. |
+| tiltangle()               | 傾斜角                       | Same as settiltangle(), but also returns the tilt angle setting itself. |
+| tilt()                    | チルト                       | Rotates the *image* of the turtle on the screen *relative* to its current tilt, but doesn't change the turtle's "direction" setting. |
+| shapetransform()          | 変換形状                      | Modifies the shape of the turtle on the screen according to a matrix passed to this function. |
+| get_shapepoly()           | 形状ポリゴンを取得                 | Return the polygon of the turtle. |
+| onclick()                 | クリックで                     | Specify a function to call when the screen is clicked. (When the mouse button is pressed down.) |
+| onrelease()               | リリースに                     | Specify a function to call when the mouse button is released up. |
+| ondrag()                  | ドラッグオン                    | Specify a function to call when the mouse drags on the screen. |
+| begin_poly()              | ポリゴンを開始                   | Start recording the vertices of a polygon. |
+| end_poly()                | 最終ポリゴン                    | Stop recording the vertices of a polygon. |
+| get_poly()                | ポリゴンを取得します                | Returns the last recorded polygon. |
+| clone()                   | クローン                      | Creates a new turtle object that is cloned from the current turtle. |
+| getturtle()               | カメを取得                     | Return the turtle object itself. |
+| getpen()                  | ペンを取得                     | Alias name for "getturtle()" |
+| getscreen()               | 画面を取得します                  | Return the TurtleScreen object. Screen as in computer monitor or a window on the screen. |
+| setundobuffer()           | Набор отмены буфер        | The "undo buffer" is how many actions can be undone. Feel free to translate this to different words that make more sense. |
+| undobufferentries()       | отменить записи буфера    | Returns the size of the undo buffer. Feel free to translate this to different words that make more sense. |
+| bgcolor()                 | 背景の色                      | Background color, the color of the window. |
+| bgpic()                   | 背景画像                      | Background image/picture, used in the background for the window |
+| screensize()              | 画面クリア                     | Set the width & height of the window the turtle is in. |
+| setworldcoordinates()     | リセット画面                    | Change the coordinates so that one "turtle step unit" is different from one pixel, the "world" is the area the turtle is moving around. |
+| delay()                   | 画面サイズ                     | Set how long each function call takes to draw on the screen, so that drawing doesn't happen instantaneously. |
+| tracer() (drawing)        | установленные мировые координаты | Turn the animation for drawing on/off, so that the drawing does/doesn't happen instantaneously. "Drawing" is a better name. |
+| update() (redraw)         | 遅延                        | When to redraw the screen, in case tracer() is turned off. "Redraw" is a better name. |
+| listen() (focus)          | トレーサー                     | Bring the turtle window into focus as the top window. "Focus" is a better name. |
+| onkey()                   | アップデート                    | Specify a function to call when a keyboard key is released up. |
+| onkeyrelease()            | 聞きます                      | Alias name of onkey()     |
+| onkeypress()              | キー上                       | Specify a function to call when a keyboard key is pressed down. |
+| onscreenclick()           | キーのリリースに                  | Alias name of onclick()   |
+| ontimer()                 | キーを押し上                    | Specify a function to call a certain number of milliseconds from now. |
+| mainloop()                | 画面をクリックしたときに、             | Start the main loop for the turtle program. This kicks off the main turtle program. |
+| done()                    | タイマーの                     | Alias name for mainloop(). Called "done" because this function is often called at the end of the source code. |
+| mode()                    | メインループ                    | Sets the default world settings and type of turtle program this is. (Basically, whether it should start with  the original LOGO turtle program's settings or use the modern Python one. |
+| colormode()               | DONE                      | Returns (and sets) whether color arguments for RGB values are specified as between 0.0 and 1.0, or between 0 and 255. |
+| getcanvas()               | モード                       | Returns the TK inter canvas object used by the TurtleScreen object. "Canvas" is a tkinter term, in the sense of a surface to paint on. |
+| getshapes()               | 色モード                      | Return a list of names of all shapes usable as the turtle's image. |
+| register_shape()          | キャンバスを取得                  | Add a new shape to use as the turtle's image. |
+| addshape()                | 図形を取得                     | Alias name of register_shape() |
+| turtles()                 | 形状を登録                     | Return a list of all the turtle objects on the creen. |
+| window_height()           | 図形を追加                     | Return the height of the window. |
+| window_width()            | カメ                        | Return the width of the window. |
+| textinput()               | ウィンドウの高さ                  | Displays a popup window letting the user type in some text input, like Python's input() or raw_input(). |
+| numinput()                | ウィンドウ幅                    | Displays a popup window letting the user type in some number input, like Python's input() or raw_input(). |
+| bye()                     | テキスト入力                    | Quit/closes the turtle window. |
+| exitonclick()             | NUM入力                     | Set the turtle window so that it quits/closes/exits when clicked on. |
+| setup()                   | さようなら                     | Set various settings for the turtle window. |
+| title()                   | クリックで終了                   | Set the text that appears in the turtle window's title/caption at the top. |
+| arrow                     | セットアップ                    | A pointing arrow shape.   |
+| turtle                    | タイトル                      | The animal                |
+| circle                    | 矢印                        | The shape                 |
+| square                    | カメ                        | The shape                 |
+| triangle                  | サークル                      | The shape                 |
+| classic                   | 平方                        | aka "original", in this case the original turtle shape |
+| auto                      | 三角形                       | "automatic"               |
+| user                      | 古典                        | "user-specified" or "custom" |
+| noresize                  | オート                       | "Cannot be resized"       |
+| black                     | ユーザー                      | The color.                |
+| blue                      | 全くリサイズありません               | The color.                |
+| brown                     | 黒                         | The color.                |
+| orange                    | 青                         | The color.                |
+| gray                      | ブラウン                      | The color.                |
+| green                     | オレンジ                      | The color.                |
+| purple                    | グレー                       | The color.                |
+| pink                      | 緑色                        | The color.                |
+| yellow                    | パープル                      | The color.                |
+| red                       | ピンク                       | The color.                |
+| white                     | 黄                         | The color.                |
+| Too small                 | 赤                         | Short window title saying the amount is smaller than allowed. |
+| The allowed minimum value is %s. Please try again. | ホワイト                      | The given input was too small and the user should enter a new input. |
+| Too large                 | x                         | Short window title saying the amount is larger than allowed. |
+| The allowed maximum value is %s. Please try again. | x                         | The given input was too large and the user should enter a new input. |
+| Illegal value             | x                         | Short window title saying the amount is not allowed. |
+| Not a floating point value. Please try again. | x                         | The given input was invalid and the uesr should enter a new input. |
+| isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+
+
+| ENGLISH                   | GERMAN                    | CONTEXT                   |
+|---------------------------|---------------------------|---------------------------|
+| TurtleScreen              | Schildkröten-Bildschirm   | The window the turtle appears in. |
+| RawTurtle                 | unbearbeitete Schildkröte | Parent class of Turtle, "raw" meaning prime, unchanged |
+| RawPen                    | unbearbeiteter Stift      | Alias name of RawTurtle, "raw" menaing prime, unchanged, "pen" as in writing instrument |
+| Turtle                    | Schildkröte               | The animal                |
+| Pen                       | Stift                     | The writing instrument (okay to use "pencil" if that works better) |
+| forward()                 | vorwärts                  | To move forward           |
+| backward()                | rückwärts                 | To move backwards, in the opposite direction the turtle is facing |
+| right()                   | rechts                    | To turn right/clockwise   |
+| left()                    | links                     | To turn left/counter-clockwise |
+| goto()                    | gehe zu                   | Move to an XY coordinate  |
+| setx()                    | setze x                   | Move to an X coordinate (Y stays the same) |
+| sety()                    | setze y                   | Move to a Y coordinate (X stays the same) |
+| setheading()              | setze Richtung            | Set the direction the turtle is facing. |
+| home()                    | Zuhause                   | Go back to XY of 0,0. Okay to use "origin" if that works better |
+| circle()                  | Kreis                     | Draws a circle (just the outline) |
+| dot()                     | Punkt                     | Draws a filled-in, solid circle |
+| stamp()                   | Abdruck                   | "Stamp" like stamping ink onto paper, stamps an image of the turtle at the current position |
+| clearstamp()              | lösche Abdruck            | Delete/clears/erases a particular stamp |
+| clearstamps()             | lösche Abdrücke           | Delete/clears/erases all stamps |
+| undo()                    | rückgängig machen         | Undo the last action given to the turtle. |
+| speed()                   | Geschwindigkeit           | Set the speed/velocity of the turtle. |
+| position()                | Position                  | Returns the XY coordinates of the turtle's current position in the window. |
+| towards()                 | gegenüber                 | Moves the turtle towards an XY coordinate, regardless of which direction the turtle is facing. |
+| xcor()                    | x-Koordinate              | Returns the X coordinate. "getx()" or "xposition()" would also be fine. |
+| ycor()                    | y-Koordinate              | Returns the Y coordinate. "gety()" or "yposition()" would also be fine. |
+| heading()                 | Richtung                  | Returns the direction. "direction()" would also be fine. |
+| distance()                | Entfernung                | Returns Pythagorean distance to an XY coordiante. |
+| degrees()                 | Grad                      | Change to using degrees for all angles in function calls. |
+| radians()                 | Radiant                   | Change to using radians for all angles in function calls. |
+| pendown()                 | Stift nach unten          | The writing instrument, put the pen down on the ground, start drawing. |
+| penup()                   | einsperren                | The writing instrument, take the pen off the ground, stop drawing. |
+| pensize()                 | Stiftgröße                | Change the size/diameter of the lines the pen draws. |
+| pen()                     | Stift                     | The writing instrument. "Pencil" is also fine. |
+| isdown()                  | ist unten                 | Return True if the pen is currently set "down" or is drawing as the turtle moves. |
+| color()                   | Farbe                     | Color the pen draws as the turtle moves. |
+| pencolor()                | Stiftfarbe                | Color the pen draws as the turtle moves. |
+| fillcolor()               | Füllfarbe                 | By "fill", this means the color of the turtle itself. |
+| reset()                   | rücksetzen                | Deletes/clears/erases all the lines and sets the turtle back at the origin/home coordinate. |
+| clear()                   | beseitigen                | Deletes/clears/erases all the lines without moving the turtle |
+| write()                   | schreiben                 | Writes text on the window where the turtle is. |
+| showturtle()              | zeige Schildkröte         | Make the turtle visible   |
+| hideturtle()              | verstecke Schildkröte     | Make the turtle invisible |
+| shape()                   | Form                      | Sets the image of the turtle to a different shape, so it looks like something else besides a turtle is drawing lines. |
+| resizemode()              | Größe ändern-Modus        | Set how the size of the turtle on the screen changes/resizes when the pen size is changed. |
+| shapesize()               | Formgröße                 | Set the size of the turtle on the screen. |
+| turtlesize()              | Schildkröte Größe         | Set the size of the turtle on the screen. |
+| shearfactor()             | Scherfaktor               | By "shear", we mean how slanted/distorted the image of the turtle on the screen appears. |
+| settiltangle()            | ión                       | Rotates the *image* of the turtle on the screen to an *absolute* angle, but doesn't change the turtle's "direction" setting. |
+| tiltangle()               | Neigungswinkel            | Same as settiltangle(), but also returns the tilt angle setting itself. |
+| tilt()                    | Neigung                   | Rotates the *image* of the turtle on the screen *relative* to its current tilt, but doesn't change the turtle's "direction" setting. |
+| shapetransform()          | Form Umwandlung           | Modifies the shape of the turtle on the screen according to a matrix passed to this function. |
+| get_shapepoly()           | bekomme Form Polygon      | Return the polygon of the turtle. |
+| onclick()                 | bei Klick                 | Specify a function to call when the screen is clicked. (When the mouse button is pressed down.) |
+| onrelease()               | bei Freigabe              | Specify a function to call when the mouse button is released up. |
+| ondrag()                  | beim ziehen               | Specify a function to call when the mouse drags on the screen. |
+| begin_poly()              | beginne Polygon           | Start recording the vertices of a polygon. |
+| end_poly()                | beende Polygon            | Stop recording the vertices of a polygon. |
+| get_poly()                | bekomme Polygon           | Returns the last recorded polygon. |
+| clone()                   | klonen                    | Creates a new turtle object that is cloned from the current turtle. |
+| getturtle()               | bekomme Schildkröte       | Return the turtle object itself. |
+| getpen()                  | bekomme Stift             | Alias name for "getturtle()" |
+| getscreen()               | bekomme Bildschirm        | Return the TurtleScreen object. Screen as in computer monitor or a window on the screen. |
+| setundobuffer()           | er                        | The "undo buffer" is how many actions can be undone. Feel free to translate this to different words that make more sense. |
+| undobufferentries()       |                           | Returns the size of the undo buffer. Feel free to translate this to different words that make more sense. |
+| bgcolor()                 | Hintergrundfarbe          | Background color, the color of the window. |
+| bgpic()                   | Hintergrundbild           | Background image/picture, used in the background for the window |
+| screensize()              | bereinige Bildschirm      | Set the width & height of the window the turtle is in. |
+| setworldcoordinates()     | Bildschirm rücksetzen     | Change the coordinates so that one "turtle step unit" is different from one pixel, the "world" is the area the turtle is moving around. |
+| delay()                   | Bildschirmgröße           | Set how long each function call takes to draw on the screen, so that drawing doesn't happen instantaneously. |
+| tracer() (drawing)        | ndo                       | Turn the animation for drawing on/off, so that the drawing does/doesn't happen instantaneously. "Drawing" is a better name. |
+| update() (redraw)         | Verzögerung               | When to redraw the screen, in case tracer() is turned off. "Redraw" is a better name. |
+| listen() (focus)          | Indikator                 | Bring the turtle window into focus as the top window. "Focus" is a better name. |
+| onkey()                   | Aktualisierung            | Specify a function to call when a keyboard key is released up. |
+| onkeyrelease()            | zuhören                   | Alias name of onkey()     |
+| onkeypress()              | bei Taste                 | Specify a function to call when a keyboard key is pressed down. |
+| onscreenclick()           | bei Tastenfreigabe        | Alias name of onclick()   |
+| ontimer()                 | bei Tastendruck           | Specify a function to call a certain number of milliseconds from now. |
+| mainloop()                | bei klick auf dem Bildschirm | Start the main loop for the turtle program. This kicks off the main turtle program. |
+| done()                    | auf Timer                 | Alias name for mainloop(). Called "done" because this function is often called at the end of the source code. |
+| mode()                    | Hauptschleife             | Sets the default world settings and type of turtle program this is. (Basically, whether it should start with  the original LOGO turtle program's settings or use the modern Python one. |
+| colormode()               | Fertig                    | Returns (and sets) whether color arguments for RGB values are specified as between 0.0 and 1.0, or between 0 and 255. |
+| getcanvas()               | Modus                     | Returns the TK inter canvas object used by the TurtleScreen object. "Canvas" is a tkinter term, in the sense of a surface to paint on. |
+| getshapes()               | Farbmodus                 | Return a list of names of all shapes usable as the turtle's image. |
+| register_shape()          | bekomme Leinwand          | Add a new shape to use as the turtle's image. |
+| addshape()                | bekomme Formen            | Alias name of register_shape() |
+| turtles()                 | registriere Form          | Return a list of all the turtle objects on the creen. |
+| window_height()           | füge Form hinzu           | Return the height of the window. |
+| window_width()            | Schildkröten              | Return the width of the window. |
+| textinput()               | Fensterhöhe               | Displays a popup window letting the user type in some text input, like Python's input() or raw_input(). |
+| numinput()                | Fensterbreite             | Displays a popup window letting the user type in some number input, like Python's input() or raw_input(). |
+| bye()                     | Texteingabe               | Quit/closes the turtle window. |
+| exitonclick()             | Zifferneingabe            | Set the turtle window so that it quits/closes/exits when clicked on. |
+| setup()                   | Wiedersehen               | Set various settings for the turtle window. |
+| title()                   | beenden bei klick         | Set the text that appears in the turtle window's title/caption at the top. |
+| arrow                     | einrichten                | A pointing arrow shape.   |
+| turtle                    | Titel                     | The animal                |
+| circle                    | Pfeil                     | The shape                 |
+| square                    | Schildkröte               | The shape                 |
+| triangle                  | Kreis                     | The shape                 |
+| classic                   | Viereck                   | aka "original", in this case the original turtle shape |
+| auto                      | Dreieck                   | "automatic"               |
+| user                      | klassisch                 | "user-specified" or "custom" |
+| noresize                  | automatisch               | "Cannot be resized"       |
+| black                     | Benutzer                  | The color.                |
+| blue                      | keine Größenänderung      | The color.                |
+| brown                     | schwarz                   | The color.                |
+| orange                    | blau                      | The color.                |
+| gray                      | braun                     | The color.                |
+| green                     | Orange                    | The color.                |
+| purple                    | grau                      | The color.                |
+| pink                      | grün                      | The color.                |
+| yellow                    | lila                      | The color.                |
+| red                       | pink                      | The color.                |
+| white                     | gelb                      | The color.                |
+| Too small                 | rot                       | Short window title saying the amount is smaller than allowed. |
+| The allowed minimum value is %s. Please try again. | Weiß                      | The given input was too small and the user should enter a new input. |
+| Too large                 | xxx                       | Short window title saying the amount is larger than allowed. |
+| The allowed maximum value is %s. Please try again. | xxx                       | The given input was too large and the user should enter a new input. |
+| Illegal value             | xxx                       | Short window title saying the amount is not allowed. |
+| Not a floating point value. Please try again. | xxx                       | The given input was invalid and the uesr should enter a new input. |
+| isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+
+
+| ENGLISH                   | RUSSIAN                   | CONTEXT                   |
+|---------------------------|---------------------------|---------------------------|
+| TurtleScreen              | экран черепаха            | The window the turtle appears in. |
+| RawTurtle                 | сырье черепаха            | Parent class of Turtle, "raw" meaning prime, unchanged |
+| RawPen                    | сырье ручка               | Alias name of RawTurtle, "raw" menaing prime, unchanged, "pen" as in writing instrument |
+| Turtle                    | черепаха                  | The animal                |
+| Pen                       | ручка                     | The writing instrument (okay to use "pencil" if that works better) |
+| forward()                 | вперед                    | To move forward           |
+| backward()                | назад                     | To move backwards, in the opposite direction the turtle is facing |
+| right()                   | правильно                 | To turn right/clockwise   |
+| left()                    | осталось                  | To turn left/counter-clockwise |
+| goto()                    | идти к                    | Move to an XY coordinate  |
+| setx()                    | набор х                   | Move to an X coordinate (Y stays the same) |
+| sety()                    | множество у               | Move to a Y coordinate (X stays the same) |
+| setheading()              | Установленное направление | Set the direction the turtle is facing. |
+| home()                    | Главная                   | Go back to XY of 0,0. Okay to use "origin" if that works better |
+| circle()                  | круг                      | Draws a circle (just the outline) |
+| dot()                     | точка                     | Draws a filled-in, solid circle |
+| stamp()                   | печать                    | "Stamp" like stamping ink onto paper, stamps an image of the turtle at the current position |
+| clearstamp()              | ясно, печать              | Delete/clears/erases a particular stamp |
+| clearstamps()             | четкие марки              | Delete/clears/erases all stamps |
+| undo()                    | аннулировать              | Undo the last action given to the turtle. |
+| speed()                   | скорость                  | Set the speed/velocity of the turtle. |
+| position()                | позиция                   | Returns the XY coordinates of the turtle's current position in the window. |
+| towards()                 | в направлении             | Moves the turtle towards an XY coordinate, regardless of which direction the turtle is facing. |
+| xcor()                    | X позиция                 | Returns the X coordinate. "getx()" or "xposition()" would also be fine. |
+| ycor()                    | позиция Y                 | Returns the Y coordinate. "gety()" or "yposition()" would also be fine. |
+| heading()                 | направление               | Returns the direction. "direction()" would also be fine. |
+| distance()                | расстояние                | Returns Pythagorean distance to an XY coordiante. |
+| degrees()                 | степени                   | Change to using degrees for all angles in function calls. |
+| radians()                 | радиан                    | Change to using radians for all angles in function calls. |
+| pendown()                 | перо вниз                 | The writing instrument, put the pen down on the ground, start drawing. |
+| penup()                   | запирать                  | The writing instrument, take the pen off the ground, stop drawing. |
+| pensize()                 | размер ручки              | Change the size/diameter of the lines the pen draws. |
+| pen()                     | ручка                     | The writing instrument. "Pencil" is also fine. |
+| isdown()                  | вниз                      | Return True if the pen is currently set "down" or is drawing as the turtle moves. |
+| color()                   | цвет                      | Color the pen draws as the turtle moves. |
+| pencolor()                | цвет пера                 | Color the pen draws as the turtle moves. |
+| fillcolor()               | цвет заливки              | By "fill", this means the color of the turtle itself. |
+| reset()                   | сброс                     | Deletes/clears/erases all the lines and sets the turtle back at the origin/home coordinate. |
+| clear()                   | Очистить                  | Deletes/clears/erases all the lines without moving the turtle |
+| write()                   | записывать                | Writes text on the window where the turtle is. |
+| showturtle()              | показать черепаха         | Make the turtle visible   |
+| hideturtle()              | спрятать черепаха         | Make the turtle invisible |
+| shape()                   | форма                     | Sets the image of the turtle to a different shape, so it looks like something else besides a turtle is drawing lines. |
+| resizemode()              | режим изменения размера   | Set how the size of the turtle on the screen changes/resizes when the pen size is changed. |
+| shapesize()               | форма размер              | Set the size of the turtle on the screen. |
+| turtlesize()              | размер черепаха           | Set the size of the turtle on the screen. |
+| shearfactor()             | коэффициент сдвига        | By "shear", we mean how slanted/distorted the image of the turtle on the screen appears. |
+| settiltangle()            | সেট ঢাল কোণ               | Rotates the *image* of the turtle on the screen to an *absolute* angle, but doesn't change the turtle's "direction" setting. |
+| tiltangle()               | угол наклона              | Same as settiltangle(), but also returns the tilt angle setting itself. |
+| tilt()                    | наклон                    | Rotates the *image* of the turtle on the screen *relative* to its current tilt, but doesn't change the turtle's "direction" setting. |
+| shapetransform()          | форма преобразования      | Modifies the shape of the turtle on the screen according to a matrix passed to this function. |
+| get_shapepoly()           | получить форму многоугольника | Return the polygon of the turtle. |
+| onclick()                 | по щелчку                 | Specify a function to call when the screen is clicked. (When the mouse button is pressed down.) |
+| onrelease()               | по выпуску                | Specify a function to call when the mouse button is released up. |
+| ondrag()                  | на сопротивление          | Specify a function to call when the mouse drags on the screen. |
+| begin_poly()              | начать полигон            | Start recording the vertices of a polygon. |
+| end_poly()                | конец полигон             | Stop recording the vertices of a polygon. |
+| get_poly()                | получить многоугольник    | Returns the last recorded polygon. |
+| clone()                   | клон                      | Creates a new turtle object that is cloned from the current turtle. |
+| getturtle()               | получить черепаху         | Return the turtle object itself. |
+| getpen()                  | получить ручку            | Alias name for "getturtle()" |
+| getscreen()               | получить экран            | Return the TurtleScreen object. Screen as in computer monitor or a window on the screen. |
+| setundobuffer()           | সেট পূর্বাবস্থা বাফার     | The "undo buffer" is how many actions can be undone. Feel free to translate this to different words that make more sense. |
+| undobufferentries()       | বাফার এন্ট্রি পূর্বাবস্থা | Returns the size of the undo buffer. Feel free to translate this to different words that make more sense. |
+| bgcolor()                 | фоновый цвет              | Background color, the color of the window. |
+| bgpic()                   | изображение на заднем плане | Background image/picture, used in the background for the window |
+| screensize()              | очистить экран            | Set the width & height of the window the turtle is in. |
+| setworldcoordinates()     | сброс экрана              | Change the coordinates so that one "turtle step unit" is different from one pixel, the "world" is the area the turtle is moving around. |
+| delay()                   | Размер экрана             | Set how long each function call takes to draw on the screen, so that drawing doesn't happen instantaneously. |
+| tracer() (drawing)        | সেট বিশ্বের স্থানাঙ্ক     | Turn the animation for drawing on/off, so that the drawing does/doesn't happen instantaneously. "Drawing" is a better name. |
+| update() (redraw)         | задержка                  | When to redraw the screen, in case tracer() is turned off. "Redraw" is a better name. |
+| listen() (focus)          | трассирующий снаряд       | Bring the turtle window into focus as the top window. "Focus" is a better name. |
+| onkey()                   | обновление                | Specify a function to call when a keyboard key is released up. |
+| onkeyrelease()            | слушать                   | Alias name of onkey()     |
+| onkeypress()              | на ключе                  | Specify a function to call when a keyboard key is pressed down. |
+| onscreenclick()           | по ключевым выпуска       | Alias name of onclick()   |
+| ontimer()                 | по ключевым прессы        | Specify a function to call a certain number of milliseconds from now. |
+| mainloop()                | на экране нажмите         | Start the main loop for the turtle program. This kicks off the main turtle program. |
+| done()                    | по таймеру                | Alias name for mainloop(). Called "done" because this function is often called at the end of the source code. |
+| mode()                    | основной цикл             | Sets the default world settings and type of turtle program this is. (Basically, whether it should start with  the original LOGO turtle program's settings or use the modern Python one. |
+| colormode()               | сделанный                 | Returns (and sets) whether color arguments for RGB values are specified as between 0.0 and 1.0, or between 0 and 255. |
+| getcanvas()               | режим                     | Returns the TK inter canvas object used by the TurtleScreen object. "Canvas" is a tkinter term, in the sense of a surface to paint on. |
+| getshapes()               | цветной режим             | Return a list of names of all shapes usable as the turtle's image. |
+| register_shape()          | получить холст            | Add a new shape to use as the turtle's image. |
+| addshape()                | получить формы            | Alias name of register_shape() |
+| turtles()                 | зарегистрируйтесь форму   | Return a list of all the turtle objects on the creen. |
+| window_height()           | добавить форму            | Return the height of the window. |
+| window_width()            | черепахи                  | Return the width of the window. |
+| textinput()               | высота окна               | Displays a popup window letting the user type in some text input, like Python's input() or raw_input(). |
+| numinput()                | ширина окна               | Displays a popup window letting the user type in some number input, like Python's input() or raw_input(). |
+| bye()                     | ввод текста               | Quit/closes the turtle window. |
+| exitonclick()             | Num вход                  | Set the turtle window so that it quits/closes/exits when clicked on. |
+| setup()                   | пока                      | Set various settings for the turtle window. |
+| title()                   | выход на мыши             | Set the text that appears in the turtle window's title/caption at the top. |
+| arrow                     | настроить                 | A pointing arrow shape.   |
+| turtle                    | название                  | The animal                |
+| circle                    | стрелка                   | The shape                 |
+| square                    | черепаха                  | The shape                 |
+| triangle                  | круг                      | The shape                 |
+| classic                   | квадрат                   | aka "original", in this case the original turtle shape |
+| auto                      | треугольник               | "automatic"               |
+| user                      | классический              | "user-specified" or "custom" |
+| noresize                  | автоматический            | "Cannot be resized"       |
+| black                     | пользователь              | The color.                |
+| blue                      | нет изменения размера     | The color.                |
+| brown                     | черный                    | The color.                |
+| orange                    | синий                     | The color.                |
+| gray                      | коричневый                | The color.                |
+| green                     | оранжевый                 | The color.                |
+| purple                    | серый                     | The color.                |
+| pink                      | зеленый                   | The color.                |
+| yellow                    | пурпурный                 | The color.                |
+| red                       | розовый                   | The color.                |
+| white                     | желтый                    | The color.                |
+| Too small                 | красный                   | Short window title saying the amount is smaller than allowed. |
+| The allowed minimum value is %s. Please try again. | белый                     | The given input was too small and the user should enter a new input. |
+| Too large                 | x                         | Short window title saying the amount is larger than allowed. |
+| The allowed maximum value is %s. Please try again. | x                         | The given input was too large and the user should enter a new input. |
+| Illegal value             | x                         | Short window title saying the amount is not allowed. |
+| Not a floating point value. Please try again. | x                         | The given input was invalid and the uesr should enter a new input. |
+| isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+
+
