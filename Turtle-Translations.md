@@ -260,7 +260,10 @@ The following has been initially populated by results from Google translate. Unt
 | Illegal value             | xxx                       | Short window title saying the amount is not allowed. |
 | Not a floating point value. Please try again. | xxx                       | The given input was invalid and the uesr should enter a new input. |
 | isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
-
+| shown                     | xxx                       | i.e. visible              |
+| stretchfactor             | xxx                       | the amount of stretch there is |
+| outline                   | xxx                       | (not actually sure what this does) |
+| tilt                      | xxx                       | noun, the amount of tilt |
 
 | ENGLISH                   | FRENCH                    | CONTEXT                   |
 |---------------------------|---------------------------|---------------------------|
@@ -388,6 +391,10 @@ The following has been initially populated by results from Google translate. Unt
 | Illegal value             | xxx                       | Short window title saying the amount is not allowed. |
 | Not a floating point value. Please try again. | xxx                       | The given input was invalid and the uesr should enter a new input. |
 | isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+| shown                     | xxx                       | i.e. visible              |
+| stretchfactor             | xxx                       | the amount of stretch there is |
+| outline                   | xxx                       | (not actually sure what this does) |
+| tilt                      | xxx                       | noun, the amount of tilt |
 
 
 | ENGLISH                   | PORTUGUESE                | CONTEXT                   |
@@ -516,6 +523,10 @@ The following has been initially populated by results from Google translate. Unt
 | Illegal value             | x                         | Short window title saying the amount is not allowed. |
 | Not a floating point value. Please try again. | x                         | The given input was invalid and the uesr should enter a new input. |
 | isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+| shown                     | xxx                       | i.e. visible              |
+| stretchfactor             | xxx                       | the amount of stretch there is |
+| outline                   | xxx                       | (not actually sure what this does) |
+| tilt                      | xxx                       | noun, the amount of tilt |
 
 
 | ENGLISH                   | CHINESE                   | CONTEXT                   |
@@ -644,6 +655,10 @@ The following has been initially populated by results from Google translate. Unt
 | Illegal value             | x                         | Short window title saying the amount is not allowed. |
 | Not a floating point value. Please try again. | x                         | The given input was invalid and the uesr should enter a new input. |
 | isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+| shown                     | xxx                       | i.e. visible              |
+| stretchfactor             | xxx                       | the amount of stretch there is |
+| outline                   | xxx                       | (not actually sure what this does) |
+| tilt                      | xxx                       | noun, the amount of tilt |
 
 
 | ENGLISH                   | ARABIC                    | CONTEXT                   |
@@ -772,6 +787,10 @@ The following has been initially populated by results from Google translate. Unt
 | Illegal value             | xxx                       | Short window title saying the amount is not allowed. |
 | Not a floating point value. Please try again. | xxx                       | The given input was invalid and the uesr should enter a new input. |
 | isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+| shown                     | xxx                       | i.e. visible              |
+| stretchfactor             | xxx                       | the amount of stretch there is |
+| outline                   | xxx                       | (not actually sure what this does) |
+| tilt                      | xxx                       | noun, the amount of tilt |
 
 
 | ENGLISH                   | BENGALI                   | CONTEXT                   |
@@ -900,6 +919,10 @@ The following has been initially populated by results from Google translate. Unt
 | Illegal value             | x                         | Short window title saying the amount is not allowed. |
 | Not a floating point value. Please try again. | x                         | The given input was invalid and the uesr should enter a new input. |
 | isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+| shown                     | xxx                       | i.e. visible              |
+| stretchfactor             | xxx                       | the amount of stretch there is |
+| outline                   | xxx                       | (not actually sure what this does) |
+| tilt                      | xxx                       | noun, the amount of tilt |
 
 
 | ENGLISH                   | JAPANESE                  | CONTEXT                   |
@@ -1028,6 +1051,10 @@ The following has been initially populated by results from Google translate. Unt
 | Illegal value             | x                         | Short window title saying the amount is not allowed. |
 | Not a floating point value. Please try again. | x                         | The given input was invalid and the uesr should enter a new input. |
 | isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+| shown                     | xxx                       | i.e. visible              |
+| stretchfactor             | xxx                       | the amount of stretch there is |
+| outline                   | xxx                       | (not actually sure what this does) |
+| tilt                      | xxx                       | noun, the amount of tilt |
 
 
 | ENGLISH                   | GERMAN                    | CONTEXT                   |
@@ -1156,6 +1183,10 @@ The following has been initially populated by results from Google translate. Unt
 | Illegal value             | xxx                       | Short window title saying the amount is not allowed. |
 | Not a floating point value. Please try again. | xxx                       | The given input was invalid and the uesr should enter a new input. |
 | isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+| shown                     | xxx                       | i.e. visible              |
+| stretchfactor             | xxx                       | the amount of stretch there is |
+| outline                   | xxx                       | (not actually sure what this does) |
+| tilt                      | xxx                       | noun, the amount of tilt |
 
 
 | ENGLISH                   | RUSSIAN                   | CONTEXT                   |
@@ -1284,5 +1315,9 @@ The following has been initially populated by results from Google translate. Unt
 | Illegal value             | x                         | Short window title saying the amount is not allowed. |
 | Not a floating point value. Please try again. | x                         | The given input was invalid and the uesr should enter a new input. |
 | isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
+| shown                     | xxx                       | i.e. visible              |
+| stretchfactor             | xxx                       | the amount of stretch there is |
+| outline                   | xxx                       | (not actually sure what this does) |
+| tilt                      | xxx                       | noun, the amount of tilt |
 
 
