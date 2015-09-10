@@ -194,6 +194,9 @@ The following has been initially populated by results from Google translate. Unt
 | begin_poly()              | बहुभुज शुरू               | Start recording the vertices of a polygon. |
 | end_poly()                | अंत बहुभुज                | Stop recording the vertices of a polygon. |
 | get_poly()                | बहुभुज मिल                | Returns the last recorded polygon. |
+| filling()                 | xxx                       | Returns True if "filling" has started. |
+| begin_fill()              | xxx                       | Start "filling" mode, where the turtle draws outlines of shapes that are filled in with a color |
+| end_fill)                 | xxx                       | End "filling" mode |
 | clone()                   | क्लोन                     | Creates a new turtle object that is cloned from the current turtle. |
 | getturtle()               | कछुआ मिल                  | Return the turtle object itself. |
 | getpen()                  | कलम मिल                   | Alias name for "getturtle()" |
@@ -319,6 +322,9 @@ The following has been initially populated by results from Google translate. Unt
 | begin_poly()              | commencer polygone        | Start recording the vertices of a polygon. |
 | end_poly()                | polygone d'extrémité      | Stop recording the vertices of a polygon. |
 | get_poly()                | obtenir polygone          | Returns the last recorded polygon. |
+| filling()                 | xxx                       | Returns True if "filling" has started. |
+| begin_fill()              | xxx                       | Start "filling" mode, where the turtle draws outlines of shapes that are filled in with a color |
+| end_fill)                 | xxx                       | End "filling" mode |
 | clone()                   | cloner                    | Creates a new turtle object that is cloned from the current turtle. |
 | getturtle()               | obtenir tortue            | Return the turtle object itself. |
 | getpen()                  | obtenir un stylo          | Alias name for "getturtle()" |
@@ -444,6 +450,9 @@ The following has been initially populated by results from Google translate. Unt
 | begin_poly()              | no arrasto...             | Start recording the vertices of a polygon. |
 | end_poly()                | polígono final            | Stop recording the vertices of a polygon. |
 | get_poly()                | obter polígono            | Returns the last recorded polygon. |
+| filling()                 | xxx                       | Returns True if "filling" has started. |
+| begin_fill()              | xxx                       | Start "filling" mode, where the turtle draws outlines of shapes that are filled in with a color |
+| end_fill)                 | xxx                       | End "filling" mode |
 | clone()                   | clone                     | Creates a new turtle object that is cloned from the current turtle. |
 | getturtle()               | obter tartaruga           | Return the turtle object itself. |
 | getpen()                  | obter caneta              | Alias name for "getturtle()" |
@@ -569,6 +578,9 @@ The following has been initially populated by results from Google translate. Unt
 | begin_poly()              | 开始多边形                     | Start recording the vertices of a polygon. |
 | end_poly()                | 结束面                       | Stop recording the vertices of a polygon. |
 | get_poly()                | 得到多边形                     | Returns the last recorded polygon. |
+| filling()                 | xxx                       | Returns True if "filling" has started. |
+| begin_fill()              | xxx                       | Start "filling" mode, where the turtle draws outlines of shapes that are filled in with a color |
+| end_fill)                 | xxx                       | End "filling" mode |
 | clone()                   | 克隆                        | Creates a new turtle object that is cloned from the current turtle. |
 | getturtle()               | 让龟                        | Return the turtle object itself. |
 | getpen()                  | 拿到笔                       | Alias name for "getturtle()" |
@@ -694,6 +706,9 @@ The following has been initially populated by results from Google translate. Unt
 | begin_poly()              | بدء المضلع                | Start recording the vertices of a polygon. |
 | end_poly()                | نهاية المضلع              | Stop recording the vertices of a polygon. |
 | get_poly()                | الحصول المضلع             | Returns the last recorded polygon. |
+| filling()                 | xxx                       | Returns True if "filling" has started. |
+| begin_fill()              | xxx                       | Start "filling" mode, where the turtle draws outlines of shapes that are filled in with a color |
+| end_fill)                 | xxx                       | End "filling" mode |
 | clone()                   | استنساخ                   | Creates a new turtle object that is cloned from the current turtle. |
 | getturtle()               | الحصول على سلحفاة         | Return the turtle object itself. |
 | getpen()                  | الحصول على ركلة جزاء      | Alias name for "getturtle()" |
@@ -819,6 +834,9 @@ The following has been initially populated by results from Google translate. Unt
 | begin_poly()              | বহুভুজ শুরু               | Start recording the vertices of a polygon. |
 | end_poly()                | শেষ বহুভুজ                | Stop recording the vertices of a polygon. |
 | get_poly()                | বহুভুজ পেতে               | Returns the last recorded polygon. |
+| filling()                 | xxx                       | Returns True if "filling" has started. |
+| begin_fill()              | xxx                       | Start "filling" mode, where the turtle draws outlines of shapes that are filled in with a color |
+| end_fill)                 | xxx                       | End "filling" mode |
 | clone()                   | ক্লোন                     | Creates a new turtle object that is cloned from the current turtle. |
 | getturtle()               | কচ্ছপ পেতে                | Return the turtle object itself. |
 | getpen()                  | কলম পেতে                  | Alias name for "getturtle()" |
@@ -944,6 +962,9 @@ The following has been initially populated by results from Google translate. Unt
 | begin_poly()              | ポリゴンを開始                   | Start recording the vertices of a polygon. |
 | end_poly()                | 最終ポリゴン                    | Stop recording the vertices of a polygon. |
 | get_poly()                | ポリゴンを取得します                | Returns the last recorded polygon. |
+| filling()                 | xxx                       | Returns True if "filling" has started. |
+| begin_fill()              | xxx                       | Start "filling" mode, where the turtle draws outlines of shapes that are filled in with a color |
+| end_fill)                 | xxx                       | End "filling" mode |
 | clone()                   | クローン                      | Creates a new turtle object that is cloned from the current turtle. |
 | getturtle()               | カメを取得                     | Return the turtle object itself. |
 | getpen()                  | ペンを取得                     | Alias name for "getturtle()" |
@@ -1069,6 +1090,9 @@ The following has been initially populated by results from Google translate. Unt
 | begin_poly()              | beginne Polygon           | Start recording the vertices of a polygon. |
 | end_poly()                | beende Polygon            | Stop recording the vertices of a polygon. |
 | get_poly()                | bekomme Polygon           | Returns the last recorded polygon. |
+| filling()                 | xxx                       | Returns True if "filling" has started. |
+| begin_fill()              | xxx                       | Start "filling" mode, where the turtle draws outlines of shapes that are filled in with a color |
+| end_fill)                 | xxx                       | End "filling" mode |
 | clone()                   | klonen                    | Creates a new turtle object that is cloned from the current turtle. |
 | getturtle()               | bekomme Schildkröte       | Return the turtle object itself. |
 | getpen()                  | bekomme Stift             | Alias name for "getturtle()" |
@@ -1194,6 +1218,9 @@ The following has been initially populated by results from Google translate. Unt
 | begin_poly()              | начать полигон            | Start recording the vertices of a polygon. |
 | end_poly()                | конец полигон             | Stop recording the vertices of a polygon. |
 | get_poly()                | получить многоугольник    | Returns the last recorded polygon. |
+| filling()                 | xxx                       | Returns True if "filling" has started. |
+| begin_fill()              | xxx                       | Start "filling" mode, where the turtle draws outlines of shapes that are filled in with a color |
+| end_fill)                 | xxx                       | End "filling" mode |
 | clone()                   | клон                      | Creates a new turtle object that is cloned from the current turtle. |
 | getturtle()               | получить черепаху         | Return the turtle object itself. |
 | getpen()                  | получить ручку            | Alias name for "getturtle()" |
