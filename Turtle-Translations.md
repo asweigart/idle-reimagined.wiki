@@ -262,7 +262,7 @@ The following has been initially populated by results from Google translate. Unt
 | isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
 | shown                     | xxx                       | i.e. visible              |
 | stretchfactor             | xxx                       | the amount of stretch there is |
-| outline                   | xxx                       | (not actually sure what this does) |
+| outline                   | xxx                       | width of the outline, outline width |
 | tilt                      | xxx                       | noun, the amount of tilt |
 
 | ENGLISH                   | FRENCH                    | CONTEXT                   |
@@ -393,7 +393,7 @@ The following has been initially populated by results from Google translate. Unt
 | isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
 | shown                     | xxx                       | i.e. visible              |
 | stretchfactor             | xxx                       | the amount of stretch there is |
-| outline                   | xxx                       | (not actually sure what this does) |
+| outline                   | xxx                       | width of the outline, outline width |
 | tilt                      | xxx                       | noun, the amount of tilt |
 
 
@@ -525,7 +525,7 @@ The following has been initially populated by results from Google translate. Unt
 | isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
 | shown                     | xxx                       | i.e. visible              |
 | stretchfactor             | xxx                       | the amount of stretch there is |
-| outline                   | xxx                       | (not actually sure what this does) |
+| outline                   | xxx                       | width of the outline, outline width |
 | tilt                      | xxx                       | noun, the amount of tilt |
 
 
@@ -657,7 +657,7 @@ The following has been initially populated by results from Google translate. Unt
 | isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
 | shown                     | xxx                       | i.e. visible              |
 | stretchfactor             | xxx                       | the amount of stretch there is |
-| outline                   | xxx                       | (not actually sure what this does) |
+| outline                   | xxx                       | width of the outline, outline width |
 | tilt                      | xxx                       | noun, the amount of tilt |
 
 
@@ -789,7 +789,7 @@ The following has been initially populated by results from Google translate. Unt
 | isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
 | shown                     | xxx                       | i.e. visible              |
 | stretchfactor             | xxx                       | the amount of stretch there is |
-| outline                   | xxx                       | (not actually sure what this does) |
+| outline                   | xxx                       | width of the outline, outline width |
 | tilt                      | xxx                       | noun, the amount of tilt |
 
 
@@ -921,7 +921,7 @@ The following has been initially populated by results from Google translate. Unt
 | isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
 | shown                     | xxx                       | i.e. visible              |
 | stretchfactor             | xxx                       | the amount of stretch there is |
-| outline                   | xxx                       | (not actually sure what this does) |
+| outline                   | xxx                       | width of the outline, outline width |
 | tilt                      | xxx                       | noun, the amount of tilt |
 
 
@@ -1053,7 +1053,7 @@ The following has been initially populated by results from Google translate. Unt
 | isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
 | shown                     | xxx                       | i.e. visible              |
 | stretchfactor             | xxx                       | the amount of stretch there is |
-| outline                   | xxx                       | (not actually sure what this does) |
+| outline                   | xxx                       | width of the outline, outline width |
 | tilt                      | xxx                       | noun, the amount of tilt |
 
 
@@ -1185,7 +1185,7 @@ The following has been initially populated by results from Google translate. Unt
 | isvisible()               | xxx                       | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
 | shown                     | xxx                       | i.e. visible              |
 | stretchfactor             | xxx                       | the amount of stretch there is |
-| outline                   | xxx                       | (not actually sure what this does) |
+| outline                   | xxx                       | width of the outline, outline width |
 | tilt                      | xxx                       | noun, the amount of tilt |
 
 
@@ -1317,7 +1317,7 @@ The following has been initially populated by results from Google translate. Unt
 | isvisible()               | x                         | Returns True if the turtle is shown/visible, ie hideturtle() was not called |
 | shown                     | xxx                       | i.e. visible              |
 | stretchfactor             | xxx                       | the amount of stretch there is |
-| outline                   | xxx                       | (not actually sure what this does) |
+| outline                   | xxx                       | width of the outline, outline width |
 | tilt                      | xxx                       | noun, the amount of tilt |
 
 
